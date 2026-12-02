@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="action_report_saleorder_ru" model="ir.actions.report">
+        <field name="name">Счёт на оплату</field>
+        <field name="model">sale.order</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alphapi_print_ru.report_saleorder_ru</field>
+        <field name="report_file">alphapi_print_ru.report_saleorder_ru</field>
+        <!-- Имя заказа уже «Счёт №00008» — берём только номер, иначе файл «Счёт на оплату Счёт №…».
+             Дата — та же, что в бланке (invoice_issue_date), запасная — дата заказа. В конце — юрлицо
+             заказчика, чтобы по файлу было видно, для кого; кавычки и косая черта в имени файла недопустимы. -->
+        <field name="print_report_name">'Счёт на оплату №%s от %s — %s' % ((object.name or '').split('№')[-1].strip(), (object.invoice_issue_date or object.date_order).strftime('%d.%m.%Y'), (object.partner_id.commercial_partner_id.name or '').replace('"', '').replace('/', '-'))</field>
+        <field name="binding_model_id" ref="sale.model_sale_order"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="alphapi_print_ru.paperformat_schet_ru"/>
+    </record>
+
+    <record id="action_report_act_ru" model="ir.actions.report">
+        <field name="name">Акт сдачи-приёмки оказанных услуг</field>
+        <field name="model">account.move</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">alphapi_print_ru.report_act_ru</field>
+        <field name="report_file">alphapi_print_ru.report_act_ru</field>
+        <field name="print_report_name">'Акт №%s от %s — %s' % ((object.name or '').replace('/', '-'), (object.invoice_date or object.date).strftime('%d.%m.%Y'), (object.partner_id.commercial_partner_id.name or '').replace('"', '').replace('/', '-'))</field>
+        <field name="binding_model_id" ref="account.model_account_move"/>
+        <field name="binding_type">report</field>
+        <field name="paperformat_id" ref="alphapi_print_ru.paperformat_schet_ru"/>
+    </record>
+
+</odoo>

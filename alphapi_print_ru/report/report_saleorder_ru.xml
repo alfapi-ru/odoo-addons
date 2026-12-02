@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!--
+        Стили и шапка с логотипом — общие с актом, лежат в report_layout_ru.xml.
+        Классы с префиксом rq-, вся вёрстка внутри .rq — почему, см. там же.
+    -->
+    <template id="report_saleorder_ru">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-set="d" t-value="o._ru_print_data()"/>
+                <!-- Обёртка .article обязательна: без неё Odoo не находит тело отчёта
+                     при разборе HTML и отдаёт wkhtmltopdf текст мимо UTF-8. Ровно её
+                     даёт web.basic_layout; здесь она своя, чтобы не плодить второй
+                     html_container внутри первого. -->
+                <div class="article" t-att-data-oe-model="o._name" t-att-data-oe-id="o.id">
+                <div class="page rq">
+
+                    <t t-call="alphapi_print_ru.rq_style"/>
+
+                    <t t-call="alphapi_print_ru.rq_header">
+                        <t t-set="header" t-value="d['header']"/>
+                    </t>
+
+                    <!-- Есть договор в основании — сроки оплаты по нему (например, оплата
+                         после акта: фраза про предоплату такому договору противоречит).
+                         Без договора — условия предоплаты. -->
+                    <div class="rq-warn">
+                        <t t-if="(o.client_order_ref or '').strip().startswith('Договор')">
+                            Внимание! Оплата данного счёта означает согласие с составом и
+                            стоимостью услуг. Порядок и сроки оплаты — по договору, указанному
+                            в основании.
+                        </t>
+                        <t t-else="">
+                            Внимание! Оплата данного счёта означает согласие с условиями оказания
+                            услуг. Услуги отпускаются по факту поступления средств на счёт
+                            Исполнителя. Счёт действителен к оплате в течение 5 банковских дней.
+                        </t>
+                    </div>
+
+                    <table class="rq-bank">
+                        <tr>
+                            <td colspan="2" rowspan="2">
+                                <div class="rq-cap">Банк получателя</div>
+                                <div class="rq-strong" t-out="d['bank_name']"/>
+                            </td>
+                            <td class="rq-cap rq-w-bic">БИК</td>
+                            <td class="rq-w-acc" t-out="d['bic']"/>
+                        </tr>
+                        <tr>
+                            <td class="rq-cap">Сч. №</td>
+                            <td t-out="d['corr_account']"/>
+                        </tr>
+                        <tr>
+                            <td>
+                                <span class="rq-cap">ИНН</span>
+                                <span t-out="d['inn']"/>
+                            </td>
+                            <td>
+                                <span class="rq-cap">КПП</span>
+                                <span t-out="d['kpp']"/>
+                            </td>
+                            <td class="rq-cap" rowspan="2">Сч. №</td>
+                            <td rowspan="2">
+                                <div class="rq-strong" t-out="d['acc_number']"/>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <div class="rq-cap">Получатель</div>
+                                <div class="rq-strong" t-out="d['supplier'].name"/>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <div class="rq-title">
+                        Счёт на оплату № <span t-out="d['number']"/> от <span t-out="d['date']"/>
+                    </div>
+                    <div class="rq-rule"/>
+
+                    <table class="rq-parties">
+                        <tr>
+                            <td class="rq-lbl">Исполнитель:</td>
+                            <td t-out="d['supplier_line']"/>
+                        </tr>
+                        <tr>
+                            <td class="rq-lbl">Заказчик:</td>
+                            <td t-out="d['customer_line']"/>
+                        </tr>
+                        <tr t-if="o.client_order_ref">
+                            <td class="rq-lbl">Основание:</td>
+                            <td t-out="o.client_order_ref"/>
+                        </tr>
+                    </table>
+
+                    <table class="rq-items">
+                        <thead>
+                            <tr>
+                                <th style="width: 30px;">№</th>
+                                <th>Товары (работы, услуги)</th>
+                                <th style="width: 60px;">Кол-во</th>
+                                <th style="width: 50px;">Ед.</th>
+                                <th style="width: 90px;">Цена</th>
+                                <th style="width: 100px;">Сумма</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="d['rows']" t-as="row">
+                                <td class="rq-ctr" t-out="row['index']"/>
+                                <td t-out="row['name']"/>
+                                <td class="rq-ctr" t-out="row['qty']"/>
+                                <td class="rq-ctr" t-out="row['uom']"/>
+                                <td class="rq-num" t-out="row['price']"/>
+                                <td class="rq-num" t-out="row['subtotal']"/>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <table class="rq-totals">
+                        <tr>
+                            <td class="rq-t-lbl">Итого:</td>
+                            <td class="rq-t-val" t-out="d['amount_untaxed']"/>
+                        </tr>
+                        <tr>
+                            <td class="rq-t-lbl">НДС:</td>
+                            <td class="rq-t-val">не облагается</td>
+                        </tr>
+                        <tr>
+                            <td class="rq-t-lbl"><b>Всего к оплате:</b></td>
+                            <td class="rq-t-val"><b t-out="d['amount_total']"/></td>
+                        </tr>
+                    </table>
+
+                    <div class="rq-summary">
+                        Всего наименований <span t-out="d['lines_count']"/>,
+                        на сумму <span t-out="d['amount_total']"/> руб.<br/>
+                        <b><span t-out="d['amount_words']"/></b>
+                    </div>
+
+                    <div class="rq-purpose" t-if="o.note">
+                        <div class="rq-hdr">Реквизиты и назначение платежа</div>
+                        <div t-out="o.note"/>
+                    </div>
+
+                    <table class="rq-sign">
+                        <tr>
+                            <td style="width: 130px;">Исполнитель</td>
+                            <td class="rq-line">
+                                <img t-if="d['signature_src']" class="rq-sig"
+                                     t-att-src="d['signature_src']"/>
+                            </td>
+                            <td style="padding-left: 12px;" t-out="d['supplier_short']"/>
+                        </tr>
+                    </table>
+
+                    <div class="rq-foot">
+                        Исполнитель — плательщик налога на профессиональный доход (самозанятый),
+                        НДС не облагается. Печать не используется.
+                    </div>
+
+                </div>
+                </div>
+            </t>
+        </t>
+    </template>
+
+</odoo>

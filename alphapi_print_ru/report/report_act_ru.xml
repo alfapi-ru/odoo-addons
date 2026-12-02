@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!--
+        Акт сдачи-приёмки оказанных услуг по счёту покупателю (account.move,
+        move_type = out_invoice; отсев остальных — в report.alphapi_print_ru.report_act_ru).
+        Стили и шапка общие со счётом — report_layout_ru.xml. Все строки
+        готовит account.move._ru_act_data(), здесь только вёрстка.
+    -->
+    <template id="report_act_ru">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-set="d" t-value="o._ru_act_data()"/>
+                <!-- Обёртка .article обязательна — без неё wkhtmltopdf получает
+                     текст мимо UTF-8 (см. report_saleorder_ru.xml). -->
+                <div class="article" t-att-data-oe-model="o._name" t-att-data-oe-id="o.id">
+                <div class="page rq">
+
+                    <t t-call="alphapi_print_ru.rq_style"/>
+
+                    <t t-call="alphapi_print_ru.rq_header">
+                        <t t-set="header" t-value="d['header']"/>
+                    </t>
+
+                    <div class="rq-act-title">Акт сдачи-приёмки оказанных услуг</div>
+                    <div class="rq-act-sub">
+                        № <span t-out="d['number']"/> от <span t-out="d['date']"/>
+                    </div>
+                    <div class="rq-rule"/>
+
+                    <table class="rq-parties">
+                        <tr>
+                            <td class="rq-lbl">Исполнитель:</td>
+                            <td t-out="d['supplier_line']"/>
+                        </tr>
+                        <tr>
+                            <td class="rq-lbl">Заказчик:</td>
+                            <td t-out="d['customer_line']"/>
+                        </tr>
+                        <tr t-if="d['origin']">
+                            <td class="rq-lbl">Основание:</td>
+                            <td t-out="d['origin']"/>
+                        </tr>
+                    </table>
+
+                    <table class="rq-items">
+                        <thead>
+                            <tr>
+                                <th style="width: 30px;">№</th>
+                                <th>Наименование услуги</th>
+                                <th style="width: 60px;">Кол-во</th>
+                                <th style="width: 50px;">Ед.</th>
+                                <th style="width: 90px;">Цена</th>
+                                <th style="width: 100px;">Сумма</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr t-foreach="d['rows']" t-as="row">
+                                <td class="rq-ctr" t-out="row['index']"/>
+                                <td t-out="row['name']"/>
+                                <td class="rq-ctr" t-out="row['qty']"/>
+                                <td class="rq-ctr" t-out="row['uom']"/>
+                                <td class="rq-num" t-out="row['price']"/>
+                                <td class="rq-num" t-out="row['subtotal']"/>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <table class="rq-totals">
+                        <tr>
+                            <td class="rq-t-lbl">Итого:</td>
+                            <td class="rq-t-val" t-out="d['amount_untaxed']"/>
+                        </tr>
+                        <tr>
+                            <td class="rq-t-lbl">НДС:</td>
+                            <td class="rq-t-val">не облагается</td>
+                        </tr>
+                        <tr>
+                            <td class="rq-t-lbl"><b>Всего:</b></td>
+                            <td class="rq-t-val"><b t-out="d['amount_total']"/></td>
+                        </tr>
+                    </table>
+
+                    <div class="rq-summary">
+                        Всего оказано услуг <span t-out="d['lines_count']"/>,
+                        на сумму <span t-out="d['amount_total']"/> руб.<br/>
+                        <b><span t-out="d['amount_words']"/></b><br/>
+                        НДС не облагается — Исполнитель применяет специальный налоговый
+                        режим «Налог на профессиональный доход» (НПД).
+                    </div>
+
+                    <div class="rq-act-text">
+                        Услуги оказаны в полном объёме, в установленные сроки и с надлежащим
+                        качеством. Заказчик претензий по объёму, качеству и срокам оказания
+                        услуг не имеет. Стороны претензий друг к другу не имеют.
+                    </div>
+
+                    <table class="rq-act-sign">
+                        <tr>
+                            <td class="rq-act-role" style="width: 45%;">Исполнитель</td>
+                            <td style="width: 10%;"/>
+                            <td class="rq-act-role" style="width: 45%;">Заказчик</td>
+                        </tr>
+                        <tr>
+                            <td t-out="d['supplier'].name"/>
+                            <td/>
+                            <td>
+                                <t t-out="d['customer'].name"/>
+                                <t t-if="d['customer_position']">
+                                    <br/><span t-out="d['customer_position']"/>
+                                </t>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="rq-act-line">
+                                <img t-if="d['signature_src']" class="rq-sig"
+                                     t-att-src="d['signature_src']"/>
+                            </td>
+                            <td/>
+                            <td class="rq-act-line"/>
+                        </tr>
+                        <tr>
+                            <td class="rq-act-under" t-out="d['supplier_short']"/>
+                            <td/>
+                            <td class="rq-act-under" t-out="d['customer_short']"/>
+                        </tr>
+                    </table>
+
+                </div>
+                </div>
+            </t>
+        </t>
+    </template>
+
+</odoo>

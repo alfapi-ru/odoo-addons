@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!--
+        Общая часть российских бланков (счёт, акт): стили и шапка с логотипом.
+
+        Классы намеренно с префиксом rq- и вся вёрстка вложена в .rq:
+        отчётный бандл Odoo и тема сайта приносят свои правила на короткие имена
+        (cap/title/big/items), из-за чего «ИНН» печатался строчными, а вокруг
+        блоков появлялись чужие рамки. Прописанные ниже сбросы — от того же.
+    -->
+    <template id="rq_style">
+        <style type="text/css">
+            .rq { font-family: Arial, "DejaVu Sans", sans-serif; font-size: 10pt;
+                  color: #000; line-height: 1.35; }
+            .rq, .rq div, .rq span, .rq td, .rq th, .rq b {
+                  text-transform: none; font-variant: normal; letter-spacing: normal; }
+            .rq table { border-collapse: collapse; width: 100%; margin: 0; }
+            /* !important — отчётный бандл рисует линейки на строках
+               таблиц с более высокой специфичностью; рамки ниже
+               возвращаются точечно там, где они нужны по бланку. */
+            .rq, .rq * { border: 0 !important; }
+            .rq td, .rq th { padding: 0; background: none;
+                  vertical-align: top; }
+
+            /* Шапка: логотип слева, слоган справа мелким серым, под ними тонкая линия. */
+            .rq .rq-head td { vertical-align: middle; padding: 0 0 6px 0; }
+            .rq .rq-head .rq-logo { width: 50%; text-align: left; }
+            /* Растр (штатный путь, print_logo) и инлайн-SVG (аварийный путь,
+               штатный logo без print_logo) — одна высота. Правило для svg
+               обязательно: без него SVG без width/height растягивается
+               на ширину ячейки (~85 px высоты вместо 36). Пропорции при
+               CSS-масштабировании держит viewBox — svg_inline() в
+               ru_format.py дописывает его или width/height, чего не хватает. */
+            .rq .rq-head .rq-logo img { height: 36px; width: auto; }
+            .rq .rq-head .rq-logo svg { height: 36px; width: auto; }
+            .rq .rq-head .rq-tag { width: 50%; text-align: right; font-size: 8pt;
+                  color: #777; line-height: 1.35; }
+            .rq .rq-head-rule { border-bottom: 1px solid #bbb !important; margin: 0 0 14px 0;
+                  height: 0; font-size: 0; }
+
+            /* Счёт на оплату. */
+            .rq .rq-warn { font-size: 8pt; text-align: justify; margin-bottom: 14px; }
+            .rq .rq-bank td { border: 1px solid #000 !important; padding: 3px 5px;
+                  font-size: 9.5pt; }
+            .rq .rq-cap { font-size: 8pt; }
+            .rq .rq-strong { font-size: 11pt; font-weight: bold; }
+            .rq .rq-w-bic { width: 60px; }
+            .rq .rq-w-acc { width: 195px; }
+            .rq .rq-title { font-size: 15pt; font-weight: bold; margin: 20px 0 0 0; }
+            .rq .rq-rule { border-bottom: 2px solid #000 !important; margin: 2px 0 16px 0;
+                  height: 0; font-size: 0; }
+            .rq .rq-parties td { padding: 3px 0; font-size: 9.5pt; }
+            .rq .rq-parties .rq-lbl { width: 125px; padding-right: 8px; font-weight: bold; white-space: nowrap; }
+            .rq .rq-items { margin-top: 18px; }
+            .rq .rq-items th, .rq .rq-items td { border: 1px solid #000 !important;
+                  padding: 3px 5px; font-size: 9.5pt; }
+            .rq .rq-items th { font-weight: normal; text-align: center;
+                  background: #f2f2f2; }
+            .rq .rq-num { text-align: right; white-space: nowrap; }
+            .rq .rq-ctr { text-align: center; white-space: nowrap; }
+            .rq .rq-totals { margin-top: 12px; }
+            .rq .rq-totals td { padding: 3px 5px; font-size: 10pt; }
+            .rq .rq-totals .rq-t-lbl { text-align: right; }
+            .rq .rq-totals .rq-t-val { text-align: right; width: 130px;
+                  white-space: nowrap; }
+            .rq .rq-summary { margin-top: 16px; font-size: 10pt; }
+            /* Сумма прописью отделена от соседних строк <br/>; inline-block
+               даёт ей собственные поля сверху и снизу, не меняя разметку:
+               br до и после продолжают ломать строку как обычно. */
+            .rq .rq-summary b { display: inline-block; margin: 6px 0 6px 0; }
+            .rq .rq-purpose { margin-top: 20px; border: 1px solid #000 !important;
+                  padding: 10px 12px; font-size: 9.5pt; }
+            .rq .rq-purpose .rq-hdr { font-weight: bold; margin-bottom: 4px; }
+            .rq .rq-sign { margin-top: 34px; }
+            .rq .rq-sign td { font-size: 10pt; padding-top: 4px; }
+            .rq .rq-sign .rq-line { border-bottom: 1px solid #000 !important; width: 220px;
+                  text-align: center; }
+            /* Факсимиле садится НА линию подписи: отрицательный отступ
+               снизу поднимает линию под росчерк, как при живой подписи. */
+            .rq .rq-sig { height: 60px; margin-bottom: -14px; }
+            .rq .rq-foot { margin-top: 26px; font-size: 8pt; }
+
+            /* Акт сдачи-приёмки. */
+            .rq .rq-act-title { font-size: 14pt; font-weight: bold; margin: 20px 0 0 0; }
+            .rq .rq-act-sub { font-size: 11pt; font-weight: bold; margin: 6px 0 0 0; }
+            .rq .rq-act-text { margin-top: 16px; font-size: 10pt; text-align: justify; }
+            .rq .rq-act-sign { margin-top: 34px; }
+            .rq .rq-act-sign td { font-size: 10pt; padding: 2px 0; vertical-align: bottom; }
+            .rq .rq-act-sign .rq-act-role { font-weight: bold; }
+            .rq .rq-act-sign .rq-act-line { border-bottom: 1px solid #000 !important;
+                  height: 64px; text-align: center; }
+            .rq .rq-act-sign .rq-act-line .rq-sig { display: block; margin: 0 auto -14px auto; }
+            .rq .rq-act-sign .rq-act-under { font-size: 8pt; color: #555; text-align: center;
+                  padding-top: 3px; vertical-align: top; }
+        </style>
+    </template>
+
+    <!--
+        Шапка бланка. Вызов:
+            <t t-call="alphapi_print_ru.rq_header">
+                <t t-set="header" t-value="d['header']"/>
+            </t>
+        Словарь готовит res.company._rq_header_data(); пустой слоган — шапки нет.
+        Логотип: растр через <img>, SVG — фрагментом разметки (t-out получает
+        Markup и не экранирует его).
+    -->
+    <template id="rq_header">
+        <t t-if="header and header['show']">
+            <table class="rq-head">
+                <tr>
+                    <td class="rq-logo">
+                        <img t-if="header['logo_src']" t-att-src="header['logo_src']"/>
+                        <t t-elif="header['logo_svg']" t-out="header['logo_svg']"/>
+                    </td>
+                    <td class="rq-tag">
+                        <t t-foreach="header['tagline_lines']" t-as="tagline_line">
+                            <t t-out="tagline_line"/>
+                            <br t-if="not tagline_line_last"/>
+                        </t>
+                    </td>
+                </tr>
+            </table>
+            <div class="rq-head-rule"/>
+        </t>
+    </template>
+
+</odoo>

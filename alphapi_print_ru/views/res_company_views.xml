@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_company_form_signature" model="ir.ui.view">
+        <field name="name">res.company.form.signature</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_form"/>
+        <field name="arch" type="xml">
+            <field name="logo" position="after">
+                <field name="signature_image" widget="image" class="oe_avatar"
+                       options="{'size': [0, 90]}"/>
+                <field name="print_logo" widget="image" class="oe_avatar"
+                       options="{'size': [0, 90]}"/>
+            </field>
+            <!-- Слоган — текстовое поле, ему место в группе реквизитов,
+                 а не рядом с картинками-аватарами. -->
+            <field name="website" position="after">
+                <field name="print_tagline"
+                       placeholder="Первая строка | вторая строка"/>
+            </field>
+        </field>
+    </record>
+
+</odoo>
