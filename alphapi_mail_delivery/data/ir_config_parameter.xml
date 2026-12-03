@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- noupdate="1": настройки правят на месте (например, поднимают порцию,
+         когда релей разрешил больше), и обновление модуля не должно
+         возвращать их к заводским. -->
+    <data noupdate="1">
+        <record id="param_enabled" model="ir.config_parameter">
+            <field name="key">alphapi_mail_delivery.enabled</field>
+            <field name="value">1</field>
+        </record>
+        <record id="param_queue_batch" model="ir.config_parameter">
+            <field name="key">alphapi_mail_delivery.queue_batch</field>
+            <field name="value">40</field>
+        </record>
+        <record id="param_retry_steps" model="ir.config_parameter">
+            <field name="key">alphapi_mail_delivery.retry_steps</field>
+            <field name="value">2,5,15,30,60,120</field>
+        </record>
+        <record id="param_give_up_hours" model="ir.config_parameter">
+            <field name="key">alphapi_mail_delivery.give_up_hours</field>
+            <field name="value">24</field>
+        </record>
+    </data>
+</odoo>

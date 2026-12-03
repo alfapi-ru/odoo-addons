@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2026 Альфа π (Sergey Pozdnyak)
+     License: LGPL-3 -->
+<odoo>
+
+    <!-- Форма расхода: кнопка «Сканировать чек» в шапке после второй кнопки
+         «Прикрепить квитанцию» и группа «Чек» с реквизитами (видна, когда чек
+         отсканирован). Каждое поле — один узел. -->
+    <record id="hr_expense_view_form_alphapi_receipt" model="ir.ui.view">
+        <field name="name">hr.expense.view.form.alphapi.receipt</field>
+        <field name="model">hr.expense</field>
+        <field name="inherit_id" ref="hr_expense.hr_expense_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header/widget[@name='attach_document'][last()]" position="after">
+                <widget name="alphapi_receipt_scan"/>
+            </xpath>
+            <xpath expr="//field[@name='description']/.." position="before">
+                <group string="Чек" name="alphapi_receipt"
+                       attrs="{'invisible': [('alphapi_receipt_fn', '=', False)]}">
+                    <group>
+                        <field name="alphapi_receipt_amount" widget="monetary"
+                               options="{'currency_field': 'company_currency_id'}"/>
+                        <field name="alphapi_receipt_local_dt"/>
+                        <field name="alphapi_receipt_op"/>
+                        <field name="alphapi_receipt_qr" groups="base.group_no_one"/>
+                    </group>
+                    <group>
+                        <field name="alphapi_receipt_fn"/>
+                        <field name="alphapi_receipt_fd"/>
+                        <field name="alphapi_receipt_fp"/>
+                        <field name="alphapi_receipt_can_detach" invisible="1"/>
+                        <button name="alphapi_receipt_detach" type="object"
+                                string="Открепить чек" class="btn-secondary"
+                                confirm="Открепить чек от расхода? Реквизиты чека очистятся, фото и другие вложения останутся на расходе."
+                                attrs="{'invisible': [('alphapi_receipt_can_detach', '=', False)]}"/>
+                    </group>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Поиск расходов: фильтр «Без чека» (ни одного вложения) отдельной группой,
+         чтобы не складывался через «или» с «К отчёту» и «Отклонено». -->
+    <record id="hr_expense_view_search_alphapi_receipt" model="ir.ui.view">
+        <field name="name">hr.expense.view.search.alphapi.receipt</field>
+        <field name="model">hr.expense</field>
+        <field name="inherit_id" ref="hr_expense.hr_expense_view_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='refused']" position="after">
+                <separator/>
+                <filter string="Без чека" name="alphapi_no_attachment"
+                        domain="[('alphapi_has_attachment', '=', False)]"
+                        help="Расходы, к которым не приложено ни одного файла: ни фото, ни PDF чека"/>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

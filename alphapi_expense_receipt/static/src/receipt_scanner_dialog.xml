@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2026 Альфа π (Sergey Pozdnyak)
+     License: LGPL-3 -->
+<templates xml:space="preserve">
+
+    <t t-name="alphapi_expense_receipt.ReceiptScannerDialog" owl="1">
+        <Dialog size="'md'" title="'Наведите камеру на QR-код чека'" withBodyPadding="false">
+            <div class="o_alphapi_scanner">
+                <video t-ref="video" muted="true" autoplay="true" playsinline="true"
+                       class="o_alphapi_scanner_video" t-on-click="(ev) => this.onVideoTap(ev)"/>
+                <canvas t-ref="overlay" class="o_alphapi_scanner_overlay"/>
+                <div t-if="state.status === 'scanning'" class="o_alphapi_scanner_target">
+                    <div class="o_alphapi_scanner_line"/>
+                </div>
+                <div t-if="state.status === 'starting'" class="o_alphapi_scanner_center text-white">
+                    Включаю камеру…
+                </div>
+                <div t-if="state.status === 'scanning'" class="o_alphapi_scanner_tools">
+                    <t t-foreach="state.zoomLevels" t-as="level" t-key="level">
+                        <button type="button"
+                                t-attf-class="btn btn-sm #{state.zoom === level ? 'btn-light' : (level === 2 &amp;&amp; state.hintKind === 'small' ? 'btn-warning' : 'btn-outline-light')}"
+                                t-on-click="() => this.setZoom(level)"><t t-esc="level"/>×</button>
+                    </t>
+                    <button t-if="state.torchAvailable" type="button"
+                            t-attf-class="btn btn-sm #{state.torch ? 'btn-light' : 'btn-outline-light'}"
+                            t-on-click="() => this.toggleTorch()" title="Фонарик">
+                        <i class="fa fa-bolt" role="img" aria-label="Фонарик"/>
+                    </button>
+                </div>
+            </div>
+            <div class="px-3 pt-2 pb-1">
+                <p t-if="state.status === 'error'" class="text-danger mb-1" t-esc="state.error"/>
+                <p t-if="state.status === 'scanning'"
+                   t-attf-class="mb-1 fw-bold #{state.hintKind === 'search' ? 'text-muted' : (state.hintKind === 'found' ? 'text-success' : 'text-warning')}"
+                   t-esc="state.hint"/>
+                <p class="mb-0 small text-muted">
+                    Коснитесь экрана — камера сфокусируется в этой точке. Не ловится — сфотографируйте QR крупно.
+                </p>
+            </div>
+            <t t-set-slot="footer" owl="1">
+                <button type="button" class="btn btn-secondary" t-on-click="() => this.onPhoto()">
+                    <i class="fa fa-camera me-1" role="img" aria-label="Фото" title="Фото"/>Сфотографировать чек
+                </button>
+                <button type="button" class="btn btn-secondary" t-on-click="() => this.props.close()">Отмена</button>
+            </t>
+        </Dialog>
+    </t>
+
+</templates>

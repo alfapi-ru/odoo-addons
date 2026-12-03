@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2026 Альфа π (Sergey Pozdnyak)
+     License: LGPL-3 -->
+<templates xml:space="preserve">
+
+    <!-- Расширение (не primary): кнопки должны попасть в штатные hr_expense_tree и
+         hr_expense_kanban. Встаём перед штатной «Сканировать/Загрузить». На телефоне —
+         крупная основная кнопка, на компьютере — вторичная. Только для hr.expense:
+         тот же шаблон рисует кнопки списка отчётов. -->
+    <t t-inherit="hr_expense.ListButtons" t-inherit-mode="extension" owl="1">
+        <xpath expr="//button[hasclass('o_button_upload_expense')]" position="before">
+            <t t-if="isExpense">
+                <button type="button" class="d-inline d-md-none btn btn-primary mx-1 o_alphapi_receipt_scan"
+                        t-on-click.prevent="onAlphapiScanReceipt">
+                    <i class="fa fa-qrcode me-1" role="img" aria-label="QR" title="QR"/>Сканировать чек
+                </button>
+                <button type="button" class="d-none d-md-inline btn btn-secondary mx-1 o_alphapi_receipt_scan"
+                        t-on-click.prevent="onAlphapiScanReceipt">
+                    <i class="fa fa-qrcode me-1" role="img" aria-label="QR" title="QR"/>Сканировать чек
+                </button>
+            </t>
+        </xpath>
+    </t>
+
+    <t t-inherit="hr_expense.KanbanButtons" t-inherit-mode="extension" owl="1">
+        <xpath expr="//button[hasclass('o_button_upload_expense')]" position="before">
+            <t t-if="isExpense">
+                <button type="button" class="d-inline d-md-none btn btn-primary mx-1 o_alphapi_receipt_scan"
+                        t-on-click.prevent="onAlphapiScanReceipt">
+                    <i class="fa fa-qrcode me-1" role="img" aria-label="QR" title="QR"/>Сканировать чек
+                </button>
+                <button type="button" class="d-none d-md-inline btn btn-secondary mx-1 o_alphapi_receipt_scan"
+                        t-on-click.prevent="onAlphapiScanReceipt">
+                    <i class="fa fa-qrcode me-1" role="img" aria-label="QR" title="QR"/>Сканировать чек
+                </button>
+            </t>
+        </xpath>
+    </t>
+
+</templates>

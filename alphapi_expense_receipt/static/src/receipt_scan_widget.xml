@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2026 Альфа π (Sergey Pozdnyak)
+     License: LGPL-3 -->
+<templates xml:space="preserve">
+
+    <t t-name="alphapi_expense_receipt.ReceiptScanWidget" owl="1">
+        <button type="button"
+                t-attf-class="btn o_alphapi_receipt_scan #{hasReceipt ? 'btn-secondary' : 'btn-primary'}"
+                t-att-disabled="state.busy"
+                t-on-click="onClick">
+            <i class="fa fa-qrcode me-1" role="img" aria-label="QR" title="QR"/>
+            <span>Сканировать чек</span>
+        </button>
+    </t>
+
+</templates>
