@@ -3,7 +3,9 @@
 Modules we built for our own work and for our clients, open to everyone who works
 with Odoo. Each module lives in its own folder and is described in its README.
 
-The branch name is the Odoo version: `16.0` is for Odoo 16, `18.0` is for Odoo 18.
+The branch name is the Odoo version:
+[`16.0`](https://github.com/alfapi-ru/odoo-addons/tree/16.0) is for Odoo 16,
+[`18.0`](https://github.com/alfapi-ru/odoo-addons/tree/18.0) is for Odoo 18.
 A module lives in the branch of the version it runs on in production, so the
 branches hold different modules. This is the `16.0` branch.
 
