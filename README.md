@@ -15,6 +15,9 @@ branches hold different modules. This is the `18.0` branch.
 
 ## License and support
 
-LGPL-3 (see `LICENSE`), provided as is. Questions and bug reports are welcome in Issues.
+LGPL-3 (see `LICENSE`) unless a module states otherwise: a module that extends an
+AGPL-3 module of the Odoo Community Association is itself under AGPL-3, and says so in
+its manifest and README. Everything is provided as is. Questions and bug reports are
+welcome in Issues.
 
 Website: [alfapi.ru](https://alfapi.ru) · email: tech@alfapi.ru
