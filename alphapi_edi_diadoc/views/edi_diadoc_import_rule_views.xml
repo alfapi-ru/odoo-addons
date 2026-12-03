@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_edi_diadoc_import_rule_list" model="ir.ui.view">
+        <field name="name">edi.diadoc.import.rule.list</field>
+        <field name="model">edi.diadoc.import.rule</field>
+        <field name="arch" type="xml">
+            <tree string="Правила импорта УПД" editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="keyword"/>
+                <field name="product_id"/>
+                <field name="active" widget="boolean_toggle"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="action_edi_diadoc_import_rule" model="ir.actions.act_window">
+        <field name="name">Правила импорта УПД</field>
+        <field name="res_model">edi.diadoc.import.rule</field>
+        <field name="view_mode">tree</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smile">
+                Первое совпадение ключевого слова в наименовании строки УПД выигрывает —
+                по порядку сверху вниз. Строка без совпадения попадёт на счёт «по
+                умолчанию», указанный в визарде «Импорт УПД из Диадока».
+            </p>
+        </field>
+    </record>
+
+    <!-- Справочник — это настройка, поэтому живёт в «Конфигурации», а не рядом
+         с операциями. Раздел Финансы → Конфигурация открыт группе «Финансы /
+         Бухгалтер», которая есть у бухгалтерии — доступ не теряется. -->
+    <menuitem id="menu_edi_diadoc_import_rule"
+              name="Правила импорта УПД (Диадок)"
+              parent="account.menu_finance_configuration"
+              action="action_edi_diadoc_import_rule"
+              groups="alphapi_edi_diadoc.group_edi_diadoc_user"
+              sequence="90"/>
+</odoo>

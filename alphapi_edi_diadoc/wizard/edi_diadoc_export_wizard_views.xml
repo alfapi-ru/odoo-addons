@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Окно показывается только когда часть счетов пропущена: сводка + скачивание.
+         При полном успехе файл скачивается сразу, без окна. -->
+    <record id="view_edi_diadoc_export_wizard_form" model="ir.ui.view">
+        <field name="name">edi.diadoc.export.wizard.form</field>
+        <field name="model">edi.diadoc.export.wizard</field>
+        <field name="arch" type="xml">
+            <form string="УПД 5.03 (Контур.Диадок)">
+                <div class="alert alert-warning" role="status">
+                    <field name="validation_message" nolabel="1" readonly="1"/>
+                </div>
+                <field name="xml_filename" invisible="1"/>
+                <field name="xml_file" invisible="1"/>
+                <div class="text-center mt16 mb16">
+                    <button name="action_download" type="object"
+                            string="⬇  Скачать файл" class="btn-primary btn-lg"/>
+                </div>
+                <footer>
+                    <button string="Закрыть" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <!-- Пункт «Действия» (⚙) на списке и форме счетов — сразу запускает генерацию -->
+    <record id="action_edi_diadoc_generate_server" model="ir.actions.server">
+        <field name="name">Сформировать УПД 5.03 (Диадок)</field>
+        <field name="model_id" ref="account.model_account_move"/>
+        <field name="binding_model_id" ref="account.model_account_move"/>
+        <field name="binding_view_types">list,form</field>
+        <field name="groups_id" eval="[(4, ref('alphapi_edi_diadoc.group_edi_diadoc_user'))]"/>
+        <field name="state">code</field>
+        <field name="code">action = records.action_edi_diadoc_generate()</field>
+    </record>
+</odoo>

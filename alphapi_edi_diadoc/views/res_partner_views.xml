@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- КПП для УПД — только если в базе нет внешнего поля КПП (iec / kpp):
+         иначе на форме было бы два КПП. Скрыт у контактных лиц организации
+         (не компания и есть родитель): в УПД идёт головная карточка. -->
+    <record id="view_partner_form_edi_kpp" model="ir.ui.view">
+        <field name="name">res.partner.form.edi.kpp</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <field name="vat" position="after">
+                <field name="x_edi_kpp_visible" invisible="1"/>
+                <field name="x_edi_kpp"
+                       attrs="{'invisible': ['|', ('x_edi_kpp_visible', '=', False), '&amp;', ('is_company', '=', False), ('parent_id', '!=', False)]}"/>
+            </field>
+        </field>
+    </record>
+</odoo>

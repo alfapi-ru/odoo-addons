@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Стартовые коды ОКЕИ для физических единиц измерения.
+     ВАЖНО: «Units/Штука» намеренно НЕ заполняется — услуги по формату выводятся
+     без единицы/количества. Для товаров, продаваемых в штуках, задайте ОКЕИ 796
+     на соответствующей единице вручную. noupdate=1: правки администратора не
+     перезатираются при обновлении модуля. -->
+<odoo noupdate="1">
+    <record id="uom.product_uom_kgm" model="uom.uom">
+        <field name="x_okei_code">166</field>
+    </record>
+    <record id="uom.product_uom_gram" model="uom.uom">
+        <field name="x_okei_code">163</field>
+    </record>
+    <record id="uom.product_uom_ton" model="uom.uom">
+        <field name="x_okei_code">168</field>
+    </record>
+    <record id="uom.product_uom_litre" model="uom.uom">
+        <field name="x_okei_code">112</field>
+    </record>
+    <record id="uom.product_uom_meter" model="uom.uom">
+        <field name="x_okei_code">006</field>
+    </record>
+    <record id="uom.product_uom_km" model="uom.uom">
+        <field name="x_okei_code">008</field>
+    </record>
+    <record id="uom.product_uom_cm" model="uom.uom">
+        <field name="x_okei_code">004</field>
+    </record>
+    <record id="uom.product_uom_hour" model="uom.uom">
+        <field name="x_okei_code">356</field>
+    </record>
+    <record id="uom.product_uom_day" model="uom.uom">
+        <field name="x_okei_code">359</field>
+    </record>
+</odoo>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_edi_diadoc_import_wizard_form" model="ir.ui.view">
+        <field name="name">edi.diadoc.import.wizard.form</field>
+        <field name="model">edi.diadoc.import.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Импорт УПД из Диадока">
+                <div class="alert alert-info" role="alert"
+                     attrs="{'invisible': [('state', '!=', 'draft')]}">
+                    Загрузите один или несколько XML УПД 5.03 (можно .zip с несколькими
+                    файлами внутри). Кнопка «Предпросмотр» разберёт файлы и покажет таблицу
+                    по каждому — <b>в базу при этом ничего не пишется</b>. Счёт для строк
+                    без правила разнесения можно будет задать отдельно по каждому файлу.
+                    Запись — только по кнопке «Импортировать», и всегда черновиком:
+                    проводить документ — руками, после проверки строк и счетов.
+                </div>
+                <group>
+                    <field name="attachment_ids" widget="many2many_binary"
+                           attrs="{'readonly': [('state', '=', 'imported')]}"/>
+                    <field name="journal_count" invisible="1"/>
+                    <field name="journal_id"
+                           attrs="{'invisible': [('journal_count', '&lt;', 2)],
+                                   'readonly': [('state', '=', 'imported')]}"/>
+                    <field name="fallback_account_id"
+                           attrs="{'readonly': [('state', '=', 'imported')]}"/>
+                    <field name="state" invisible="1"/>
+                </group>
+                <field name="result_html" readonly="1"
+                       attrs="{'invisible': [('state', '=', 'draft')]}"/>
+                <field name="line_ids" attrs="{'invisible': [('state', '=', 'draft')]}">
+                    <tree editable="bottom" create="0" delete="0" decoration-muted="status == 'skip'">
+                        <field name="filename" readonly="1"/>
+                        <field name="doc_number" string="Номер" readonly="1"/>
+                        <field name="doc_date" string="Дата" readonly="1"/>
+                        <field name="seller_name" string="Поставщик" readonly="1"/>
+                        <field name="line_count" string="Строк" readonly="1"/>
+                        <field name="fallback_count" string="Без правила" readonly="1"/>
+                        <field name="amount_total" string="Сумма" readonly="1"/>
+                        <field name="currency_id" invisible="1"/>
+                        <field name="account_id" string="Счёт для строк без правила"
+                               attrs="{'readonly': [('status', '=', 'done')]}"/>
+                        <field name="status" widget="badge"
+                               decoration-success="status == 'done'"
+                               decoration-info="status == 'ok'"
+                               decoration-muted="status == 'skip'"
+                               decoration-danger="status == 'error'"
+                               readonly="1"/>
+                        <field name="message" string="Сообщение" readonly="1"/>
+                    </tree>
+                </field>
+                <footer>
+                    <button name="action_preview" type="object" string="Предпросмотр"
+                            attrs="{'invisible': [('state', '!=', 'draft')]}"
+                            class="btn-primary"/>
+                    <button name="action_preview" type="object" string="Обновить предпросмотр"
+                            attrs="{'invisible': [('state', '!=', 'previewed')]}"
+                            class="btn-outline-secondary"/>
+                    <button name="action_import" type="object" string="Импортировать"
+                            attrs="{'invisible': [('state', '!=', 'previewed')]}"
+                            class="btn-primary"/>
+                    <button string="Закрыть" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_edi_diadoc_import_wizard" model="ir.actions.act_window">
+        <field name="name">Импорт УПД из Диадока</field>
+        <field name="res_model">edi.diadoc.import.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem id="menu_edi_diadoc_import_wizard"
+              name="Импорт УПД из Диадока"
+              parent="account.menu_finance_payables"
+              action="action_edi_diadoc_import_wizard"
+              groups="alphapi_edi_diadoc.group_edi_diadoc_user"
+              sequence="15"/>
+</odoo>

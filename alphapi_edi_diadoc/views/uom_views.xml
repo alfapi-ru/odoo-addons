@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Код ОКЕИ в форме единицы измерения -->
+    <record id="product_uom_form_edi_okei" model="ir.ui.view">
+        <field name="name">uom.uom.form.edi.okei</field>
+        <field name="model">uom.uom</field>
+        <field name="inherit_id" ref="uom.product_uom_form_view"/>
+        <field name="arch" type="xml">
+            <field name="factor_inv" position="after">
+                <field name="x_okei_code"/>
+            </field>
+        </field>
+    </record>
+</odoo>

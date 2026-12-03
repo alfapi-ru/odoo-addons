@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Основание передачи (графа [8] УПД / элемент ОснПер формата 5.03).
+         Три реквизита заполняются автоматически из заказа-источника; менеджер
+         правит их руками, когда основанием служит договор или спецификация. -->
+    <record id="view_move_form_edi_basis" model="ir.ui.view">
+        <field name="name">account.move.form.edi.basis</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@id='other_tab']" position="inside">
+                <group string="Основание передачи (УПД)"
+                       name="edi_diadoc_basis"
+                       attrs="{'invisible': [('move_type', 'not in', ('out_invoice', 'out_refund'))]}">
+                    <field name="x_edi_basis_doc_name"/>
+                    <field name="x_edi_basis_doc_number"/>
+                    <field name="x_edi_basis_doc_date"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_edi_diadoc_export_wizard_user,edi.diadoc.export.wizard.user,model_edi_diadoc_export_wizard,group_edi_diadoc_user,1,1,1,1
+access_edi_diadoc_export_wizard_manager,edi.diadoc.export.wizard.manager,model_edi_diadoc_export_wizard,group_edi_diadoc_manager,1,1,1,1
+access_edi_diadoc_import_wizard_user,edi.diadoc.import.wizard.user,model_edi_diadoc_import_wizard,group_edi_diadoc_user,1,1,1,1
+access_edi_diadoc_import_wizard_manager,edi.diadoc.import.wizard.manager,model_edi_diadoc_import_wizard,group_edi_diadoc_manager,1,1,1,1
+access_edi_diadoc_import_rule_user,edi.diadoc.import.rule.user,model_edi_diadoc_import_rule,group_edi_diadoc_user,1,1,1,0
+access_edi_diadoc_import_rule_manager,edi.diadoc.import.rule.manager,model_edi_diadoc_import_rule,group_edi_diadoc_manager,1,1,1,1
+access_edi_diadoc_import_line_user,edi.diadoc.import.line.user,model_edi_diadoc_import_line,group_edi_diadoc_user,1,1,1,1
+access_edi_diadoc_import_line_manager,edi.diadoc.import.line.manager,model_edi_diadoc_import_line,group_edi_diadoc_manager,1,1,1,1
