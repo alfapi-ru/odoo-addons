@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_purchase_bill_link_wizard_invoice,purchase.bill.link.wizard.invoice,model_purchase_bill_link_wizard,account.group_account_invoice,1,1,1,1
+access_purchase_bill_link_wizard_manager,purchase.bill.link.wizard.manager,model_purchase_bill_link_wizard,account.group_account_manager,1,1,1,1
+access_purchase_bill_link_line_invoice,purchase.bill.link.line.invoice,model_purchase_bill_link_line,account.group_account_invoice,1,1,1,1
+access_purchase_bill_link_line_manager,purchase.bill.link.line.manager,model_purchase_bill_link_line,account.group_account_manager,1,1,1,1
+access_purchase_bill_link_purchase_order_invoice,purchase.order.read.for.bill.link.invoice,purchase.model_purchase_order,account.group_account_invoice,1,0,0,0
+access_purchase_bill_link_purchase_order_manager,purchase.order.read.for.bill.link.manager,purchase.model_purchase_order,account.group_account_manager,1,0,0,0
+access_purchase_bill_link_purchase_order_line_invoice,purchase.order.line.read.for.bill.link.invoice,purchase.model_purchase_order_line,account.group_account_invoice,1,0,0,0
+access_purchase_bill_link_purchase_order_line_manager,purchase.order.line.read.for.bill.link.manager,purchase.model_purchase_order_line,account.group_account_manager,1,0,0,0

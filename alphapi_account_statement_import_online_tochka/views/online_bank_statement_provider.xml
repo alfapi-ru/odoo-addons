@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+    Copyright 2026 Альфа π (Sergey Pozdnyak)
+    License AGPL-3.
+-->
+<odoo>
+    <record model="ir.ui.view" id="online_bank_statement_provider_form">
+        <field name="name">online.bank.statement.provider.form.tochka</field>
+        <field name="model">online.bank.statement.provider</field>
+        <field
+            name="inherit_id"
+            ref="account_statement_import_online.online_bank_statement_provider_form"
+        />
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='main']" position="inside">
+                <group
+                    name="tochka"
+                    string="Точка"
+                    attrs="{'invisible': [('service', '!=', 'tochka')]}"
+                >
+                    <field
+                        name="password"
+                        string="JWT-ключ"
+                        password="True"
+                        placeholder="Настройки → Интеграции → Сгенерировать JWT-ключ (право ReadStatements)"
+                    />
+                    <field
+                        name="certificate_chain"
+                        string="Корневой сертификат"
+                        placeholder="-----BEGIN CERTIFICATE----- ... -----END CERTIFICATE-----&#10;Корневой сертификат Минцифры России. Нужен, если на сервере он не установлен: без него банк недоступен."
+                    />
+                    <field
+                        name="tochka_run_hours"
+                        string="Часы запуска"
+                        placeholder="9,12,15,18,21"
+                    />
+                    <field name="tochka_overlap_days" string="Запас перекрытия, дней" />
+                    <field
+                        name="tochka_max_backfill_days"
+                        string="Предельная глубина догрузки, дней"
+                    />
+                    <div colspan="2" class="text-muted">
+                        Расчётный счёт берётся из банковского счёта журнала — поле
+                        «Номер счёта» выше. БИК подставляется банка Точка
+                        (044525104), если у банковского счёта не указан другой.
+                    </div>
+                    <div colspan="2" class="text-muted">
+                        Часы запуска считаются по часовому поясу этой карточки (пусто
+                        — по поясу пользователя, затем компании, затем UTC). Пока часы
+                        заполнены, «Интервал» на Точку не влияет; очистите часы, чтобы
+                        вернуться к загрузке по интервалу. Запас перекрытия и предельная
+                        глубина — про догрузку пропущенного после сбоя: период
+                        начинается с последней строки выписки в журнале минус запас, но
+                        не глубже указанного числа дней. Повторно загруженные операции
+                        строки не задваивают.
+                    </div>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>

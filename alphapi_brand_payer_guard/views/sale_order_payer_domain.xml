@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Copyright 2026 Альфа π (Sergey Pozdnyak). License AGPL-3. -->
+    <!--
+        Домен поля «Адрес выставления» (Плательщик) на заказе продажи.
+
+        Штатно поле показывает контакты, не связанные с брендом (менеджер видит
+        «все контакты» и при этом не может выбрать юрлицо бренда: оно стоит
+        отдельной верхнеуровневой карточкой и связано с брендом только через
+        группу OCA company_group, в дерево контактов клиента не входит).
+
+        Новый домен ограничивает выбор осмысленным набором:
+        - дерево контактов выбранного клиента (сам клиент + дочерние контакты);
+        - юридические лица группы бренда (company_group_id = выбранный клиент).
+        Фильтр по компании сохранён. Для обычного (не брендового) клиента вторая
+        ветка пуста — поведение как у дерева клиента.
+
+        Используются только штатные поля sale.order (partner_id, company_id),
+        уже присутствующие в базовой форме, и поле группы из модуля OCA.
+    -->
+    <record id="view_sale_order_form_payer_domain" model="ir.ui.view">
+        <field name="name">sale.order.form.brand.payer.domain</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='partner_details']/field[@name='partner_invoice_id']" position="attributes">
+                <attribute name="domain">['&amp;', '|', ('company_id', '=', False), ('company_id', '=', company_id), '|', ('id', 'child_of', partner_id), ('company_group_id', '=', partner_id)]</attribute>
+            </xpath>
+        </field>
+    </record>
+</odoo>

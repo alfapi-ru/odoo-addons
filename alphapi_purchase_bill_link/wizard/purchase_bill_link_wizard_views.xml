@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_purchase_bill_link_wizard_form" model="ir.ui.view">
+        <field name="name">purchase.bill.link.wizard.form</field>
+        <field name="model">purchase.bill.link.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Связать с заказом">
+                <div class="alert alert-info" role="alert">
+                    Заказ подставился сам, только если у поставщика ровно один
+                    незакрытый заказ и его итог совпадает с итогом документа —
+                    иначе выберите заказ вручную, строки подберутся сразу
+                    после выбора. В скобках у заказа — выставляли ли по нему
+                    счёт. Заказ шапки — фильтр по умолчанию для новых строк:
+                    строки ниже могут ссылаться и на другие заказы того же
+                    поставщика, для этого поменяйте «Заказ» прямо в строке;
+                    выбранное вручную сменой заказа в шапке не сбивается.
+                    Сумма каждой строки документа не
+                    меняется применением визарда ни при каком варианте
+                    количества (сопоставление и расчёт ведутся по сумме БЕЗ
+                    НАЛОГА — не путайте колонку с гросс-суммой из УПД).
+                </div>
+                <group>
+                    <field name="move_id" invisible="1"/>
+                    <field name="currency_id" invisible="1"/>
+                    <field name="candidate_order_ids" invisible="1"/>
+                    <field name="partner_id"/>
+                    <!-- context: показать статус выставления счетов прямо в
+                         названии заказа (models/purchase_order.py). Без флага
+                         в списке лежат неотличимые P000xx — и открытые, и
+                         давно закрытые счетами. -->
+                    <field name="purchase_order_id"
+                           context="{'purchase_bill_link_show_status': 1}"/>
+                </group>
+                <field name="line_ids">
+                    <tree editable="bottom" create="0" delete="0"
+                          decoration-danger="not can_apply" decoration-warning="can_apply and note">
+                        <!-- force_save="1" на КАЖДОМ readonly-поле, чьё
+                             значение обязано доехать до сервера. Веб-клиент
+                             Odoo readonly-поля в create/write не отправляет
+                             вовсе, поэтому без этого атрибута строка визарда
+                             сохранялась без `move_line_id` (обязательное!) и
+                             «Применить» падало «обязательное поле не задано».
+                             Тесты этого не ловят: они пишут записи напрямую,
+                             минуя клиент. Тот же приём — в ядре Odoo на
+                             `display_type` строк счёта. Вычисляемые поля
+                             (can_apply, note, qty_remaining, computed_*) и
+                             related (currency_id) пересчитываются на сервере
+                             и force_save не требуют. -->
+                        <field name="move_line_id" invisible="1" force_save="1"/>
+                        <field name="currency_id" invisible="1"/>
+                        <field name="can_apply" invisible="1"/>
+                        <field name="note" invisible="1"/>
+                        <field name="initial_purchase_line_id" invisible="1" force_save="1"/>
+                        <field name="suggested_purchase_line_id" invisible="1" force_save="1"/>
+                        <field name="name" string="Наименование" readonly="1" force_save="1"/>
+                        <field name="doc_quantity" string="Кол-во по документу"
+                               readonly="1" force_save="1"/>
+                        <field name="doc_amount" string="Сумма без налога"
+                               readonly="1" force_save="1"/>
+                        <field name="order_id" string="Заказ"
+                               context="{'purchase_bill_link_show_status': 1}"/>
+                        <field name="purchase_line_id" string="Строка заказа"/>
+                        <field name="qty_remaining" string="Остаток по заказу" readonly="1"/>
+                        <field name="qty_source" string="Количество"/>
+                        <field name="computed_quantity" string="К записи (кол-во)" readonly="1"/>
+                        <field name="computed_price_unit" string="К записи (цена)" readonly="1"/>
+                    </tree>
+                </field>
+                <!-- Предупреждения вынесены из таблицы под неё. Колонкой они
+                     сжимались в нечитаемый столбик в 8 символов шириной (на
+                     живом документе — «Продукт и счёт строки будут заменены…»
+                     в 12 строк). Строка в таблице по-прежнему подсвечена
+                     жёлтым/красным, а текст читается здесь. -->
+                <field name="warning_summary" nolabel="1" widget="html"
+                       attrs="{'invisible': [('warning_summary', '=', False)]}"/>
+                <footer>
+                    <button name="action_apply" type="object" string="Применить"
+                            class="btn-primary"/>
+                    <button string="Закрыть" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_purchase_bill_link_wizard" model="ir.actions.act_window">
+        <field name="name">Связать с заказом</field>
+        <field name="res_model">purchase.bill.link.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Кнопка видна только на черновике счёта поставщика: визард сам ещё
+         раз проверяет move_type/state (default_get), эта видимость — только
+         чтобы не предлагать инструмент там, где он заведомо откажет. -->
+    <record id="view_move_form_purchase_bill_link" model="ir.ui.view">
+        <field name="name">account.move.form.purchase.bill.link</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="%(alphapi_purchase_bill_link.action_purchase_bill_link_wizard)d"
+                        type="action" string="Связать с заказом"
+                        attrs="{'invisible': ['|',
+                                ('move_type', '!=', 'in_invoice'),
+                                ('state', '!=', 'draft')]}"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
