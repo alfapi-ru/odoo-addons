@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_alphapi_contract_type_tree" model="ir.ui.view">
+        <field name="name">alphapi.contract.type.tree</field>
+        <field name="model">alphapi.contract.type</field>
+        <field name="arch" type="xml">
+            <tree editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="code"/>
+                <field name="direction"/>
+                <field name="number_mask"/>
+                <field name="number_preview"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_alphapi_contract_type_form" model="ir.ui.view">
+        <field name="name">alphapi.contract.type.form</field>
+        <field name="model">alphapi.contract.type</field>
+        <field name="arch" type="xml">
+            <form string="Вид договора">
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" placeholder="напр. Партнёрский"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="code"/>
+                            <field name="direction" widget="radio"/>
+                        </group>
+                        <group>
+                            <field name="number_mask"/>
+                            <field name="number_preview"/>
+                        </group>
+                    </group>
+                    <div class="alert alert-info" role="alert">
+                        <b>Зачем нужен вид.</b> Вид договора — это конструктор номера:
+                        при создании договора номер собирается сам по «Шаблону номера»,
+                        и внутрь него встаёт «Код в номере» — как «П» в привычном
+                        <code>110-П-08-2026</code>. Порядковый номер <code>{n}</code> —
+                        сквозной за год (дубликатов, как при ручной нумерации, больше не будет),
+                        у исходящих и входящих счётчики свои.
+                        Кубики шаблона: <code>{n}</code> — порядковый номер,
+                        <code>{code}</code> — код вида, <code>{mm}</code> — месяц,
+                        <code>{yyyy}</code> / <code>{yy}</code> — год.
+                        Позже к виду добавится и шаблон печатной формы Word.
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_contract_type" model="ir.actions.act_window">
+        <field name="name">Виды договоров</field>
+        <field name="res_model">alphapi.contract.type</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Виды договоров — конструктор номера</p>
+            <p>Вид задаёт код внутри номера («П» в 110-П-08-2026) и шаблон его сборки.</p>
+        </field>
+    </record>
+
+    <menuitem id="menu_contract_type" name="Виды договоров"
+              parent="menu_contract_config" action="action_contract_type" sequence="10"
+              groups="sales_team.group_sale_manager"/>
+
+    <record id="view_contract_legend_settings_form" model="ir.ui.view">
+        <field name="name">alphapi.contract.legend.settings.form</field>
+        <field name="model">alphapi.contract.legend.settings</field>
+        <field name="arch" type="xml">
+            <form string="Значения цветов">
+                <group>
+                    <field name="status_off_track"/>
+                    <field name="status_at_risk"/>
+                    <field name="status_on_track"/>
+                    <field name="status_on_hold"/>
+                    <field name="status_to_define"/>
+                </group>
+                <div class="text-muted">
+                    Названия показываются при клике по цветной точке на карточке договора.
+                    Точка про документ: подписан ли и есть ли оригинал. Деньги показывает бейдж оплаты.
+                </div>
+                <footer>
+                    <button name="action_save" type="object" string="Сохранить" class="btn-primary"/>
+                    <button string="Отмена" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_contract_legend_settings" model="ir.actions.act_window">
+        <field name="name">Значения цветов</field>
+        <field name="res_model">alphapi.contract.legend.settings</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem id="menu_contract_legend" name="Значения цветов"
+              parent="menu_contract_config" action="action_contract_legend_settings" sequence="20"
+              groups="sales_team.group_sale_manager"/>
+
+</odoo>

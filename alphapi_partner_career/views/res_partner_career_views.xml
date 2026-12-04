@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_partner_career_form" model="ir.ui.view">
+        <field name="name">res.partner.form.career</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+
+            <!-- Смарт-кнопка «Карьера» в button_box.
+                 Показывается только когда career_root_id задан (= карточка в цепочке). -->
+            <div name="button_box" position="inside">
+                <button name="action_open_career"
+                        type="object"
+                        class="oe_stat_button"
+                        icon="fa-suitcase"
+                        attrs="{'invisible': [('career_root_id', '=', False)]}">
+                    <field name="career_count" widget="statinfo" string="Карьера"/>
+                </button>
+            </div>
+
+            <!-- Поля дат занятости — в блоке должности главной формы.
+                 Якорь = поле website: во всём combined arch (с учётом сторонней сборки) оно встречается
+                 РОВНО один раз и только в главной форме (не в inline-подформах child_*),
+                 поэтому вставка детерминирована и устойчива к перестановке вкладок.
+                 attrs скрывает даты у компаний (is_company присутствует в форме). -->
+            <xpath expr="//sheet//group//field[@name='website']" position="after">
+                <field name="career_root_id" invisible="1"/>
+                <field name="employment_date_start"
+                       attrs="{'invisible': [('is_company', '=', True)]}"
+                       string="Начало работы"/>
+                <field name="employment_date_end"
+                       attrs="{'invisible': [('is_company', '=', True)]}"
+                       string="Окончание работы"/>
+            </xpath>
+
+        </field>
+    </record>
+</odoo>

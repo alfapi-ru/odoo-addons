@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_phone_area_code_user,phone.area.code user,model_phone_area_code,base.group_user,1,0,0,0
+access_phone_area_code_pm,phone.area.code partner mgr,model_phone_area_code,base.group_partner_manager,1,1,1,0
+access_phone_area_code_mgr,phone.area.code mgr,model_phone_area_code,base.group_system,1,1,1,1
+access_phone_format_run_mgr,phone.format.run mgr,model_phone_format_run,base.group_system,1,1,1,1
+access_phone_format_run_line_mgr,phone.format.run.line mgr,model_phone_format_run_line,base.group_system,1,1,1,1
+access_phone_normalize_wizard_mgr,phone.normalize.wizard mgr,model_phone_normalize_wizard,base.group_system,1,1,1,1

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Иконка сайдбара сторонней темы интерфейса (icon_class, Remix Icon).
+         Выполняется при install и каждом upgrade; метод идемпотентен. -->
+    <function model="alphapi.contract" name="_setup_sidebar_icon"/>
+</odoo>

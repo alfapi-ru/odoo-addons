@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_alphapi_contract_tree" model="ir.ui.view">
+        <field name="name">alphapi.contract.tree</field>
+        <field name="model">alphapi.contract</field>
+        <field name="arch" type="xml">
+            <tree decoration-muted="state == 'terminated'" decoration-info="state == 'draft'">
+                <field name="progress_color" invisible="1"/>
+                <field name="progress_status" string="Состояние" nolabel="1" optional="show"
+                       widget="status_with_color" options="{'color_field': 'progress_color', 'hide_label': True}"/>
+                <field name="priority" widget="priority" optional="show" nolabel="1"/>
+                <field name="number_seq" optional="show"/>
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="brand_id" optional="show"/>
+                <field name="type_id" optional="show"/>
+                <field name="counterparty_number" optional="hide"/>
+                <field name="is_gov_contract" optional="hide"/>
+                <field name="date_signed" optional="show"/>
+                <field name="date_terminated" optional="hide"/>
+                <field name="user_id" optional="hide" widget="many2one_avatar_user"/>
+                <field name="currency_id" invisible="1"/>
+                <field name="amount_agreed" optional="hide"/>
+                <field name="amount_invoiced" optional="show"/>
+                <field name="amount_paid" optional="show"/>
+                <field name="amount_residual" optional="show"/>
+                <field name="payment_status" widget="badge"
+                       decoration-success="payment_status == 'paid'"
+                       decoration-warning="payment_status in ('partial', 'overpaid')"
+                       decoration-danger="payment_status == 'unpaid'"/>
+                <field name="state" widget="badge"
+                       decoration-success="state == 'signed'"
+                       decoration-info="state in ('draft','negotiation')"
+                       decoration-danger="state == 'terminated'"/>
+                <field name="activity_ids" widget="list_activity" string="Задания"
+                       optional="show"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_alphapi_contract_kanban" model="ir.ui.view">
+        <field name="name">alphapi.contract.kanban</field>
+        <field name="model">alphapi.contract</field>
+        <field name="arch" type="xml">
+            <kanban default_group_by="number_period" quick_create="false">
+                <field name="name"/>
+                <field name="number_period"/>
+                <field name="type_code"/>
+                <field name="partner_id"/>
+                <field name="event_id"/>
+                <field name="date_signed"/>
+                <field name="currency_id"/>
+                <field name="amount_agreed"/>
+                <field name="amount_invoiced"/>
+                <field name="amount_paid"/>
+                <field name="payment_status"/>
+                <field name="state"/>
+                <field name="has_scan"/>
+                <field name="user_id"/>
+                <field name="brand_id"/>
+                <field name="progress_status"/>
+                <field name="progress_color"/><field name="brand_enabled"/>
+                <field name="priority"/>
+                <field name="activity_ids"/>
+                <progressbar field="progress_status"
+                             colors='{"on_track": "success", "at_risk": "warning", "off_track": "danger", "on_hold": "info"}'/>
+                <templates>
+                    <t t-name="kanban-box">
+                        <div class="oe_kanban_global_click">
+                            <div class="oe_kanban_content">
+                                <div class="o_kanban_record_top">
+                                    <div class="o_kanban_record_headings">
+                                        <strong class="o_kanban_record_title">
+                                            <field name="name"/>
+                                        </strong>
+                                    </div>
+                                    <span class="badge rounded-pill text-bg-light"
+                                          t-if="record.type_code.raw_value">
+                                        <t t-esc="record.type_code.raw_value"/>
+                                    </span>
+                                </div>
+                                <div class="o_kanban_record_body d-flex flex-column align-items-start">
+                                    <div class="o_text_overflow fw-bold"><field name="partner_id"/></div>
+                                    <div class="o_text_overflow text-muted"
+                                         t-if="record.brand_enabled.raw_value and record.brand_id.raw_value and record.brand_id.value != record.partner_id.value">
+                                        <i class="fa fa-tag me-1" title="Бренд"/><field name="brand_id"/>
+                                    </div>
+                                    <div class="o_text_overflow text-muted"
+                                         t-if="record.event_id.raw_value">
+                                        <i class="fa fa-calendar me-1" title="Событие"/><field name="event_id"/>
+                                    </div>
+                                    <div>
+                                        <a name="action_filter_payment_status" type="object"
+                                           class="text-decoration-none"
+                                           title="Показать договоры с таким же статусом оплаты">
+                                            <field name="payment_status" widget="label_selection"
+                                                   options="{'classes': {'unpaid': 'danger', 'partial': 'warning', 'paid': 'success', 'overpaid': 'warning'}}"/>
+                                        </a>
+                                        <span class="text-muted ms-1">
+                                            <field name="amount_paid" widget="monetary"/>
+                                            <t t-if="record.amount_agreed.raw_value">
+                                                из <field name="amount_agreed" widget="monetary"/>
+                                            </t>
+                                            <t t-elif="record.amount_invoiced.raw_value">
+                                                из <field name="amount_invoiced" widget="monetary"/> выст.
+                                            </t>
+                                        </span>
+                                    </div>
+                                    <div t-if="record.state.raw_value != 'signed'">
+                                        <span class="badge text-bg-danger"
+                                              t-if="record.state.raw_value == 'terminated'">
+                                            <field name="state"/>
+                                        </span>
+                                        <span class="badge text-bg-info"
+                                              t-if="record.state.raw_value == 'draft' or record.state.raw_value == 'negotiation'">
+                                            <field name="state"/>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="o_kanban_record_bottom">
+                                    <div class="oe_kanban_bottom_left">
+                                        <field name="priority" widget="priority"/>
+                                        <field name="activity_ids" widget="kanban_activity"/>
+                                        <i class="fa fa-paperclip ms-1 text-muted" title="Скан загружен"
+                                           t-if="record.has_scan.raw_value"/>
+                                    </div>
+                                    <div class="oe_kanban_bottom_right">
+                                        <field name="progress_status" widget="project_state_selection"
+                                               options="{'color_field': 'progress_color', 'hide_label': 1}"/>
+                                        <field name="user_id" widget="many2one_avatar_user"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <!-- Отдельное представление «Задания»: строки — договоры, столбцы — типы
+         активностей, в ячейках запланированное. Даёт срез «что висит по всем
+         договорам» без захода в каждую карточку. -->
+    <record id="view_alphapi_contract_activity" model="ir.ui.view">
+        <field name="name">alphapi.contract.activity</field>
+        <field name="model">alphapi.contract</field>
+        <field name="arch" type="xml">
+            <activity string="Договоры">
+                <field name="user_id"/>
+                <templates>
+                    <div t-name="activity-box">
+                        <img t-att-src="activity_image('res.users', 'avatar_128', record.user_id.raw_value)"
+                             role="img" t-att-title="record.user_id.value"
+                             t-att-alt="record.user_id.value"/>
+                        <div>
+                            <field name="name" display="full" class="o_text_block o_text_bold"/>
+                            <field name="partner_id" muted="1" display="full" class="o_text_block"/>
+                        </div>
+                    </div>
+                </templates>
+            </activity>
+        </field>
+    </record>
+
+    <record id="view_alphapi_contract_form" model="ir.ui.view">
+        <field name="name">alphapi.contract.form</field>
+        <field name="model">alphapi.contract</field>
+        <field name="arch" type="xml">
+            <form string="Договор">
+                <header>
+                    <button name="action_to_negotiation" type="object" string="На согласование"
+                            attrs="{'invisible': [('state', '!=', 'draft')]}"/>
+                    <button name="action_sign" type="object" string="Подписан" class="btn-primary"
+                            attrs="{'invisible': [('state', 'not in', ('draft', 'negotiation'))]}"/>
+                    <button name="action_terminate" type="object" string="Расторгнут"
+                            attrs="{'invisible': [('state', '!=', 'signed')]}"
+                            confirm="Отметить договор расторгнутым?"/>
+                    <button name="action_back_to_draft" type="object" string="Вернуть в черновик"
+                            attrs="{'invisible': [('state', '=', 'draft')]}"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,negotiation,signed"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_sale_orders" type="object" class="oe_stat_button"
+                                icon="fa-shopping-cart"
+                                attrs="{'invisible': [('direction', '=', 'in')]}">
+                            <field name="sale_order_count" widget="statinfo" string="Заказы"/>
+                        </button>
+                        <button name="action_view_purchase_orders" type="object" class="oe_stat_button"
+                                icon="fa-truck"
+                                attrs="{'invisible': [('direction', '=', 'out')]}">
+                            <field name="purchase_order_count" widget="statinfo" string="Закупки"/>
+                        </button>
+                        <button name="action_view_invoices" type="object" class="oe_stat_button"
+                                icon="fa-file-text-o">
+                            <field name="invoice_count" widget="statinfo" string="Счета"/>
+                        </button>
+                        <button name="action_view_payments" type="object" class="oe_stat_button"
+                                icon="fa-money">
+                            <field name="payment_count" widget="statinfo" string="Платежи"/>
+                        </button>
+                        <button name="action_view_events" type="object" class="oe_stat_button"
+                                icon="fa-calendar">
+                            <field name="event_count" widget="statinfo" string="События"/>
+                        </button>
+                        <button name="action_view_addenda" type="object" class="oe_stat_button"
+                                icon="fa-files-o"
+                                attrs="{'invisible': [('parent_id', '!=', False)]}">
+                            <field name="addendum_count" widget="statinfo" string="Допсоглашения"/>
+                        </button>
+                    </div>
+                    <widget name="web_ribbon" title="Архив" bg_color="bg-danger"
+                            attrs="{'invisible': [('active', '=', True)]}"/>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="priority" widget="priority" class="me-2"/>
+                            <field name="name" placeholder="Новый"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group name="parties" string="Стороны">
+                            <field name="active" invisible="1"/>
+                            <field name="direction" widget="radio"
+                                   attrs="{'readonly': [('state', '!=', 'draft')]}"/>
+                            <!-- выбран бренд — в контрагентах только его юрлица;
+                                 иначе список полный (есть физлица и инофирмы) -->
+                            <field name="partner_allowed_ids" invisible="1"/>
+                            <field name="partner_id"
+                                   options="{'no_create_edit': True}"
+                                   domain="[('id', 'in', partner_allowed_ids)] if brand_id else []"
+                                   attrs="{'required': [('state', '!=', 'draft')]}"/>
+                            <field name="brand_allowed_ids" invisible="1"/><field name="brand_enabled" invisible="1"/>
+                            <!-- контрагент ещё не выбран — можно взять любой бренд -->
+                            <field name="brand_id" options="{'no_create': True}"
+                                   domain="[('id', 'in', brand_allowed_ids)]"
+                                   attrs="{'invisible': [('brand_enabled', '=', False)]}"/>
+                            <field name="type_id"
+                                   domain="['|', ('direction', '=', 'any'), ('direction', '=', direction)]"/>
+                            <field name="parent_id"/>
+                            <field name="event_id"/>
+                            <field name="counterparty_number"/>
+                            <field name="counterparty_date"/>
+                            <!-- строка 8 счёта-фактуры и УПД (ИдГосКон в ЭДО) -->
+                            <field name="is_gov_contract"/>
+                            <field name="user_id" widget="many2one_avatar_user"/>
+                            <field name="progress_color" invisible="1"/>
+                            <field name="progress_status" widget="status_with_color"
+                                   options="{'color_field': 'progress_color'}"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                        <group name="terms" string="Даты и документ">
+                            <field name="date_signed"/>
+                            <field name="date_terminated"
+                                   attrs="{'invisible': [('state', '!=', 'terminated')]}"/>
+                            <field name="draft_file" filename="draft_filename" widget="binary"
+                                   attrs="{'invisible': [('state', 'in', ('signed', 'terminated')), ('draft_file', '=', False)]}"/>
+                            <field name="draft_filename" invisible="1"/>
+                            <field name="scan_file" filename="scan_filename" widget="binary"/>
+                            <field name="scan_filename" invisible="1"/>
+                            <field name="has_scan" invisible="1"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group name="amounts" string="Суммы">
+                            <field name="currency_id" groups="base.group_multi_currency"/>
+                            <field name="amount_own"/>
+                            <field name="is_frame"/>
+                            <field name="amount_agreed"
+                                   attrs="{'invisible': [('addendum_count', '=', 0)]}"/>
+                        </group>
+                        <group name="payments" string="Оплаты">
+                            <field name="amount_invoiced"/>
+                            <field name="amount_paid"/>
+                            <field name="amount_residual"/>
+                            <field name="payment_status" widget="badge"
+                                   decoration-success="payment_status == 'paid'"
+                                   decoration-warning="payment_status in ('partial', 'overpaid')"
+                                   decoration-danger="payment_status == 'unpaid'"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page name="subject" string="Предмет договора">
+                            <field name="description" placeholder="Что является предметом договора…"/>
+                        </page>
+                        <page name="addenda" string="Допсоглашения"
+                              attrs="{'invisible': [('parent_id', '!=', False)]}">
+                            <field name="child_ids"
+                                   context="{'default_direction': direction, 'default_partner_id': partner_id, 'default_brand_id': brand_id, 'default_type_id': type_id}">
+                                <tree>
+                                    <field name="name"/>
+                                    <field name="date_signed"/>
+                                    <field name="currency_id" invisible="1"/>
+                                    <field name="amount_own"/>
+                                    <field name="state" widget="badge"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="activity_ids"/>
+                    <field name="message_ids"/>
+                </div>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_alphapi_contract_search" model="ir.ui.view">
+        <field name="name">alphapi.contract.search</field>
+        <field name="model">alphapi.contract</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="partner_id"/>
+                <field name="counterparty_number"/>
+                <field name="type_id"/>
+                <field name="description"/>
+                <filter name="filter_active_contracts" string="Действующие"
+                        domain="[('state', '=', 'signed')]"/>
+                <filter name="filter_no_scan" string="Подписан без скана"
+                        domain="[('state', '=', 'signed'), ('has_scan', '=', False)]"/>
+                <filter name="filter_overpaid" string="Переплата"
+                        domain="[('payment_status', '=', 'overpaid')]"/>
+                <filter name="filter_unpaid" string="Не оплачен"
+                        domain="[('payment_status', '=', 'unpaid')]"/>
+                <separator/>
+                <filter name="filter_current_year" string="Текущий год"
+                        domain="[('number_period', '=like', context_today().strftime('%Y-%%'))]"/>
+                <separator/>
+                <filter name="filter_unsigned" string="🔴 Не подписан" domain="[('progress_status', '=', 'off_track')]"/>
+                <filter name="filter_no_original" string="🟡 Нет оригинала" domain="[('progress_status', '=', 'at_risk')]"/>
+                <filter name="filter_inactive_doc" string="🔵 Не действует" domain="[('progress_status', '=', 'on_hold')]"/>
+                <filter name="filter_active_doc" string="🟢 Действует" domain="[('progress_status', '=', 'on_track')]"/>
+                <separator/>
+                <filter name="filter_draft" string="Черновики" domain="[('state', '=', 'draft')]"/>
+                <filter name="filter_roots" string="Договоры" domain="[('parent_id', '=', False)]"/>
+                <filter name="filter_addenda" string="Допсоглашения" domain="[('parent_id', '!=', False)]"/>
+                <separator/>
+                <filter name="filter_inactive" string="Архив" domain="[('active', '=', False)]"/>
+                <group expand="0" string="Группировка">
+                    <filter name="group_number_period" string="Месяц номера" context="{'group_by': 'number_period'}"/>
+                    <filter name="group_month" string="Месяц подписания" context="{'group_by': 'date_signed:month'}"/>
+                    <filter name="group_progress" string="Состояние" context="{'group_by': 'progress_status'}"/>
+                    <filter name="group_state" string="Статус" context="{'group_by': 'state'}"/>
+                    <filter name="group_type" string="Вид" context="{'group_by': 'type_id'}"/>
+                    <filter name="group_event" string="Событие" context="{'group_by': 'event_id'}"/>
+                    <filter name="group_partner" string="Контрагент" context="{'group_by': 'partner_id'}"/>
+                    <filter name="group_brand" string="Бренд" context="{'group_by': 'brand_id'}"/>
+                    <filter name="group_user" string="Ответственный" context="{'group_by': 'user_id'}"/>
+                    <filter name="group_year" string="Год подписания" context="{'group_by': 'date_signed:year'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_contract_out" model="ir.actions.act_window">
+        <field name="name">Договоры исходящие</field>
+        <field name="res_model">alphapi.contract</field>
+        <field name="view_mode">kanban,tree,activity,form</field>
+        <field name="domain">[('direction', '=', 'out')]</field>
+        <field name="context">{'default_direction': 'out', 'search_default_filter_roots': 1, 'search_default_filter_current_year': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Первый исходящий договор</p>
+            <p>Номер присвоится автоматически по маске вида договора.</p>
+        </field>
+    </record>
+
+    <record id="action_contract_in" model="ir.actions.act_window">
+        <field name="name">Договоры входящие</field>
+        <field name="res_model">alphapi.contract</field>
+        <field name="view_mode">kanban,tree,activity,form</field>
+        <field name="domain">[('direction', '=', 'in')]</field>
+        <field name="context">{'default_direction': 'in', 'search_default_filter_roots': 1, 'search_default_filter_current_year': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Первый входящий договор</p>
+            <p>Учётный номер присвоится автоматически; номер контрагента — в отдельном поле.</p>
+        </field>
+    </record>
+
+    <record id="action_contract_all" model="ir.actions.act_window">
+        <field name="name">Договоры</field>
+        <field name="res_model">alphapi.contract</field>
+        <field name="view_mode">kanban,tree,activity,form</field>
+        <field name="context">{'search_default_filter_roots': 1, 'search_default_filter_current_year': 1}</field>
+    </record>
+
+    <!-- Реестр договоров — продажам и закупкам. До 16.0.2.6.0 groups не было вовсе:
+         раздел видел любой внутренний пользователь, включая тех, у кого
+         нет ни продаж, ни закупок. Корень нужен обеим сторонам сразу (есть люди с
+         закупками без продаж), поэтому у него две группы; ветки — каждая своей.
+         Настройка (конструктор номера договора) — администратору продаж. -->
+    <menuitem id="menu_contract_root" name="Договоры" sequence="66"
+              web_icon="alphapi_contract,static/description/icon.svg"
+              groups="sales_team.group_sale_salesman,purchase.group_purchase_user"/>
+    <menuitem id="menu_contract_out" name="Исходящие" parent="menu_contract_root"
+              action="action_contract_out" sequence="10"
+              groups="sales_team.group_sale_salesman"/>
+    <menuitem id="menu_contract_in" name="Входящие" parent="menu_contract_root"
+              action="action_contract_in" sequence="20"
+              groups="purchase.group_purchase_user"/>
+    <menuitem id="menu_contract_config" name="Настройка" parent="menu_contract_root" sequence="90"
+              groups="sales_team.group_sale_manager"/>
+
+</odoo>

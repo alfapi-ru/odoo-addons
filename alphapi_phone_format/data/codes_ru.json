@@ -1,0 +1,8854 @@
+[
+{
+"code": "342",
+"kind": "geographic"
+},
+{
+"code": "343",
+"kind": "geographic"
+},
+{
+"code": "347",
+"kind": "geographic"
+},
+{
+"code": "351",
+"kind": "geographic"
+},
+{
+"code": "365",
+"kind": "geographic"
+},
+{
+"code": "383",
+"kind": "geographic"
+},
+{
+"code": "391",
+"kind": "geographic"
+},
+{
+"code": "423",
+"kind": "geographic"
+},
+{
+"code": "473",
+"kind": "geographic"
+},
+{
+"code": "495",
+"kind": "geographic"
+},
+{
+"code": "496",
+"kind": "geographic"
+},
+{
+"code": "498",
+"kind": "geographic"
+},
+{
+"code": "499",
+"kind": "geographic"
+},
+{
+"code": "700",
+"kind": "geographic"
+},
+{
+"code": "701",
+"kind": "geographic"
+},
+{
+"code": "702",
+"kind": "geographic"
+},
+{
+"code": "727",
+"kind": "geographic"
+},
+{
+"code": "777",
+"kind": "geographic"
+},
+{
+"code": "778",
+"kind": "geographic"
+},
+{
+"code": "800",
+"kind": "service"
+},
+{
+"code": "801",
+"kind": "service"
+},
+{
+"code": "802",
+"kind": "service"
+},
+{
+"code": "803",
+"kind": "service"
+},
+{
+"code": "804",
+"kind": "service"
+},
+{
+"code": "805",
+"kind": "service"
+},
+{
+"code": "806",
+"kind": "service"
+},
+{
+"code": "807",
+"kind": "service"
+},
+{
+"code": "808",
+"kind": "service"
+},
+{
+"code": "809",
+"kind": "service"
+},
+{
+"code": "812",
+"kind": "geographic"
+},
+{
+"code": "818",
+"kind": "geographic"
+},
+{
+"code": "831",
+"kind": "geographic"
+},
+{
+"code": "843",
+"kind": "geographic"
+},
+{
+"code": "844",
+"kind": "geographic"
+},
+{
+"code": "846",
+"kind": "geographic"
+},
+{
+"code": "861",
+"kind": "geographic"
+},
+{
+"code": "863",
+"kind": "geographic"
+},
+{
+"code": "869",
+"kind": "geographic"
+},
+{
+"code": "900",
+"kind": "mobile"
+},
+{
+"code": "901",
+"kind": "mobile"
+},
+{
+"code": "902",
+"kind": "mobile"
+},
+{
+"code": "903",
+"kind": "mobile"
+},
+{
+"code": "904",
+"kind": "mobile"
+},
+{
+"code": "905",
+"kind": "mobile"
+},
+{
+"code": "906",
+"kind": "mobile"
+},
+{
+"code": "908",
+"kind": "mobile"
+},
+{
+"code": "909",
+"kind": "mobile"
+},
+{
+"code": "910",
+"kind": "mobile"
+},
+{
+"code": "911",
+"kind": "mobile"
+},
+{
+"code": "912",
+"kind": "mobile"
+},
+{
+"code": "913",
+"kind": "mobile"
+},
+{
+"code": "914",
+"kind": "mobile"
+},
+{
+"code": "915",
+"kind": "mobile"
+},
+{
+"code": "916",
+"kind": "mobile"
+},
+{
+"code": "917",
+"kind": "mobile"
+},
+{
+"code": "918",
+"kind": "mobile"
+},
+{
+"code": "919",
+"kind": "mobile"
+},
+{
+"code": "920",
+"kind": "mobile"
+},
+{
+"code": "921",
+"kind": "mobile"
+},
+{
+"code": "922",
+"kind": "mobile"
+},
+{
+"code": "923",
+"kind": "mobile"
+},
+{
+"code": "924",
+"kind": "mobile"
+},
+{
+"code": "925",
+"kind": "mobile"
+},
+{
+"code": "926",
+"kind": "mobile"
+},
+{
+"code": "927",
+"kind": "mobile"
+},
+{
+"code": "928",
+"kind": "mobile"
+},
+{
+"code": "929",
+"kind": "mobile"
+},
+{
+"code": "930",
+"kind": "mobile"
+},
+{
+"code": "931",
+"kind": "mobile"
+},
+{
+"code": "932",
+"kind": "mobile"
+},
+{
+"code": "933",
+"kind": "mobile"
+},
+{
+"code": "934",
+"kind": "mobile"
+},
+{
+"code": "936",
+"kind": "mobile"
+},
+{
+"code": "937",
+"kind": "mobile"
+},
+{
+"code": "938",
+"kind": "mobile"
+},
+{
+"code": "950",
+"kind": "mobile"
+},
+{
+"code": "951",
+"kind": "mobile"
+},
+{
+"code": "952",
+"kind": "mobile"
+},
+{
+"code": "953",
+"kind": "mobile"
+},
+{
+"code": "958",
+"kind": "mobile"
+},
+{
+"code": "960",
+"kind": "mobile"
+},
+{
+"code": "961",
+"kind": "mobile"
+},
+{
+"code": "962",
+"kind": "mobile"
+},
+{
+"code": "963",
+"kind": "mobile"
+},
+{
+"code": "964",
+"kind": "mobile"
+},
+{
+"code": "965",
+"kind": "mobile"
+},
+{
+"code": "966",
+"kind": "mobile"
+},
+{
+"code": "967",
+"kind": "mobile"
+},
+{
+"code": "968",
+"kind": "mobile"
+},
+{
+"code": "969",
+"kind": "mobile"
+},
+{
+"code": "977",
+"kind": "mobile"
+},
+{
+"code": "978",
+"kind": "mobile"
+},
+{
+"code": "980",
+"kind": "mobile"
+},
+{
+"code": "981",
+"kind": "mobile"
+},
+{
+"code": "982",
+"kind": "mobile"
+},
+{
+"code": "983",
+"kind": "mobile"
+},
+{
+"code": "984",
+"kind": "mobile"
+},
+{
+"code": "985",
+"kind": "mobile"
+},
+{
+"code": "986",
+"kind": "mobile"
+},
+{
+"code": "987",
+"kind": "mobile"
+},
+{
+"code": "988",
+"kind": "mobile"
+},
+{
+"code": "989",
+"kind": "mobile"
+},
+{
+"code": "992",
+"kind": "mobile"
+},
+{
+"code": "993",
+"kind": "mobile"
+},
+{
+"code": "995",
+"kind": "mobile"
+},
+{
+"code": "996",
+"kind": "mobile"
+},
+{
+"code": "997",
+"kind": "mobile"
+},
+{
+"code": "999",
+"kind": "mobile"
+},
+{
+"code": "3012",
+"kind": "geographic"
+},
+{
+"code": "3022",
+"kind": "geographic"
+},
+{
+"code": "3412",
+"kind": "geographic"
+},
+{
+"code": "3424",
+"kind": "geographic"
+},
+{
+"code": "3435",
+"kind": "geographic"
+},
+{
+"code": "3439",
+"kind": "geographic"
+},
+{
+"code": "3452",
+"kind": "geographic"
+},
+{
+"code": "3456",
+"kind": "geographic"
+},
+{
+"code": "3462",
+"kind": "geographic"
+},
+{
+"code": "3463",
+"kind": "geographic"
+},
+{
+"code": "3466",
+"kind": "geographic"
+},
+{
+"code": "3467",
+"kind": "geographic"
+},
+{
+"code": "3473",
+"kind": "geographic"
+},
+{
+"code": "3494",
+"kind": "geographic"
+},
+{
+"code": "3496",
+"kind": "geographic"
+},
+{
+"code": "3513",
+"kind": "geographic"
+},
+{
+"code": "3519",
+"kind": "geographic"
+},
+{
+"code": "3522",
+"kind": "geographic"
+},
+{
+"code": "3532",
+"kind": "geographic"
+},
+{
+"code": "3537",
+"kind": "geographic"
+},
+{
+"code": "3812",
+"kind": "geographic"
+},
+{
+"code": "3822",
+"kind": "geographic"
+},
+{
+"code": "3823",
+"kind": "geographic"
+},
+{
+"code": "3842",
+"kind": "geographic"
+},
+{
+"code": "3843",
+"kind": "geographic"
+},
+{
+"code": "3846",
+"kind": "geographic"
+},
+{
+"code": "3852",
+"kind": "geographic"
+},
+{
+"code": "3854",
+"kind": "geographic"
+},
+{
+"code": "3882",
+"kind": "geographic"
+},
+{
+"code": "3902",
+"kind": "geographic"
+},
+{
+"code": "3919",
+"kind": "geographic"
+},
+{
+"code": "3942",
+"kind": "geographic"
+},
+{
+"code": "3952",
+"kind": "geographic"
+},
+{
+"code": "3953",
+"kind": "geographic"
+},
+{
+"code": "3955",
+"kind": "geographic"
+},
+{
+"code": "4012",
+"kind": "geographic"
+},
+{
+"code": "4112",
+"kind": "geographic"
+},
+{
+"code": "4132",
+"kind": "geographic"
+},
+{
+"code": "4152",
+"kind": "geographic"
+},
+{
+"code": "4162",
+"kind": "geographic"
+},
+{
+"code": "4212",
+"kind": "geographic"
+},
+{
+"code": "4217",
+"kind": "geographic"
+},
+{
+"code": "4234",
+"kind": "geographic"
+},
+{
+"code": "4236",
+"kind": "geographic"
+},
+{
+"code": "4242",
+"kind": "geographic"
+},
+{
+"code": "4712",
+"kind": "geographic"
+},
+{
+"code": "4722",
+"kind": "geographic"
+},
+{
+"code": "4725",
+"kind": "geographic"
+},
+{
+"code": "4742",
+"kind": "geographic"
+},
+{
+"code": "4752",
+"kind": "geographic"
+},
+{
+"code": "4812",
+"kind": "geographic"
+},
+{
+"code": "4822",
+"kind": "geographic"
+},
+{
+"code": "4832",
+"kind": "geographic"
+},
+{
+"code": "4842",
+"kind": "geographic"
+},
+{
+"code": "4852",
+"kind": "geographic"
+},
+{
+"code": "4855",
+"kind": "geographic"
+},
+{
+"code": "4862",
+"kind": "geographic"
+},
+{
+"code": "4872",
+"kind": "geographic"
+},
+{
+"code": "4912",
+"kind": "geographic"
+},
+{
+"code": "4922",
+"kind": "geographic"
+},
+{
+"code": "4932",
+"kind": "geographic"
+},
+{
+"code": "4942",
+"kind": "geographic"
+},
+{
+"code": "7102",
+"kind": "geographic"
+},
+{
+"code": "7112",
+"kind": "geographic"
+},
+{
+"code": "7122",
+"kind": "geographic"
+},
+{
+"code": "7132",
+"kind": "geographic"
+},
+{
+"code": "7142",
+"kind": "geographic"
+},
+{
+"code": "7152",
+"kind": "geographic"
+},
+{
+"code": "7162",
+"kind": "geographic"
+},
+{
+"code": "7172",
+"kind": "geographic"
+},
+{
+"code": "7182",
+"kind": "geographic"
+},
+{
+"code": "7187",
+"kind": "geographic"
+},
+{
+"code": "7212",
+"kind": "geographic"
+},
+{
+"code": "7213",
+"kind": "geographic"
+},
+{
+"code": "7222",
+"kind": "geographic"
+},
+{
+"code": "7232",
+"kind": "geographic"
+},
+{
+"code": "7242",
+"kind": "geographic"
+},
+{
+"code": "7252",
+"kind": "geographic"
+},
+{
+"code": "7262",
+"kind": "geographic"
+},
+{
+"code": "7272",
+"kind": "geographic"
+},
+{
+"code": "7282",
+"kind": "geographic"
+},
+{
+"code": "7292",
+"kind": "geographic"
+},
+{
+"code": "8112",
+"kind": "geographic"
+},
+{
+"code": "8142",
+"kind": "geographic"
+},
+{
+"code": "8152",
+"kind": "geographic"
+},
+{
+"code": "8162",
+"kind": "geographic"
+},
+{
+"code": "8172",
+"kind": "geographic"
+},
+{
+"code": "8202",
+"kind": "geographic"
+},
+{
+"code": "8212",
+"kind": "geographic"
+},
+{
+"code": "8216",
+"kind": "geographic"
+},
+{
+"code": "8313",
+"kind": "geographic"
+},
+{
+"code": "8332",
+"kind": "geographic"
+},
+{
+"code": "8342",
+"kind": "geographic"
+},
+{
+"code": "8352",
+"kind": "geographic"
+},
+{
+"code": "8362",
+"kind": "geographic"
+},
+{
+"code": "8412",
+"kind": "geographic"
+},
+{
+"code": "8422",
+"kind": "geographic"
+},
+{
+"code": "8442",
+"kind": "geographic"
+},
+{
+"code": "8443",
+"kind": "geographic"
+},
+{
+"code": "8452",
+"kind": "geographic"
+},
+{
+"code": "8453",
+"kind": "geographic"
+},
+{
+"code": "8464",
+"kind": "geographic"
+},
+{
+"code": "8482",
+"kind": "geographic"
+},
+{
+"code": "8512",
+"kind": "geographic"
+},
+{
+"code": "8552",
+"kind": "geographic"
+},
+{
+"code": "8553",
+"kind": "geographic"
+},
+{
+"code": "8555",
+"kind": "geographic"
+},
+{
+"code": "8557",
+"kind": "geographic"
+},
+{
+"code": "8617",
+"kind": "geographic"
+},
+{
+"code": "8622",
+"kind": "geographic"
+},
+{
+"code": "8634",
+"kind": "geographic"
+},
+{
+"code": "8635",
+"kind": "geographic"
+},
+{
+"code": "8636",
+"kind": "geographic"
+},
+{
+"code": "8639",
+"kind": "geographic"
+},
+{
+"code": "8652",
+"kind": "geographic"
+},
+{
+"code": "8662",
+"kind": "geographic"
+},
+{
+"code": "8672",
+"kind": "geographic"
+},
+{
+"code": "8712",
+"kind": "geographic"
+},
+{
+"code": "8722",
+"kind": "geographic"
+},
+{
+"code": "8732",
+"kind": "geographic"
+},
+{
+"code": "8772",
+"kind": "geographic"
+},
+{
+"code": "8782",
+"kind": "geographic"
+},
+{
+"code": "8793",
+"kind": "geographic"
+},
+{
+"code": "30130",
+"kind": "geographic"
+},
+{
+"code": "30131",
+"kind": "geographic"
+},
+{
+"code": "30132",
+"kind": "geographic"
+},
+{
+"code": "30133",
+"kind": "geographic"
+},
+{
+"code": "30134",
+"kind": "geographic"
+},
+{
+"code": "30135",
+"kind": "geographic"
+},
+{
+"code": "30136",
+"kind": "geographic"
+},
+{
+"code": "30137",
+"kind": "geographic"
+},
+{
+"code": "30138",
+"kind": "geographic"
+},
+{
+"code": "30140",
+"kind": "geographic"
+},
+{
+"code": "30141",
+"kind": "geographic"
+},
+{
+"code": "30142",
+"kind": "geographic"
+},
+{
+"code": "30143",
+"kind": "geographic"
+},
+{
+"code": "30144",
+"kind": "geographic"
+},
+{
+"code": "30145",
+"kind": "geographic"
+},
+{
+"code": "30146",
+"kind": "geographic"
+},
+{
+"code": "30147",
+"kind": "geographic"
+},
+{
+"code": "30148",
+"kind": "geographic"
+},
+{
+"code": "30149",
+"kind": "geographic"
+},
+{
+"code": "30150",
+"kind": "geographic"
+},
+{
+"code": "30153",
+"kind": "geographic"
+},
+{
+"code": "30230",
+"kind": "geographic"
+},
+{
+"code": "30231",
+"kind": "geographic"
+},
+{
+"code": "30232",
+"kind": "geographic"
+},
+{
+"code": "30233",
+"kind": "geographic"
+},
+{
+"code": "30234",
+"kind": "geographic"
+},
+{
+"code": "30235",
+"kind": "geographic"
+},
+{
+"code": "30236",
+"kind": "geographic"
+},
+{
+"code": "30237",
+"kind": "geographic"
+},
+{
+"code": "30238",
+"kind": "geographic"
+},
+{
+"code": "30239",
+"kind": "geographic"
+},
+{
+"code": "30240",
+"kind": "geographic"
+},
+{
+"code": "30241",
+"kind": "geographic"
+},
+{
+"code": "30242",
+"kind": "geographic"
+},
+{
+"code": "30243",
+"kind": "geographic"
+},
+{
+"code": "30244",
+"kind": "geographic"
+},
+{
+"code": "30245",
+"kind": "geographic"
+},
+{
+"code": "30246",
+"kind": "geographic"
+},
+{
+"code": "30247",
+"kind": "geographic"
+},
+{
+"code": "30248",
+"kind": "geographic"
+},
+{
+"code": "30249",
+"kind": "geographic"
+},
+{
+"code": "30251",
+"kind": "geographic"
+},
+{
+"code": "30252",
+"kind": "geographic"
+},
+{
+"code": "30253",
+"kind": "geographic"
+},
+{
+"code": "30255",
+"kind": "geographic"
+},
+{
+"code": "30256",
+"kind": "geographic"
+},
+{
+"code": "30257",
+"kind": "geographic"
+},
+{
+"code": "30261",
+"kind": "geographic"
+},
+{
+"code": "30262",
+"kind": "geographic"
+},
+{
+"code": "30264",
+"kind": "geographic"
+},
+{
+"code": "30265",
+"kind": "geographic"
+},
+{
+"code": "30266",
+"kind": "geographic"
+},
+{
+"code": "33622",
+"kind": "geographic"
+},
+{
+"code": "34126",
+"kind": "geographic"
+},
+{
+"code": "34130",
+"kind": "geographic"
+},
+{
+"code": "34132",
+"kind": "geographic"
+},
+{
+"code": "34133",
+"kind": "geographic"
+},
+{
+"code": "34134",
+"kind": "geographic"
+},
+{
+"code": "34136",
+"kind": "geographic"
+},
+{
+"code": "34138",
+"kind": "geographic"
+},
+{
+"code": "34139",
+"kind": "geographic"
+},
+{
+"code": "34141",
+"kind": "geographic"
+},
+{
+"code": "34145",
+"kind": "geographic"
+},
+{
+"code": "34147",
+"kind": "geographic"
+},
+{
+"code": "34150",
+"kind": "geographic"
+},
+{
+"code": "34151",
+"kind": "geographic"
+},
+{
+"code": "34152",
+"kind": "geographic"
+},
+{
+"code": "34153",
+"kind": "geographic"
+},
+{
+"code": "34154",
+"kind": "geographic"
+},
+{
+"code": "34155",
+"kind": "geographic"
+},
+{
+"code": "34157",
+"kind": "geographic"
+},
+{
+"code": "34158",
+"kind": "geographic"
+},
+{
+"code": "34159",
+"kind": "geographic"
+},
+{
+"code": "34161",
+"kind": "geographic"
+},
+{
+"code": "34162",
+"kind": "geographic"
+},
+{
+"code": "34163",
+"kind": "geographic"
+},
+{
+"code": "34164",
+"kind": "geographic"
+},
+{
+"code": "34166",
+"kind": "geographic"
+},
+{
+"code": "34240",
+"kind": "geographic"
+},
+{
+"code": "34241",
+"kind": "geographic"
+},
+{
+"code": "34243",
+"kind": "geographic"
+},
+{
+"code": "34244",
+"kind": "geographic"
+},
+{
+"code": "34245",
+"kind": "geographic"
+},
+{
+"code": "34246",
+"kind": "geographic"
+},
+{
+"code": "34248",
+"kind": "geographic"
+},
+{
+"code": "34249",
+"kind": "geographic"
+},
+{
+"code": "34250",
+"kind": "geographic"
+},
+{
+"code": "34251",
+"kind": "geographic"
+},
+{
+"code": "34252",
+"kind": "geographic"
+},
+{
+"code": "34253",
+"kind": "geographic"
+},
+{
+"code": "34254",
+"kind": "geographic"
+},
+{
+"code": "34255",
+"kind": "geographic"
+},
+{
+"code": "34256",
+"kind": "geographic"
+},
+{
+"code": "34257",
+"kind": "geographic"
+},
+{
+"code": "34258",
+"kind": "geographic"
+},
+{
+"code": "34259",
+"kind": "geographic"
+},
+{
+"code": "34260",
+"kind": "geographic"
+},
+{
+"code": "34261",
+"kind": "geographic"
+},
+{
+"code": "34262",
+"kind": "geographic"
+},
+{
+"code": "34263",
+"kind": "geographic"
+},
+{
+"code": "34265",
+"kind": "geographic"
+},
+{
+"code": "34266",
+"kind": "geographic"
+},
+{
+"code": "34268",
+"kind": "geographic"
+},
+{
+"code": "34269",
+"kind": "geographic"
+},
+{
+"code": "34271",
+"kind": "geographic"
+},
+{
+"code": "34272",
+"kind": "geographic"
+},
+{
+"code": "34273",
+"kind": "geographic"
+},
+{
+"code": "34274",
+"kind": "geographic"
+},
+{
+"code": "34275",
+"kind": "geographic"
+},
+{
+"code": "34276",
+"kind": "geographic"
+},
+{
+"code": "34277",
+"kind": "geographic"
+},
+{
+"code": "34278",
+"kind": "geographic"
+},
+{
+"code": "34279",
+"kind": "geographic"
+},
+{
+"code": "34291",
+"kind": "geographic"
+},
+{
+"code": "34292",
+"kind": "geographic"
+},
+{
+"code": "34293",
+"kind": "geographic"
+},
+{
+"code": "34294",
+"kind": "geographic"
+},
+{
+"code": "34296",
+"kind": "geographic"
+},
+{
+"code": "34297",
+"kind": "geographic"
+},
+{
+"code": "34298",
+"kind": "geographic"
+},
+{
+"code": "34341",
+"kind": "geographic"
+},
+{
+"code": "34342",
+"kind": "geographic"
+},
+{
+"code": "34343",
+"kind": "geographic"
+},
+{
+"code": "34344",
+"kind": "geographic"
+},
+{
+"code": "34345",
+"kind": "geographic"
+},
+{
+"code": "34346",
+"kind": "geographic"
+},
+{
+"code": "34347",
+"kind": "geographic"
+},
+{
+"code": "34349",
+"kind": "geographic"
+},
+{
+"code": "34350",
+"kind": "geographic"
+},
+{
+"code": "34355",
+"kind": "geographic"
+},
+{
+"code": "34356",
+"kind": "geographic"
+},
+{
+"code": "34357",
+"kind": "geographic"
+},
+{
+"code": "34358",
+"kind": "geographic"
+},
+{
+"code": "34360",
+"kind": "geographic"
+},
+{
+"code": "34361",
+"kind": "geographic"
+},
+{
+"code": "34362",
+"kind": "geographic"
+},
+{
+"code": "34363",
+"kind": "geographic"
+},
+{
+"code": "34364",
+"kind": "geographic"
+},
+{
+"code": "34365",
+"kind": "geographic"
+},
+{
+"code": "34367",
+"kind": "geographic"
+},
+{
+"code": "34368",
+"kind": "geographic"
+},
+{
+"code": "34369",
+"kind": "geographic"
+},
+{
+"code": "34370",
+"kind": "geographic"
+},
+{
+"code": "34371",
+"kind": "geographic"
+},
+{
+"code": "34372",
+"kind": "geographic"
+},
+{
+"code": "34373",
+"kind": "geographic"
+},
+{
+"code": "34374",
+"kind": "geographic"
+},
+{
+"code": "34375",
+"kind": "geographic"
+},
+{
+"code": "34376",
+"kind": "geographic"
+},
+{
+"code": "34377",
+"kind": "geographic"
+},
+{
+"code": "34380",
+"kind": "geographic"
+},
+{
+"code": "34383",
+"kind": "geographic"
+},
+{
+"code": "34384",
+"kind": "geographic"
+},
+{
+"code": "34385",
+"kind": "geographic"
+},
+{
+"code": "34386",
+"kind": "geographic"
+},
+{
+"code": "34387",
+"kind": "geographic"
+},
+{
+"code": "34388",
+"kind": "geographic"
+},
+{
+"code": "34389",
+"kind": "geographic"
+},
+{
+"code": "34391",
+"kind": "geographic"
+},
+{
+"code": "34394",
+"kind": "geographic"
+},
+{
+"code": "34395",
+"kind": "geographic"
+},
+{
+"code": "34397",
+"kind": "geographic"
+},
+{
+"code": "34398",
+"kind": "geographic"
+},
+{
+"code": "34531",
+"kind": "geographic"
+},
+{
+"code": "34533",
+"kind": "geographic"
+},
+{
+"code": "34535",
+"kind": "geographic"
+},
+{
+"code": "34537",
+"kind": "geographic"
+},
+{
+"code": "34539",
+"kind": "geographic"
+},
+{
+"code": "34541",
+"kind": "geographic"
+},
+{
+"code": "34542",
+"kind": "geographic"
+},
+{
+"code": "34543",
+"kind": "geographic"
+},
+{
+"code": "34544",
+"kind": "geographic"
+},
+{
+"code": "34545",
+"kind": "geographic"
+},
+{
+"code": "34546",
+"kind": "geographic"
+},
+{
+"code": "34547",
+"kind": "geographic"
+},
+{
+"code": "34550",
+"kind": "geographic"
+},
+{
+"code": "34551",
+"kind": "geographic"
+},
+{
+"code": "34553",
+"kind": "geographic"
+},
+{
+"code": "34554",
+"kind": "geographic"
+},
+{
+"code": "34555",
+"kind": "geographic"
+},
+{
+"code": "34556",
+"kind": "geographic"
+},
+{
+"code": "34557",
+"kind": "geographic"
+},
+{
+"code": "34561",
+"kind": "geographic"
+},
+{
+"code": "34634",
+"kind": "geographic"
+},
+{
+"code": "34638",
+"kind": "geographic"
+},
+{
+"code": "34643",
+"kind": "geographic"
+},
+{
+"code": "34667",
+"kind": "geographic"
+},
+{
+"code": "34668",
+"kind": "geographic"
+},
+{
+"code": "34669",
+"kind": "geographic"
+},
+{
+"code": "34670",
+"kind": "geographic"
+},
+{
+"code": "34672",
+"kind": "geographic"
+},
+{
+"code": "34674",
+"kind": "geographic"
+},
+{
+"code": "34675",
+"kind": "geographic"
+},
+{
+"code": "34676",
+"kind": "geographic"
+},
+{
+"code": "34677",
+"kind": "geographic"
+},
+{
+"code": "34678",
+"kind": "geographic"
+},
+{
+"code": "34731",
+"kind": "geographic"
+},
+{
+"code": "34739",
+"kind": "geographic"
+},
+{
+"code": "34740",
+"kind": "geographic"
+},
+{
+"code": "34741",
+"kind": "geographic"
+},
+{
+"code": "34742",
+"kind": "geographic"
+},
+{
+"code": "34743",
+"kind": "geographic"
+},
+{
+"code": "34744",
+"kind": "geographic"
+},
+{
+"code": "34745",
+"kind": "geographic"
+},
+{
+"code": "34746",
+"kind": "geographic"
+},
+{
+"code": "34747",
+"kind": "geographic"
+},
+{
+"code": "34748",
+"kind": "geographic"
+},
+{
+"code": "34749",
+"kind": "geographic"
+},
+{
+"code": "34750",
+"kind": "geographic"
+},
+{
+"code": "34751",
+"kind": "geographic"
+},
+{
+"code": "34752",
+"kind": "geographic"
+},
+{
+"code": "34753",
+"kind": "geographic"
+},
+{
+"code": "34754",
+"kind": "geographic"
+},
+{
+"code": "34755",
+"kind": "geographic"
+},
+{
+"code": "34756",
+"kind": "geographic"
+},
+{
+"code": "34757",
+"kind": "geographic"
+},
+{
+"code": "34758",
+"kind": "geographic"
+},
+{
+"code": "34759",
+"kind": "geographic"
+},
+{
+"code": "34760",
+"kind": "geographic"
+},
+{
+"code": "34761",
+"kind": "geographic"
+},
+{
+"code": "34762",
+"kind": "geographic"
+},
+{
+"code": "34763",
+"kind": "geographic"
+},
+{
+"code": "34764",
+"kind": "geographic"
+},
+{
+"code": "34765",
+"kind": "geographic"
+},
+{
+"code": "34766",
+"kind": "geographic"
+},
+{
+"code": "34767",
+"kind": "geographic"
+},
+{
+"code": "34768",
+"kind": "geographic"
+},
+{
+"code": "34769",
+"kind": "geographic"
+},
+{
+"code": "34770",
+"kind": "geographic"
+},
+{
+"code": "34771",
+"kind": "geographic"
+},
+{
+"code": "34772",
+"kind": "geographic"
+},
+{
+"code": "34773",
+"kind": "geographic"
+},
+{
+"code": "34774",
+"kind": "geographic"
+},
+{
+"code": "34775",
+"kind": "geographic"
+},
+{
+"code": "34776",
+"kind": "geographic"
+},
+{
+"code": "34777",
+"kind": "geographic"
+},
+{
+"code": "34778",
+"kind": "geographic"
+},
+{
+"code": "34779",
+"kind": "geographic"
+},
+{
+"code": "34780",
+"kind": "geographic"
+},
+{
+"code": "34781",
+"kind": "geographic"
+},
+{
+"code": "34782",
+"kind": "geographic"
+},
+{
+"code": "34783",
+"kind": "geographic"
+},
+{
+"code": "34784",
+"kind": "geographic"
+},
+{
+"code": "34785",
+"kind": "geographic"
+},
+{
+"code": "34786",
+"kind": "geographic"
+},
+{
+"code": "34787",
+"kind": "geographic"
+},
+{
+"code": "34788",
+"kind": "geographic"
+},
+{
+"code": "34789",
+"kind": "geographic"
+},
+{
+"code": "34791",
+"kind": "geographic"
+},
+{
+"code": "34792",
+"kind": "geographic"
+},
+{
+"code": "34794",
+"kind": "geographic"
+},
+{
+"code": "34795",
+"kind": "geographic"
+},
+{
+"code": "34796",
+"kind": "geographic"
+},
+{
+"code": "34797",
+"kind": "geographic"
+},
+{
+"code": "34798",
+"kind": "geographic"
+},
+{
+"code": "34922",
+"kind": "geographic"
+},
+{
+"code": "34932",
+"kind": "geographic"
+},
+{
+"code": "34934",
+"kind": "geographic"
+},
+{
+"code": "34936",
+"kind": "geographic"
+},
+{
+"code": "34938",
+"kind": "geographic"
+},
+{
+"code": "34940",
+"kind": "geographic"
+},
+{
+"code": "34948",
+"kind": "geographic"
+},
+{
+"code": "34949",
+"kind": "geographic"
+},
+{
+"code": "34992",
+"kind": "geographic"
+},
+{
+"code": "34993",
+"kind": "geographic"
+},
+{
+"code": "34994",
+"kind": "geographic"
+},
+{
+"code": "34995",
+"kind": "geographic"
+},
+{
+"code": "34996",
+"kind": "geographic"
+},
+{
+"code": "34997",
+"kind": "geographic"
+},
+{
+"code": "35130",
+"kind": "geographic"
+},
+{
+"code": "35131",
+"kind": "geographic"
+},
+{
+"code": "35133",
+"kind": "geographic"
+},
+{
+"code": "35134",
+"kind": "geographic"
+},
+{
+"code": "35138",
+"kind": "geographic"
+},
+{
+"code": "35139",
+"kind": "geographic"
+},
+{
+"code": "35140",
+"kind": "geographic"
+},
+{
+"code": "35141",
+"kind": "geographic"
+},
+{
+"code": "35142",
+"kind": "geographic"
+},
+{
+"code": "35143",
+"kind": "geographic"
+},
+{
+"code": "35144",
+"kind": "geographic"
+},
+{
+"code": "35145",
+"kind": "geographic"
+},
+{
+"code": "35146",
+"kind": "geographic"
+},
+{
+"code": "35147",
+"kind": "geographic"
+},
+{
+"code": "35148",
+"kind": "geographic"
+},
+{
+"code": "35149",
+"kind": "geographic"
+},
+{
+"code": "35150",
+"kind": "geographic"
+},
+{
+"code": "35151",
+"kind": "geographic"
+},
+{
+"code": "35152",
+"kind": "geographic"
+},
+{
+"code": "35153",
+"kind": "geographic"
+},
+{
+"code": "35154",
+"kind": "geographic"
+},
+{
+"code": "35155",
+"kind": "geographic"
+},
+{
+"code": "35156",
+"kind": "geographic"
+},
+{
+"code": "35157",
+"kind": "geographic"
+},
+{
+"code": "35158",
+"kind": "geographic"
+},
+{
+"code": "35159",
+"kind": "geographic"
+},
+{
+"code": "35160",
+"kind": "geographic"
+},
+{
+"code": "35161",
+"kind": "geographic"
+},
+{
+"code": "35163",
+"kind": "geographic"
+},
+{
+"code": "35164",
+"kind": "geographic"
+},
+{
+"code": "35165",
+"kind": "geographic"
+},
+{
+"code": "35166",
+"kind": "geographic"
+},
+{
+"code": "35167",
+"kind": "geographic"
+},
+{
+"code": "35168",
+"kind": "geographic"
+},
+{
+"code": "35169",
+"kind": "geographic"
+},
+{
+"code": "35190",
+"kind": "geographic"
+},
+{
+"code": "35191",
+"kind": "geographic"
+},
+{
+"code": "35230",
+"kind": "geographic"
+},
+{
+"code": "35231",
+"kind": "geographic"
+},
+{
+"code": "35232",
+"kind": "geographic"
+},
+{
+"code": "35233",
+"kind": "geographic"
+},
+{
+"code": "35234",
+"kind": "geographic"
+},
+{
+"code": "35235",
+"kind": "geographic"
+},
+{
+"code": "35236",
+"kind": "geographic"
+},
+{
+"code": "35237",
+"kind": "geographic"
+},
+{
+"code": "35238",
+"kind": "geographic"
+},
+{
+"code": "35239",
+"kind": "geographic"
+},
+{
+"code": "35240",
+"kind": "geographic"
+},
+{
+"code": "35241",
+"kind": "geographic"
+},
+{
+"code": "35242",
+"kind": "geographic"
+},
+{
+"code": "35243",
+"kind": "geographic"
+},
+{
+"code": "35244",
+"kind": "geographic"
+},
+{
+"code": "35245",
+"kind": "geographic"
+},
+{
+"code": "35247",
+"kind": "geographic"
+},
+{
+"code": "35248",
+"kind": "geographic"
+},
+{
+"code": "35249",
+"kind": "geographic"
+},
+{
+"code": "35251",
+"kind": "geographic"
+},
+{
+"code": "35252",
+"kind": "geographic"
+},
+{
+"code": "35253",
+"kind": "geographic"
+},
+{
+"code": "35256",
+"kind": "geographic"
+},
+{
+"code": "35257",
+"kind": "geographic"
+},
+{
+"code": "35330",
+"kind": "geographic"
+},
+{
+"code": "35331",
+"kind": "geographic"
+},
+{
+"code": "35332",
+"kind": "geographic"
+},
+{
+"code": "35333",
+"kind": "geographic"
+},
+{
+"code": "35334",
+"kind": "geographic"
+},
+{
+"code": "35335",
+"kind": "geographic"
+},
+{
+"code": "35336",
+"kind": "geographic"
+},
+{
+"code": "35337",
+"kind": "geographic"
+},
+{
+"code": "35338",
+"kind": "geographic"
+},
+{
+"code": "35339",
+"kind": "geographic"
+},
+{
+"code": "35341",
+"kind": "geographic"
+},
+{
+"code": "35342",
+"kind": "geographic"
+},
+{
+"code": "35344",
+"kind": "geographic"
+},
+{
+"code": "35345",
+"kind": "geographic"
+},
+{
+"code": "35346",
+"kind": "geographic"
+},
+{
+"code": "35347",
+"kind": "geographic"
+},
+{
+"code": "35348",
+"kind": "geographic"
+},
+{
+"code": "35349",
+"kind": "geographic"
+},
+{
+"code": "35351",
+"kind": "geographic"
+},
+{
+"code": "35352",
+"kind": "geographic"
+},
+{
+"code": "35354",
+"kind": "geographic"
+},
+{
+"code": "35355",
+"kind": "geographic"
+},
+{
+"code": "35356",
+"kind": "geographic"
+},
+{
+"code": "35357",
+"kind": "geographic"
+},
+{
+"code": "35358",
+"kind": "geographic"
+},
+{
+"code": "35359",
+"kind": "geographic"
+},
+{
+"code": "35361",
+"kind": "geographic"
+},
+{
+"code": "35362",
+"kind": "geographic"
+},
+{
+"code": "35363",
+"kind": "geographic"
+},
+{
+"code": "35364",
+"kind": "geographic"
+},
+{
+"code": "35365",
+"kind": "geographic"
+},
+{
+"code": "35366",
+"kind": "geographic"
+},
+{
+"code": "35367",
+"kind": "geographic"
+},
+{
+"code": "35368",
+"kind": "geographic"
+},
+{
+"code": "35379",
+"kind": "geographic"
+},
+{
+"code": "38141",
+"kind": "geographic"
+},
+{
+"code": "38150",
+"kind": "geographic"
+},
+{
+"code": "38151",
+"kind": "geographic"
+},
+{
+"code": "38152",
+"kind": "geographic"
+},
+{
+"code": "38153",
+"kind": "geographic"
+},
+{
+"code": "38154",
+"kind": "geographic"
+},
+{
+"code": "38155",
+"kind": "geographic"
+},
+{
+"code": "38156",
+"kind": "geographic"
+},
+{
+"code": "38157",
+"kind": "geographic"
+},
+{
+"code": "38158",
+"kind": "geographic"
+},
+{
+"code": "38159",
+"kind": "geographic"
+},
+{
+"code": "38160",
+"kind": "geographic"
+},
+{
+"code": "38161",
+"kind": "geographic"
+},
+{
+"code": "38162",
+"kind": "geographic"
+},
+{
+"code": "38163",
+"kind": "geographic"
+},
+{
+"code": "38164",
+"kind": "geographic"
+},
+{
+"code": "38165",
+"kind": "geographic"
+},
+{
+"code": "38166",
+"kind": "geographic"
+},
+{
+"code": "38167",
+"kind": "geographic"
+},
+{
+"code": "38168",
+"kind": "geographic"
+},
+{
+"code": "38169",
+"kind": "geographic"
+},
+{
+"code": "38170",
+"kind": "geographic"
+},
+{
+"code": "38171",
+"kind": "geographic"
+},
+{
+"code": "38172",
+"kind": "geographic"
+},
+{
+"code": "38173",
+"kind": "geographic"
+},
+{
+"code": "38174",
+"kind": "geographic"
+},
+{
+"code": "38175",
+"kind": "geographic"
+},
+{
+"code": "38176",
+"kind": "geographic"
+},
+{
+"code": "38177",
+"kind": "geographic"
+},
+{
+"code": "38178",
+"kind": "geographic"
+},
+{
+"code": "38179",
+"kind": "geographic"
+},
+{
+"code": "38241",
+"kind": "geographic"
+},
+{
+"code": "38243",
+"kind": "geographic"
+},
+{
+"code": "38244",
+"kind": "geographic"
+},
+{
+"code": "38245",
+"kind": "geographic"
+},
+{
+"code": "38246",
+"kind": "geographic"
+},
+{
+"code": "38247",
+"kind": "geographic"
+},
+{
+"code": "38249",
+"kind": "geographic"
+},
+{
+"code": "38250",
+"kind": "geographic"
+},
+{
+"code": "38251",
+"kind": "geographic"
+},
+{
+"code": "38252",
+"kind": "geographic"
+},
+{
+"code": "38253",
+"kind": "geographic"
+},
+{
+"code": "38254",
+"kind": "geographic"
+},
+{
+"code": "38255",
+"kind": "geographic"
+},
+{
+"code": "38256",
+"kind": "geographic"
+},
+{
+"code": "38257",
+"kind": "geographic"
+},
+{
+"code": "38258",
+"kind": "geographic"
+},
+{
+"code": "38259",
+"kind": "geographic"
+},
+{
+"code": "38340",
+"kind": "geographic"
+},
+{
+"code": "38341",
+"kind": "geographic"
+},
+{
+"code": "38343",
+"kind": "geographic"
+},
+{
+"code": "38345",
+"kind": "geographic"
+},
+{
+"code": "38346",
+"kind": "geographic"
+},
+{
+"code": "38347",
+"kind": "geographic"
+},
+{
+"code": "38348",
+"kind": "geographic"
+},
+{
+"code": "38349",
+"kind": "geographic"
+},
+{
+"code": "38350",
+"kind": "geographic"
+},
+{
+"code": "38351",
+"kind": "geographic"
+},
+{
+"code": "38352",
+"kind": "geographic"
+},
+{
+"code": "38353",
+"kind": "geographic"
+},
+{
+"code": "38354",
+"kind": "geographic"
+},
+{
+"code": "38355",
+"kind": "geographic"
+},
+{
+"code": "38356",
+"kind": "geographic"
+},
+{
+"code": "38357",
+"kind": "geographic"
+},
+{
+"code": "38358",
+"kind": "geographic"
+},
+{
+"code": "38359",
+"kind": "geographic"
+},
+{
+"code": "38360",
+"kind": "geographic"
+},
+{
+"code": "38361",
+"kind": "geographic"
+},
+{
+"code": "38362",
+"kind": "geographic"
+},
+{
+"code": "38363",
+"kind": "geographic"
+},
+{
+"code": "38364",
+"kind": "geographic"
+},
+{
+"code": "38365",
+"kind": "geographic"
+},
+{
+"code": "38366",
+"kind": "geographic"
+},
+{
+"code": "38367",
+"kind": "geographic"
+},
+{
+"code": "38368",
+"kind": "geographic"
+},
+{
+"code": "38369",
+"kind": "geographic"
+},
+{
+"code": "38371",
+"kind": "geographic"
+},
+{
+"code": "38372",
+"kind": "geographic"
+},
+{
+"code": "38373",
+"kind": "geographic"
+},
+{
+"code": "38441",
+"kind": "geographic"
+},
+{
+"code": "38442",
+"kind": "geographic"
+},
+{
+"code": "38443",
+"kind": "geographic"
+},
+{
+"code": "38444",
+"kind": "geographic"
+},
+{
+"code": "38445",
+"kind": "geographic"
+},
+{
+"code": "38446",
+"kind": "geographic"
+},
+{
+"code": "38447",
+"kind": "geographic"
+},
+{
+"code": "38448",
+"kind": "geographic"
+},
+{
+"code": "38449",
+"kind": "geographic"
+},
+{
+"code": "38451",
+"kind": "geographic"
+},
+{
+"code": "38452",
+"kind": "geographic"
+},
+{
+"code": "38453",
+"kind": "geographic"
+},
+{
+"code": "38454",
+"kind": "geographic"
+},
+{
+"code": "38455",
+"kind": "geographic"
+},
+{
+"code": "38456",
+"kind": "geographic"
+},
+{
+"code": "38459",
+"kind": "geographic"
+},
+{
+"code": "38463",
+"kind": "geographic"
+},
+{
+"code": "38464",
+"kind": "geographic"
+},
+{
+"code": "38471",
+"kind": "geographic"
+},
+{
+"code": "38472",
+"kind": "geographic"
+},
+{
+"code": "38473",
+"kind": "geographic"
+},
+{
+"code": "38474",
+"kind": "geographic"
+},
+{
+"code": "38475",
+"kind": "geographic"
+},
+{
+"code": "38530",
+"kind": "geographic"
+},
+{
+"code": "38531",
+"kind": "geographic"
+},
+{
+"code": "38532",
+"kind": "geographic"
+},
+{
+"code": "38533",
+"kind": "geographic"
+},
+{
+"code": "38534",
+"kind": "geographic"
+},
+{
+"code": "38535",
+"kind": "geographic"
+},
+{
+"code": "38536",
+"kind": "geographic"
+},
+{
+"code": "38537",
+"kind": "geographic"
+},
+{
+"code": "38538",
+"kind": "geographic"
+},
+{
+"code": "38539",
+"kind": "geographic"
+},
+{
+"code": "38550",
+"kind": "geographic"
+},
+{
+"code": "38551",
+"kind": "geographic"
+},
+{
+"code": "38552",
+"kind": "geographic"
+},
+{
+"code": "38553",
+"kind": "geographic"
+},
+{
+"code": "38554",
+"kind": "geographic"
+},
+{
+"code": "38555",
+"kind": "geographic"
+},
+{
+"code": "38556",
+"kind": "geographic"
+},
+{
+"code": "38557",
+"kind": "geographic"
+},
+{
+"code": "38558",
+"kind": "geographic"
+},
+{
+"code": "38559",
+"kind": "geographic"
+},
+{
+"code": "38560",
+"kind": "geographic"
+},
+{
+"code": "38561",
+"kind": "geographic"
+},
+{
+"code": "38562",
+"kind": "geographic"
+},
+{
+"code": "38563",
+"kind": "geographic"
+},
+{
+"code": "38564",
+"kind": "geographic"
+},
+{
+"code": "38565",
+"kind": "geographic"
+},
+{
+"code": "38566",
+"kind": "geographic"
+},
+{
+"code": "38567",
+"kind": "geographic"
+},
+{
+"code": "38568",
+"kind": "geographic"
+},
+{
+"code": "38569",
+"kind": "geographic"
+},
+{
+"code": "38570",
+"kind": "geographic"
+},
+{
+"code": "38571",
+"kind": "geographic"
+},
+{
+"code": "38572",
+"kind": "geographic"
+},
+{
+"code": "38573",
+"kind": "geographic"
+},
+{
+"code": "38574",
+"kind": "geographic"
+},
+{
+"code": "38575",
+"kind": "geographic"
+},
+{
+"code": "38576",
+"kind": "geographic"
+},
+{
+"code": "38577",
+"kind": "geographic"
+},
+{
+"code": "38578",
+"kind": "geographic"
+},
+{
+"code": "38579",
+"kind": "geographic"
+},
+{
+"code": "38580",
+"kind": "geographic"
+},
+{
+"code": "38581",
+"kind": "geographic"
+},
+{
+"code": "38582",
+"kind": "geographic"
+},
+{
+"code": "38583",
+"kind": "geographic"
+},
+{
+"code": "38584",
+"kind": "geographic"
+},
+{
+"code": "38585",
+"kind": "geographic"
+},
+{
+"code": "38586",
+"kind": "geographic"
+},
+{
+"code": "38587",
+"kind": "geographic"
+},
+{
+"code": "38588",
+"kind": "geographic"
+},
+{
+"code": "38589",
+"kind": "geographic"
+},
+{
+"code": "38590",
+"kind": "geographic"
+},
+{
+"code": "38591",
+"kind": "geographic"
+},
+{
+"code": "38592",
+"kind": "geographic"
+},
+{
+"code": "38593",
+"kind": "geographic"
+},
+{
+"code": "38594",
+"kind": "geographic"
+},
+{
+"code": "38595",
+"kind": "geographic"
+},
+{
+"code": "38596",
+"kind": "geographic"
+},
+{
+"code": "38597",
+"kind": "geographic"
+},
+{
+"code": "38598",
+"kind": "geographic"
+},
+{
+"code": "38599",
+"kind": "geographic"
+},
+{
+"code": "38840",
+"kind": "geographic"
+},
+{
+"code": "38841",
+"kind": "geographic"
+},
+{
+"code": "38842",
+"kind": "geographic"
+},
+{
+"code": "38843",
+"kind": "geographic"
+},
+{
+"code": "38844",
+"kind": "geographic"
+},
+{
+"code": "38845",
+"kind": "geographic"
+},
+{
+"code": "38846",
+"kind": "geographic"
+},
+{
+"code": "38847",
+"kind": "geographic"
+},
+{
+"code": "38848",
+"kind": "geographic"
+},
+{
+"code": "38849",
+"kind": "geographic"
+},
+{
+"code": "39031",
+"kind": "geographic"
+},
+{
+"code": "39032",
+"kind": "geographic"
+},
+{
+"code": "39033",
+"kind": "geographic"
+},
+{
+"code": "39034",
+"kind": "geographic"
+},
+{
+"code": "39035",
+"kind": "geographic"
+},
+{
+"code": "39036",
+"kind": "geographic"
+},
+{
+"code": "39041",
+"kind": "geographic"
+},
+{
+"code": "39042",
+"kind": "geographic"
+},
+{
+"code": "39044",
+"kind": "geographic"
+},
+{
+"code": "39045",
+"kind": "geographic"
+},
+{
+"code": "39046",
+"kind": "geographic"
+},
+{
+"code": "39047",
+"kind": "geographic"
+},
+{
+"code": "39131",
+"kind": "geographic"
+},
+{
+"code": "39132",
+"kind": "geographic"
+},
+{
+"code": "39133",
+"kind": "geographic"
+},
+{
+"code": "39134",
+"kind": "geographic"
+},
+{
+"code": "39135",
+"kind": "geographic"
+},
+{
+"code": "39136",
+"kind": "geographic"
+},
+{
+"code": "39137",
+"kind": "geographic"
+},
+{
+"code": "39138",
+"kind": "geographic"
+},
+{
+"code": "39139",
+"kind": "geographic"
+},
+{
+"code": "39140",
+"kind": "geographic"
+},
+{
+"code": "39141",
+"kind": "geographic"
+},
+{
+"code": "39142",
+"kind": "geographic"
+},
+{
+"code": "39143",
+"kind": "geographic"
+},
+{
+"code": "39144",
+"kind": "geographic"
+},
+{
+"code": "39145",
+"kind": "geographic"
+},
+{
+"code": "39146",
+"kind": "geographic"
+},
+{
+"code": "39147",
+"kind": "geographic"
+},
+{
+"code": "39148",
+"kind": "geographic"
+},
+{
+"code": "39149",
+"kind": "geographic"
+},
+{
+"code": "39150",
+"kind": "geographic"
+},
+{
+"code": "39151",
+"kind": "geographic"
+},
+{
+"code": "39152",
+"kind": "geographic"
+},
+{
+"code": "39153",
+"kind": "geographic"
+},
+{
+"code": "39154",
+"kind": "geographic"
+},
+{
+"code": "39155",
+"kind": "geographic"
+},
+{
+"code": "39156",
+"kind": "geographic"
+},
+{
+"code": "39157",
+"kind": "geographic"
+},
+{
+"code": "39158",
+"kind": "geographic"
+},
+{
+"code": "39159",
+"kind": "geographic"
+},
+{
+"code": "39160",
+"kind": "geographic"
+},
+{
+"code": "39161",
+"kind": "geographic"
+},
+{
+"code": "39162",
+"kind": "geographic"
+},
+{
+"code": "39163",
+"kind": "geographic"
+},
+{
+"code": "39164",
+"kind": "geographic"
+},
+{
+"code": "39165",
+"kind": "geographic"
+},
+{
+"code": "39166",
+"kind": "geographic"
+},
+{
+"code": "39167",
+"kind": "geographic"
+},
+{
+"code": "39168",
+"kind": "geographic"
+},
+{
+"code": "39169",
+"kind": "geographic"
+},
+{
+"code": "39170",
+"kind": "geographic"
+},
+{
+"code": "39171",
+"kind": "geographic"
+},
+{
+"code": "39172",
+"kind": "geographic"
+},
+{
+"code": "39173",
+"kind": "geographic"
+},
+{
+"code": "39174",
+"kind": "geographic"
+},
+{
+"code": "39175",
+"kind": "geographic"
+},
+{
+"code": "39176",
+"kind": "geographic"
+},
+{
+"code": "39177",
+"kind": "geographic"
+},
+{
+"code": "39178",
+"kind": "geographic"
+},
+{
+"code": "39179",
+"kind": "geographic"
+},
+{
+"code": "39190",
+"kind": "geographic"
+},
+{
+"code": "39191",
+"kind": "geographic"
+},
+{
+"code": "39193",
+"kind": "geographic"
+},
+{
+"code": "39195",
+"kind": "geographic"
+},
+{
+"code": "39196",
+"kind": "geographic"
+},
+{
+"code": "39197",
+"kind": "geographic"
+},
+{
+"code": "39198",
+"kind": "geographic"
+},
+{
+"code": "39199",
+"kind": "geographic"
+},
+{
+"code": "39432",
+"kind": "geographic"
+},
+{
+"code": "39433",
+"kind": "geographic"
+},
+{
+"code": "39434",
+"kind": "geographic"
+},
+{
+"code": "39435",
+"kind": "geographic"
+},
+{
+"code": "39436",
+"kind": "geographic"
+},
+{
+"code": "39437",
+"kind": "geographic"
+},
+{
+"code": "39438",
+"kind": "geographic"
+},
+{
+"code": "39439",
+"kind": "geographic"
+},
+{
+"code": "39441",
+"kind": "geographic"
+},
+{
+"code": "39442",
+"kind": "geographic"
+},
+{
+"code": "39444",
+"kind": "geographic"
+},
+{
+"code": "39445",
+"kind": "geographic"
+},
+{
+"code": "39450",
+"kind": "geographic"
+},
+{
+"code": "39451",
+"kind": "geographic"
+},
+{
+"code": "39530",
+"kind": "geographic"
+},
+{
+"code": "39535",
+"kind": "geographic"
+},
+{
+"code": "39536",
+"kind": "geographic"
+},
+{
+"code": "39537",
+"kind": "geographic"
+},
+{
+"code": "39538",
+"kind": "geographic"
+},
+{
+"code": "39539",
+"kind": "geographic"
+},
+{
+"code": "39540",
+"kind": "geographic"
+},
+{
+"code": "39541",
+"kind": "geographic"
+},
+{
+"code": "39542",
+"kind": "geographic"
+},
+{
+"code": "39543",
+"kind": "geographic"
+},
+{
+"code": "39544",
+"kind": "geographic"
+},
+{
+"code": "39545",
+"kind": "geographic"
+},
+{
+"code": "39546",
+"kind": "geographic"
+},
+{
+"code": "39548",
+"kind": "geographic"
+},
+{
+"code": "39549",
+"kind": "geographic"
+},
+{
+"code": "39550",
+"kind": "geographic"
+},
+{
+"code": "39551",
+"kind": "geographic"
+},
+{
+"code": "39552",
+"kind": "geographic"
+},
+{
+"code": "39553",
+"kind": "geographic"
+},
+{
+"code": "39554",
+"kind": "geographic"
+},
+{
+"code": "39557",
+"kind": "geographic"
+},
+{
+"code": "39558",
+"kind": "geographic"
+},
+{
+"code": "39559",
+"kind": "geographic"
+},
+{
+"code": "39560",
+"kind": "geographic"
+},
+{
+"code": "39561",
+"kind": "geographic"
+},
+{
+"code": "39562",
+"kind": "geographic"
+},
+{
+"code": "39563",
+"kind": "geographic"
+},
+{
+"code": "39564",
+"kind": "geographic"
+},
+{
+"code": "39565",
+"kind": "geographic"
+},
+{
+"code": "39566",
+"kind": "geographic"
+},
+{
+"code": "39567",
+"kind": "geographic"
+},
+{
+"code": "39568",
+"kind": "geographic"
+},
+{
+"code": "39569",
+"kind": "geographic"
+},
+{
+"code": "40141",
+"kind": "geographic"
+},
+{
+"code": "40142",
+"kind": "geographic"
+},
+{
+"code": "40143",
+"kind": "geographic"
+},
+{
+"code": "40144",
+"kind": "geographic"
+},
+{
+"code": "40145",
+"kind": "geographic"
+},
+{
+"code": "40150",
+"kind": "geographic"
+},
+{
+"code": "40151",
+"kind": "geographic"
+},
+{
+"code": "40152",
+"kind": "geographic"
+},
+{
+"code": "40153",
+"kind": "geographic"
+},
+{
+"code": "40155",
+"kind": "geographic"
+},
+{
+"code": "40156",
+"kind": "geographic"
+},
+{
+"code": "40157",
+"kind": "geographic"
+},
+{
+"code": "40158",
+"kind": "geographic"
+},
+{
+"code": "40159",
+"kind": "geographic"
+},
+{
+"code": "40161",
+"kind": "geographic"
+},
+{
+"code": "40162",
+"kind": "geographic"
+},
+{
+"code": "40163",
+"kind": "geographic"
+},
+{
+"code": "40164",
+"kind": "geographic"
+},
+{
+"code": "41131",
+"kind": "geographic"
+},
+{
+"code": "41132",
+"kind": "geographic"
+},
+{
+"code": "41133",
+"kind": "geographic"
+},
+{
+"code": "41134",
+"kind": "geographic"
+},
+{
+"code": "41135",
+"kind": "geographic"
+},
+{
+"code": "41136",
+"kind": "geographic"
+},
+{
+"code": "41137",
+"kind": "geographic"
+},
+{
+"code": "41138",
+"kind": "geographic"
+},
+{
+"code": "41140",
+"kind": "geographic"
+},
+{
+"code": "41141",
+"kind": "geographic"
+},
+{
+"code": "41142",
+"kind": "geographic"
+},
+{
+"code": "41143",
+"kind": "geographic"
+},
+{
+"code": "41144",
+"kind": "geographic"
+},
+{
+"code": "41145",
+"kind": "geographic"
+},
+{
+"code": "41147",
+"kind": "geographic"
+},
+{
+"code": "41150",
+"kind": "geographic"
+},
+{
+"code": "41151",
+"kind": "geographic"
+},
+{
+"code": "41152",
+"kind": "geographic"
+},
+{
+"code": "41153",
+"kind": "geographic"
+},
+{
+"code": "41154",
+"kind": "geographic"
+},
+{
+"code": "41155",
+"kind": "geographic"
+},
+{
+"code": "41156",
+"kind": "geographic"
+},
+{
+"code": "41157",
+"kind": "geographic"
+},
+{
+"code": "41158",
+"kind": "geographic"
+},
+{
+"code": "41159",
+"kind": "geographic"
+},
+{
+"code": "41160",
+"kind": "geographic"
+},
+{
+"code": "41161",
+"kind": "geographic"
+},
+{
+"code": "41162",
+"kind": "geographic"
+},
+{
+"code": "41163",
+"kind": "geographic"
+},
+{
+"code": "41164",
+"kind": "geographic"
+},
+{
+"code": "41165",
+"kind": "geographic"
+},
+{
+"code": "41166",
+"kind": "geographic"
+},
+{
+"code": "41167",
+"kind": "geographic"
+},
+{
+"code": "41168",
+"kind": "geographic"
+},
+{
+"code": "41169",
+"kind": "geographic"
+},
+{
+"code": "41341",
+"kind": "geographic"
+},
+{
+"code": "41342",
+"kind": "geographic"
+},
+{
+"code": "41343",
+"kind": "geographic"
+},
+{
+"code": "41344",
+"kind": "geographic"
+},
+{
+"code": "41345",
+"kind": "geographic"
+},
+{
+"code": "41346",
+"kind": "geographic"
+},
+{
+"code": "41347",
+"kind": "geographic"
+},
+{
+"code": "41348",
+"kind": "geographic"
+},
+{
+"code": "41531",
+"kind": "geographic"
+},
+{
+"code": "41532",
+"kind": "geographic"
+},
+{
+"code": "41533",
+"kind": "geographic"
+},
+{
+"code": "41534",
+"kind": "geographic"
+},
+{
+"code": "41535",
+"kind": "geographic"
+},
+{
+"code": "41536",
+"kind": "geographic"
+},
+{
+"code": "41537",
+"kind": "geographic"
+},
+{
+"code": "41538",
+"kind": "geographic"
+},
+{
+"code": "41539",
+"kind": "geographic"
+},
+{
+"code": "41541",
+"kind": "geographic"
+},
+{
+"code": "41542",
+"kind": "geographic"
+},
+{
+"code": "41543",
+"kind": "geographic"
+},
+{
+"code": "41544",
+"kind": "geographic"
+},
+{
+"code": "41545",
+"kind": "geographic"
+},
+{
+"code": "41546",
+"kind": "geographic"
+},
+{
+"code": "41547",
+"kind": "geographic"
+},
+{
+"code": "41548",
+"kind": "geographic"
+},
+{
+"code": "41634",
+"kind": "geographic"
+},
+{
+"code": "41636",
+"kind": "geographic"
+},
+{
+"code": "41637",
+"kind": "geographic"
+},
+{
+"code": "41638",
+"kind": "geographic"
+},
+{
+"code": "41639",
+"kind": "geographic"
+},
+{
+"code": "41641",
+"kind": "geographic"
+},
+{
+"code": "41642",
+"kind": "geographic"
+},
+{
+"code": "41643",
+"kind": "geographic"
+},
+{
+"code": "41644",
+"kind": "geographic"
+},
+{
+"code": "41645",
+"kind": "geographic"
+},
+{
+"code": "41646",
+"kind": "geographic"
+},
+{
+"code": "41647",
+"kind": "geographic"
+},
+{
+"code": "41648",
+"kind": "geographic"
+},
+{
+"code": "41649",
+"kind": "geographic"
+},
+{
+"code": "41651",
+"kind": "geographic"
+},
+{
+"code": "41652",
+"kind": "geographic"
+},
+{
+"code": "41653",
+"kind": "geographic"
+},
+{
+"code": "41654",
+"kind": "geographic"
+},
+{
+"code": "41655",
+"kind": "geographic"
+},
+{
+"code": "41656",
+"kind": "geographic"
+},
+{
+"code": "41658",
+"kind": "geographic"
+},
+{
+"code": "42135",
+"kind": "geographic"
+},
+{
+"code": "42137",
+"kind": "geographic"
+},
+{
+"code": "42138",
+"kind": "geographic"
+},
+{
+"code": "42141",
+"kind": "geographic"
+},
+{
+"code": "42142",
+"kind": "geographic"
+},
+{
+"code": "42143",
+"kind": "geographic"
+},
+{
+"code": "42144",
+"kind": "geographic"
+},
+{
+"code": "42146",
+"kind": "geographic"
+},
+{
+"code": "42147",
+"kind": "geographic"
+},
+{
+"code": "42149",
+"kind": "geographic"
+},
+{
+"code": "42151",
+"kind": "geographic"
+},
+{
+"code": "42153",
+"kind": "geographic"
+},
+{
+"code": "42154",
+"kind": "geographic"
+},
+{
+"code": "42155",
+"kind": "geographic"
+},
+{
+"code": "42156",
+"kind": "geographic"
+},
+{
+"code": "42331",
+"kind": "geographic"
+},
+{
+"code": "42334",
+"kind": "geographic"
+},
+{
+"code": "42335",
+"kind": "geographic"
+},
+{
+"code": "42337",
+"kind": "geographic"
+},
+{
+"code": "42339",
+"kind": "geographic"
+},
+{
+"code": "42344",
+"kind": "geographic"
+},
+{
+"code": "42345",
+"kind": "geographic"
+},
+{
+"code": "42346",
+"kind": "geographic"
+},
+{
+"code": "42347",
+"kind": "geographic"
+},
+{
+"code": "42349",
+"kind": "geographic"
+},
+{
+"code": "42351",
+"kind": "geographic"
+},
+{
+"code": "42352",
+"kind": "geographic"
+},
+{
+"code": "42354",
+"kind": "geographic"
+},
+{
+"code": "42355",
+"kind": "geographic"
+},
+{
+"code": "42356",
+"kind": "geographic"
+},
+{
+"code": "42357",
+"kind": "geographic"
+},
+{
+"code": "42359",
+"kind": "geographic"
+},
+{
+"code": "42361",
+"kind": "geographic"
+},
+{
+"code": "42362",
+"kind": "geographic"
+},
+{
+"code": "42363",
+"kind": "geographic"
+},
+{
+"code": "42365",
+"kind": "geographic"
+},
+{
+"code": "42371",
+"kind": "geographic"
+},
+{
+"code": "42372",
+"kind": "geographic"
+},
+{
+"code": "42373",
+"kind": "geographic"
+},
+{
+"code": "42374",
+"kind": "geographic"
+},
+{
+"code": "42375",
+"kind": "geographic"
+},
+{
+"code": "42376",
+"kind": "geographic"
+},
+{
+"code": "42377",
+"kind": "geographic"
+},
+{
+"code": "42431",
+"kind": "geographic"
+},
+{
+"code": "42432",
+"kind": "geographic"
+},
+{
+"code": "42433",
+"kind": "geographic"
+},
+{
+"code": "42434",
+"kind": "geographic"
+},
+{
+"code": "42435",
+"kind": "geographic"
+},
+{
+"code": "42436",
+"kind": "geographic"
+},
+{
+"code": "42437",
+"kind": "geographic"
+},
+{
+"code": "42441",
+"kind": "geographic"
+},
+{
+"code": "42442",
+"kind": "geographic"
+},
+{
+"code": "42443",
+"kind": "geographic"
+},
+{
+"code": "42444",
+"kind": "geographic"
+},
+{
+"code": "42446",
+"kind": "geographic"
+},
+{
+"code": "42447",
+"kind": "geographic"
+},
+{
+"code": "42452",
+"kind": "geographic"
+},
+{
+"code": "42453",
+"kind": "geographic"
+},
+{
+"code": "42454",
+"kind": "geographic"
+},
+{
+"code": "42455",
+"kind": "geographic"
+},
+{
+"code": "42622",
+"kind": "geographic"
+},
+{
+"code": "42632",
+"kind": "geographic"
+},
+{
+"code": "42663",
+"kind": "geographic"
+},
+{
+"code": "42665",
+"kind": "geographic"
+},
+{
+"code": "42666",
+"kind": "geographic"
+},
+{
+"code": "42722",
+"kind": "geographic"
+},
+{
+"code": "42732",
+"kind": "geographic"
+},
+{
+"code": "42733",
+"kind": "geographic"
+},
+{
+"code": "42734",
+"kind": "geographic"
+},
+{
+"code": "42735",
+"kind": "geographic"
+},
+{
+"code": "42736",
+"kind": "geographic"
+},
+{
+"code": "42737",
+"kind": "geographic"
+},
+{
+"code": "42738",
+"kind": "geographic"
+},
+{
+"code": "42739",
+"kind": "geographic"
+},
+{
+"code": "47131",
+"kind": "geographic"
+},
+{
+"code": "47132",
+"kind": "geographic"
+},
+{
+"code": "47133",
+"kind": "geographic"
+},
+{
+"code": "47134",
+"kind": "geographic"
+},
+{
+"code": "47135",
+"kind": "geographic"
+},
+{
+"code": "47136",
+"kind": "geographic"
+},
+{
+"code": "47137",
+"kind": "geographic"
+},
+{
+"code": "47140",
+"kind": "geographic"
+},
+{
+"code": "47141",
+"kind": "geographic"
+},
+{
+"code": "47142",
+"kind": "geographic"
+},
+{
+"code": "47143",
+"kind": "geographic"
+},
+{
+"code": "47144",
+"kind": "geographic"
+},
+{
+"code": "47145",
+"kind": "geographic"
+},
+{
+"code": "47146",
+"kind": "geographic"
+},
+{
+"code": "47147",
+"kind": "geographic"
+},
+{
+"code": "47148",
+"kind": "geographic"
+},
+{
+"code": "47149",
+"kind": "geographic"
+},
+{
+"code": "47150",
+"kind": "geographic"
+},
+{
+"code": "47151",
+"kind": "geographic"
+},
+{
+"code": "47152",
+"kind": "geographic"
+},
+{
+"code": "47153",
+"kind": "geographic"
+},
+{
+"code": "47154",
+"kind": "geographic"
+},
+{
+"code": "47155",
+"kind": "geographic"
+},
+{
+"code": "47156",
+"kind": "geographic"
+},
+{
+"code": "47157",
+"kind": "geographic"
+},
+{
+"code": "47158",
+"kind": "geographic"
+},
+{
+"code": "47159",
+"kind": "geographic"
+},
+{
+"code": "47231",
+"kind": "geographic"
+},
+{
+"code": "47232",
+"kind": "geographic"
+},
+{
+"code": "47233",
+"kind": "geographic"
+},
+{
+"code": "47234",
+"kind": "geographic"
+},
+{
+"code": "47235",
+"kind": "geographic"
+},
+{
+"code": "47236",
+"kind": "geographic"
+},
+{
+"code": "47237",
+"kind": "geographic"
+},
+{
+"code": "47238",
+"kind": "geographic"
+},
+{
+"code": "47241",
+"kind": "geographic"
+},
+{
+"code": "47242",
+"kind": "geographic"
+},
+{
+"code": "47243",
+"kind": "geographic"
+},
+{
+"code": "47244",
+"kind": "geographic"
+},
+{
+"code": "47245",
+"kind": "geographic"
+},
+{
+"code": "47246",
+"kind": "geographic"
+},
+{
+"code": "47247",
+"kind": "geographic"
+},
+{
+"code": "47248",
+"kind": "geographic"
+},
+{
+"code": "47261",
+"kind": "geographic"
+},
+{
+"code": "47262",
+"kind": "geographic"
+},
+{
+"code": "47263",
+"kind": "geographic"
+},
+{
+"code": "47340",
+"kind": "geographic"
+},
+{
+"code": "47341",
+"kind": "geographic"
+},
+{
+"code": "47342",
+"kind": "geographic"
+},
+{
+"code": "47343",
+"kind": "geographic"
+},
+{
+"code": "47344",
+"kind": "geographic"
+},
+{
+"code": "47345",
+"kind": "geographic"
+},
+{
+"code": "47346",
+"kind": "geographic"
+},
+{
+"code": "47347",
+"kind": "geographic"
+},
+{
+"code": "47348",
+"kind": "geographic"
+},
+{
+"code": "47350",
+"kind": "geographic"
+},
+{
+"code": "47352",
+"kind": "geographic"
+},
+{
+"code": "47353",
+"kind": "geographic"
+},
+{
+"code": "47354",
+"kind": "geographic"
+},
+{
+"code": "47355",
+"kind": "geographic"
+},
+{
+"code": "47356",
+"kind": "geographic"
+},
+{
+"code": "47357",
+"kind": "geographic"
+},
+{
+"code": "47361",
+"kind": "geographic"
+},
+{
+"code": "47362",
+"kind": "geographic"
+},
+{
+"code": "47363",
+"kind": "geographic"
+},
+{
+"code": "47364",
+"kind": "geographic"
+},
+{
+"code": "47365",
+"kind": "geographic"
+},
+{
+"code": "47366",
+"kind": "geographic"
+},
+{
+"code": "47367",
+"kind": "geographic"
+},
+{
+"code": "47370",
+"kind": "geographic"
+},
+{
+"code": "47371",
+"kind": "geographic"
+},
+{
+"code": "47372",
+"kind": "geographic"
+},
+{
+"code": "47374",
+"kind": "geographic"
+},
+{
+"code": "47375",
+"kind": "geographic"
+},
+{
+"code": "47376",
+"kind": "geographic"
+},
+{
+"code": "47391",
+"kind": "geographic"
+},
+{
+"code": "47394",
+"kind": "geographic"
+},
+{
+"code": "47395",
+"kind": "geographic"
+},
+{
+"code": "47396",
+"kind": "geographic"
+},
+{
+"code": "47461",
+"kind": "geographic"
+},
+{
+"code": "47462",
+"kind": "geographic"
+},
+{
+"code": "47463",
+"kind": "geographic"
+},
+{
+"code": "47464",
+"kind": "geographic"
+},
+{
+"code": "47465",
+"kind": "geographic"
+},
+{
+"code": "47466",
+"kind": "geographic"
+},
+{
+"code": "47467",
+"kind": "geographic"
+},
+{
+"code": "47468",
+"kind": "geographic"
+},
+{
+"code": "47469",
+"kind": "geographic"
+},
+{
+"code": "47471",
+"kind": "geographic"
+},
+{
+"code": "47472",
+"kind": "geographic"
+},
+{
+"code": "47473",
+"kind": "geographic"
+},
+{
+"code": "47474",
+"kind": "geographic"
+},
+{
+"code": "47475",
+"kind": "geographic"
+},
+{
+"code": "47476",
+"kind": "geographic"
+},
+{
+"code": "47477",
+"kind": "geographic"
+},
+{
+"code": "47478",
+"kind": "geographic"
+},
+{
+"code": "47531",
+"kind": "geographic"
+},
+{
+"code": "47532",
+"kind": "geographic"
+},
+{
+"code": "47533",
+"kind": "geographic"
+},
+{
+"code": "47534",
+"kind": "geographic"
+},
+{
+"code": "47535",
+"kind": "geographic"
+},
+{
+"code": "47536",
+"kind": "geographic"
+},
+{
+"code": "47537",
+"kind": "geographic"
+},
+{
+"code": "47541",
+"kind": "geographic"
+},
+{
+"code": "47542",
+"kind": "geographic"
+},
+{
+"code": "47543",
+"kind": "geographic"
+},
+{
+"code": "47544",
+"kind": "geographic"
+},
+{
+"code": "47545",
+"kind": "geographic"
+},
+{
+"code": "47546",
+"kind": "geographic"
+},
+{
+"code": "47548",
+"kind": "geographic"
+},
+{
+"code": "47551",
+"kind": "geographic"
+},
+{
+"code": "47552",
+"kind": "geographic"
+},
+{
+"code": "47553",
+"kind": "geographic"
+},
+{
+"code": "47554",
+"kind": "geographic"
+},
+{
+"code": "47555",
+"kind": "geographic"
+},
+{
+"code": "47556",
+"kind": "geographic"
+},
+{
+"code": "47557",
+"kind": "geographic"
+},
+{
+"code": "47558",
+"kind": "geographic"
+},
+{
+"code": "47559",
+"kind": "geographic"
+},
+{
+"code": "48130",
+"kind": "geographic"
+},
+{
+"code": "48131",
+"kind": "geographic"
+},
+{
+"code": "48132",
+"kind": "geographic"
+},
+{
+"code": "48133",
+"kind": "geographic"
+},
+{
+"code": "48134",
+"kind": "geographic"
+},
+{
+"code": "48135",
+"kind": "geographic"
+},
+{
+"code": "48136",
+"kind": "geographic"
+},
+{
+"code": "48137",
+"kind": "geographic"
+},
+{
+"code": "48138",
+"kind": "geographic"
+},
+{
+"code": "48139",
+"kind": "geographic"
+},
+{
+"code": "48140",
+"kind": "geographic"
+},
+{
+"code": "48141",
+"kind": "geographic"
+},
+{
+"code": "48142",
+"kind": "geographic"
+},
+{
+"code": "48143",
+"kind": "geographic"
+},
+{
+"code": "48144",
+"kind": "geographic"
+},
+{
+"code": "48145",
+"kind": "geographic"
+},
+{
+"code": "48146",
+"kind": "geographic"
+},
+{
+"code": "48147",
+"kind": "geographic"
+},
+{
+"code": "48148",
+"kind": "geographic"
+},
+{
+"code": "48149",
+"kind": "geographic"
+},
+{
+"code": "48153",
+"kind": "geographic"
+},
+{
+"code": "48155",
+"kind": "geographic"
+},
+{
+"code": "48165",
+"kind": "geographic"
+},
+{
+"code": "48166",
+"kind": "geographic"
+},
+{
+"code": "48167",
+"kind": "geographic"
+},
+{
+"code": "48230",
+"kind": "geographic"
+},
+{
+"code": "48231",
+"kind": "geographic"
+},
+{
+"code": "48232",
+"kind": "geographic"
+},
+{
+"code": "48233",
+"kind": "geographic"
+},
+{
+"code": "48234",
+"kind": "geographic"
+},
+{
+"code": "48235",
+"kind": "geographic"
+},
+{
+"code": "48236",
+"kind": "geographic"
+},
+{
+"code": "48237",
+"kind": "geographic"
+},
+{
+"code": "48238",
+"kind": "geographic"
+},
+{
+"code": "48239",
+"kind": "geographic"
+},
+{
+"code": "48242",
+"kind": "geographic"
+},
+{
+"code": "48244",
+"kind": "geographic"
+},
+{
+"code": "48246",
+"kind": "geographic"
+},
+{
+"code": "48249",
+"kind": "geographic"
+},
+{
+"code": "48250",
+"kind": "geographic"
+},
+{
+"code": "48251",
+"kind": "geographic"
+},
+{
+"code": "48253",
+"kind": "geographic"
+},
+{
+"code": "48255",
+"kind": "geographic"
+},
+{
+"code": "48257",
+"kind": "geographic"
+},
+{
+"code": "48258",
+"kind": "geographic"
+},
+{
+"code": "48261",
+"kind": "geographic"
+},
+{
+"code": "48262",
+"kind": "geographic"
+},
+{
+"code": "48263",
+"kind": "geographic"
+},
+{
+"code": "48264",
+"kind": "geographic"
+},
+{
+"code": "48265",
+"kind": "geographic"
+},
+{
+"code": "48266",
+"kind": "geographic"
+},
+{
+"code": "48267",
+"kind": "geographic"
+},
+{
+"code": "48268",
+"kind": "geographic"
+},
+{
+"code": "48269",
+"kind": "geographic"
+},
+{
+"code": "48271",
+"kind": "geographic"
+},
+{
+"code": "48272",
+"kind": "geographic"
+},
+{
+"code": "48273",
+"kind": "geographic"
+},
+{
+"code": "48274",
+"kind": "geographic"
+},
+{
+"code": "48275",
+"kind": "geographic"
+},
+{
+"code": "48276",
+"kind": "geographic"
+},
+{
+"code": "48330",
+"kind": "geographic"
+},
+{
+"code": "48331",
+"kind": "geographic"
+},
+{
+"code": "48332",
+"kind": "geographic"
+},
+{
+"code": "48333",
+"kind": "geographic"
+},
+{
+"code": "48334",
+"kind": "geographic"
+},
+{
+"code": "48335",
+"kind": "geographic"
+},
+{
+"code": "48336",
+"kind": "geographic"
+},
+{
+"code": "48338",
+"kind": "geographic"
+},
+{
+"code": "48339",
+"kind": "geographic"
+},
+{
+"code": "48340",
+"kind": "geographic"
+},
+{
+"code": "48341",
+"kind": "geographic"
+},
+{
+"code": "48342",
+"kind": "geographic"
+},
+{
+"code": "48343",
+"kind": "geographic"
+},
+{
+"code": "48344",
+"kind": "geographic"
+},
+{
+"code": "48345",
+"kind": "geographic"
+},
+{
+"code": "48346",
+"kind": "geographic"
+},
+{
+"code": "48347",
+"kind": "geographic"
+},
+{
+"code": "48348",
+"kind": "geographic"
+},
+{
+"code": "48349",
+"kind": "geographic"
+},
+{
+"code": "48351",
+"kind": "geographic"
+},
+{
+"code": "48352",
+"kind": "geographic"
+},
+{
+"code": "48353",
+"kind": "geographic"
+},
+{
+"code": "48354",
+"kind": "geographic"
+},
+{
+"code": "48355",
+"kind": "geographic"
+},
+{
+"code": "48356",
+"kind": "geographic"
+},
+{
+"code": "48358",
+"kind": "geographic"
+},
+{
+"code": "48431",
+"kind": "geographic"
+},
+{
+"code": "48432",
+"kind": "geographic"
+},
+{
+"code": "48433",
+"kind": "geographic"
+},
+{
+"code": "48434",
+"kind": "geographic"
+},
+{
+"code": "48435",
+"kind": "geographic"
+},
+{
+"code": "48436",
+"kind": "geographic"
+},
+{
+"code": "48437",
+"kind": "geographic"
+},
+{
+"code": "48438",
+"kind": "geographic"
+},
+{
+"code": "48439",
+"kind": "geographic"
+},
+{
+"code": "48441",
+"kind": "geographic"
+},
+{
+"code": "48442",
+"kind": "geographic"
+},
+{
+"code": "48443",
+"kind": "geographic"
+},
+{
+"code": "48444",
+"kind": "geographic"
+},
+{
+"code": "48445",
+"kind": "geographic"
+},
+{
+"code": "48446",
+"kind": "geographic"
+},
+{
+"code": "48447",
+"kind": "geographic"
+},
+{
+"code": "48448",
+"kind": "geographic"
+},
+{
+"code": "48449",
+"kind": "geographic"
+},
+{
+"code": "48451",
+"kind": "geographic"
+},
+{
+"code": "48452",
+"kind": "geographic"
+},
+{
+"code": "48453",
+"kind": "geographic"
+},
+{
+"code": "48454",
+"kind": "geographic"
+},
+{
+"code": "48455",
+"kind": "geographic"
+},
+{
+"code": "48456",
+"kind": "geographic"
+},
+{
+"code": "48457",
+"kind": "geographic"
+},
+{
+"code": "48531",
+"kind": "geographic"
+},
+{
+"code": "48532",
+"kind": "geographic"
+},
+{
+"code": "48533",
+"kind": "geographic"
+},
+{
+"code": "48534",
+"kind": "geographic"
+},
+{
+"code": "48535",
+"kind": "geographic"
+},
+{
+"code": "48536",
+"kind": "geographic"
+},
+{
+"code": "48538",
+"kind": "geographic"
+},
+{
+"code": "48539",
+"kind": "geographic"
+},
+{
+"code": "48542",
+"kind": "geographic"
+},
+{
+"code": "48543",
+"kind": "geographic"
+},
+{
+"code": "48544",
+"kind": "geographic"
+},
+{
+"code": "48545",
+"kind": "geographic"
+},
+{
+"code": "48546",
+"kind": "geographic"
+},
+{
+"code": "48547",
+"kind": "geographic"
+},
+{
+"code": "48549",
+"kind": "geographic"
+},
+{
+"code": "48640",
+"kind": "geographic"
+},
+{
+"code": "48642",
+"kind": "geographic"
+},
+{
+"code": "48643",
+"kind": "geographic"
+},
+{
+"code": "48644",
+"kind": "geographic"
+},
+{
+"code": "48645",
+"kind": "geographic"
+},
+{
+"code": "48646",
+"kind": "geographic"
+},
+{
+"code": "48647",
+"kind": "geographic"
+},
+{
+"code": "48648",
+"kind": "geographic"
+},
+{
+"code": "48649",
+"kind": "geographic"
+},
+{
+"code": "48661",
+"kind": "geographic"
+},
+{
+"code": "48662",
+"kind": "geographic"
+},
+{
+"code": "48663",
+"kind": "geographic"
+},
+{
+"code": "48664",
+"kind": "geographic"
+},
+{
+"code": "48665",
+"kind": "geographic"
+},
+{
+"code": "48666",
+"kind": "geographic"
+},
+{
+"code": "48667",
+"kind": "geographic"
+},
+{
+"code": "48672",
+"kind": "geographic"
+},
+{
+"code": "48673",
+"kind": "geographic"
+},
+{
+"code": "48674",
+"kind": "geographic"
+},
+{
+"code": "48675",
+"kind": "geographic"
+},
+{
+"code": "48676",
+"kind": "geographic"
+},
+{
+"code": "48677",
+"kind": "geographic"
+},
+{
+"code": "48678",
+"kind": "geographic"
+},
+{
+"code": "48679",
+"kind": "geographic"
+},
+{
+"code": "48731",
+"kind": "geographic"
+},
+{
+"code": "48732",
+"kind": "geographic"
+},
+{
+"code": "48733",
+"kind": "geographic"
+},
+{
+"code": "48734",
+"kind": "geographic"
+},
+{
+"code": "48735",
+"kind": "geographic"
+},
+{
+"code": "48736",
+"kind": "geographic"
+},
+{
+"code": "48741",
+"kind": "geographic"
+},
+{
+"code": "48742",
+"kind": "geographic"
+},
+{
+"code": "48743",
+"kind": "geographic"
+},
+{
+"code": "48744",
+"kind": "geographic"
+},
+{
+"code": "48745",
+"kind": "geographic"
+},
+{
+"code": "48746",
+"kind": "geographic"
+},
+{
+"code": "48751",
+"kind": "geographic"
+},
+{
+"code": "48752",
+"kind": "geographic"
+},
+{
+"code": "48753",
+"kind": "geographic"
+},
+{
+"code": "48754",
+"kind": "geographic"
+},
+{
+"code": "48755",
+"kind": "geographic"
+},
+{
+"code": "48756",
+"kind": "geographic"
+},
+{
+"code": "48761",
+"kind": "geographic"
+},
+{
+"code": "48762",
+"kind": "geographic"
+},
+{
+"code": "48763",
+"kind": "geographic"
+},
+{
+"code": "48766",
+"kind": "geographic"
+},
+{
+"code": "48767",
+"kind": "geographic"
+},
+{
+"code": "48768",
+"kind": "geographic"
+},
+{
+"code": "49130",
+"kind": "geographic"
+},
+{
+"code": "49131",
+"kind": "geographic"
+},
+{
+"code": "49132",
+"kind": "geographic"
+},
+{
+"code": "49133",
+"kind": "geographic"
+},
+{
+"code": "49135",
+"kind": "geographic"
+},
+{
+"code": "49136",
+"kind": "geographic"
+},
+{
+"code": "49137",
+"kind": "geographic"
+},
+{
+"code": "49138",
+"kind": "geographic"
+},
+{
+"code": "49139",
+"kind": "geographic"
+},
+{
+"code": "49141",
+"kind": "geographic"
+},
+{
+"code": "49142",
+"kind": "geographic"
+},
+{
+"code": "49143",
+"kind": "geographic"
+},
+{
+"code": "49144",
+"kind": "geographic"
+},
+{
+"code": "49145",
+"kind": "geographic"
+},
+{
+"code": "49146",
+"kind": "geographic"
+},
+{
+"code": "49147",
+"kind": "geographic"
+},
+{
+"code": "49148",
+"kind": "geographic"
+},
+{
+"code": "49151",
+"kind": "geographic"
+},
+{
+"code": "49152",
+"kind": "geographic"
+},
+{
+"code": "49153",
+"kind": "geographic"
+},
+{
+"code": "49154",
+"kind": "geographic"
+},
+{
+"code": "49155",
+"kind": "geographic"
+},
+{
+"code": "49156",
+"kind": "geographic"
+},
+{
+"code": "49157",
+"kind": "geographic"
+},
+{
+"code": "49158",
+"kind": "geographic"
+},
+{
+"code": "49231",
+"kind": "geographic"
+},
+{
+"code": "49232",
+"kind": "geographic"
+},
+{
+"code": "49233",
+"kind": "geographic"
+},
+{
+"code": "49234",
+"kind": "geographic"
+},
+{
+"code": "49235",
+"kind": "geographic"
+},
+{
+"code": "49236",
+"kind": "geographic"
+},
+{
+"code": "49237",
+"kind": "geographic"
+},
+{
+"code": "49238",
+"kind": "geographic"
+},
+{
+"code": "49241",
+"kind": "geographic"
+},
+{
+"code": "49242",
+"kind": "geographic"
+},
+{
+"code": "49243",
+"kind": "geographic"
+},
+{
+"code": "49244",
+"kind": "geographic"
+},
+{
+"code": "49245",
+"kind": "geographic"
+},
+{
+"code": "49246",
+"kind": "geographic"
+},
+{
+"code": "49247",
+"kind": "geographic"
+},
+{
+"code": "49248",
+"kind": "geographic"
+},
+{
+"code": "49254",
+"kind": "geographic"
+},
+{
+"code": "49331",
+"kind": "geographic"
+},
+{
+"code": "49333",
+"kind": "geographic"
+},
+{
+"code": "49334",
+"kind": "geographic"
+},
+{
+"code": "49336",
+"kind": "geographic"
+},
+{
+"code": "49337",
+"kind": "geographic"
+},
+{
+"code": "49339",
+"kind": "geographic"
+},
+{
+"code": "49341",
+"kind": "geographic"
+},
+{
+"code": "49343",
+"kind": "geographic"
+},
+{
+"code": "49344",
+"kind": "geographic"
+},
+{
+"code": "49345",
+"kind": "geographic"
+},
+{
+"code": "49346",
+"kind": "geographic"
+},
+{
+"code": "49347",
+"kind": "geographic"
+},
+{
+"code": "49349",
+"kind": "geographic"
+},
+{
+"code": "49351",
+"kind": "geographic"
+},
+{
+"code": "49352",
+"kind": "geographic"
+},
+{
+"code": "49353",
+"kind": "geographic"
+},
+{
+"code": "49354",
+"kind": "geographic"
+},
+{
+"code": "49355",
+"kind": "geographic"
+},
+{
+"code": "49356",
+"kind": "geographic"
+},
+{
+"code": "49357",
+"kind": "geographic"
+},
+{
+"code": "49430",
+"kind": "geographic"
+},
+{
+"code": "49431",
+"kind": "geographic"
+},
+{
+"code": "49432",
+"kind": "geographic"
+},
+{
+"code": "49433",
+"kind": "geographic"
+},
+{
+"code": "49434",
+"kind": "geographic"
+},
+{
+"code": "49435",
+"kind": "geographic"
+},
+{
+"code": "49436",
+"kind": "geographic"
+},
+{
+"code": "49437",
+"kind": "geographic"
+},
+{
+"code": "49438",
+"kind": "geographic"
+},
+{
+"code": "49439",
+"kind": "geographic"
+},
+{
+"code": "49440",
+"kind": "geographic"
+},
+{
+"code": "49441",
+"kind": "geographic"
+},
+{
+"code": "49442",
+"kind": "geographic"
+},
+{
+"code": "49443",
+"kind": "geographic"
+},
+{
+"code": "49444",
+"kind": "geographic"
+},
+{
+"code": "49445",
+"kind": "geographic"
+},
+{
+"code": "49446",
+"kind": "geographic"
+},
+{
+"code": "49447",
+"kind": "geographic"
+},
+{
+"code": "49448",
+"kind": "geographic"
+},
+{
+"code": "49449",
+"kind": "geographic"
+},
+{
+"code": "49450",
+"kind": "geographic"
+},
+{
+"code": "49451",
+"kind": "geographic"
+},
+{
+"code": "49452",
+"kind": "geographic"
+},
+{
+"code": "49453",
+"kind": "geographic"
+},
+{
+"code": "71036",
+"kind": "geographic"
+},
+{
+"code": "71063",
+"kind": "geographic"
+},
+{
+"code": "71133",
+"kind": "geographic"
+},
+{
+"code": "71237",
+"kind": "geographic"
+},
+{
+"code": "71336",
+"kind": "geographic"
+},
+{
+"code": "71337",
+"kind": "geographic"
+},
+{
+"code": "71431",
+"kind": "geographic"
+},
+{
+"code": "71433",
+"kind": "geographic"
+},
+{
+"code": "71435",
+"kind": "geographic"
+},
+{
+"code": "71536",
+"kind": "geographic"
+},
+{
+"code": "71538",
+"kind": "geographic"
+},
+{
+"code": "71543",
+"kind": "geographic"
+},
+{
+"code": "71630",
+"kind": "geographic"
+},
+{
+"code": "71636",
+"kind": "geographic"
+},
+{
+"code": "71644",
+"kind": "geographic"
+},
+{
+"code": "71645",
+"kind": "geographic"
+},
+{
+"code": "71651",
+"kind": "geographic"
+},
+{
+"code": "71837",
+"kind": "geographic"
+},
+{
+"code": "72137",
+"kind": "geographic"
+},
+{
+"code": "72153",
+"kind": "geographic"
+},
+{
+"code": "72251",
+"kind": "geographic"
+},
+{
+"code": "72335",
+"kind": "geographic"
+},
+{
+"code": "72336",
+"kind": "geographic"
+},
+{
+"code": "72340",
+"kind": "geographic"
+},
+{
+"code": "72433",
+"kind": "geographic"
+},
+{
+"code": "72533",
+"kind": "geographic"
+},
+{
+"code": "72537",
+"kind": "geographic"
+},
+{
+"code": "72636",
+"kind": "geographic"
+},
+{
+"code": "72752",
+"kind": "geographic"
+},
+{
+"code": "72771",
+"kind": "geographic"
+},
+{
+"code": "72772",
+"kind": "geographic"
+},
+{
+"code": "72774",
+"kind": "geographic"
+},
+{
+"code": "72775",
+"kind": "geographic"
+},
+{
+"code": "72834",
+"kind": "geographic"
+},
+{
+"code": "72835",
+"kind": "geographic"
+},
+{
+"code": "81131",
+"kind": "geographic"
+},
+{
+"code": "81132",
+"kind": "geographic"
+},
+{
+"code": "81133",
+"kind": "geographic"
+},
+{
+"code": "81134",
+"kind": "geographic"
+},
+{
+"code": "81135",
+"kind": "geographic"
+},
+{
+"code": "81136",
+"kind": "geographic"
+},
+{
+"code": "81137",
+"kind": "geographic"
+},
+{
+"code": "81138",
+"kind": "geographic"
+},
+{
+"code": "81139",
+"kind": "geographic"
+},
+{
+"code": "81140",
+"kind": "geographic"
+},
+{
+"code": "81141",
+"kind": "geographic"
+},
+{
+"code": "81142",
+"kind": "geographic"
+},
+{
+"code": "81143",
+"kind": "geographic"
+},
+{
+"code": "81144",
+"kind": "geographic"
+},
+{
+"code": "81145",
+"kind": "geographic"
+},
+{
+"code": "81146",
+"kind": "geographic"
+},
+{
+"code": "81147",
+"kind": "geographic"
+},
+{
+"code": "81148",
+"kind": "geographic"
+},
+{
+"code": "81149",
+"kind": "geographic"
+},
+{
+"code": "81150",
+"kind": "geographic"
+},
+{
+"code": "81151",
+"kind": "geographic"
+},
+{
+"code": "81152",
+"kind": "geographic"
+},
+{
+"code": "81153",
+"kind": "geographic"
+},
+{
+"code": "81361",
+"kind": "geographic"
+},
+{
+"code": "81362",
+"kind": "geographic"
+},
+{
+"code": "81363",
+"kind": "geographic"
+},
+{
+"code": "81364",
+"kind": "geographic"
+},
+{
+"code": "81365",
+"kind": "geographic"
+},
+{
+"code": "81366",
+"kind": "geographic"
+},
+{
+"code": "81367",
+"kind": "geographic"
+},
+{
+"code": "81368",
+"kind": "geographic"
+},
+{
+"code": "81369",
+"kind": "geographic"
+},
+{
+"code": "81370",
+"kind": "geographic"
+},
+{
+"code": "81371",
+"kind": "geographic"
+},
+{
+"code": "81372",
+"kind": "geographic"
+},
+{
+"code": "81373",
+"kind": "geographic"
+},
+{
+"code": "81374",
+"kind": "geographic"
+},
+{
+"code": "81375",
+"kind": "geographic"
+},
+{
+"code": "81376",
+"kind": "geographic"
+},
+{
+"code": "81378",
+"kind": "geographic"
+},
+{
+"code": "81379",
+"kind": "geographic"
+},
+{
+"code": "81430",
+"kind": "geographic"
+},
+{
+"code": "81431",
+"kind": "geographic"
+},
+{
+"code": "81433",
+"kind": "geographic"
+},
+{
+"code": "81434",
+"kind": "geographic"
+},
+{
+"code": "81436",
+"kind": "geographic"
+},
+{
+"code": "81437",
+"kind": "geographic"
+},
+{
+"code": "81439",
+"kind": "geographic"
+},
+{
+"code": "81450",
+"kind": "geographic"
+},
+{
+"code": "81451",
+"kind": "geographic"
+},
+{
+"code": "81452",
+"kind": "geographic"
+},
+{
+"code": "81454",
+"kind": "geographic"
+},
+{
+"code": "81455",
+"kind": "geographic"
+},
+{
+"code": "81456",
+"kind": "geographic"
+},
+{
+"code": "81457",
+"kind": "geographic"
+},
+{
+"code": "81458",
+"kind": "geographic"
+},
+{
+"code": "81459",
+"kind": "geographic"
+},
+{
+"code": "81530",
+"kind": "geographic"
+},
+{
+"code": "81531",
+"kind": "geographic"
+},
+{
+"code": "81532",
+"kind": "geographic"
+},
+{
+"code": "81533",
+"kind": "geographic"
+},
+{
+"code": "81535",
+"kind": "geographic"
+},
+{
+"code": "81536",
+"kind": "geographic"
+},
+{
+"code": "81537",
+"kind": "geographic"
+},
+{
+"code": "81538",
+"kind": "geographic"
+},
+{
+"code": "81539",
+"kind": "geographic"
+},
+{
+"code": "81551",
+"kind": "geographic"
+},
+{
+"code": "81552",
+"kind": "geographic"
+},
+{
+"code": "81553",
+"kind": "geographic"
+},
+{
+"code": "81554",
+"kind": "geographic"
+},
+{
+"code": "81555",
+"kind": "geographic"
+},
+{
+"code": "81556",
+"kind": "geographic"
+},
+{
+"code": "81558",
+"kind": "geographic"
+},
+{
+"code": "81559",
+"kind": "geographic"
+},
+{
+"code": "81650",
+"kind": "geographic"
+},
+{
+"code": "81651",
+"kind": "geographic"
+},
+{
+"code": "81652",
+"kind": "geographic"
+},
+{
+"code": "81653",
+"kind": "geographic"
+},
+{
+"code": "81654",
+"kind": "geographic"
+},
+{
+"code": "81655",
+"kind": "geographic"
+},
+{
+"code": "81656",
+"kind": "geographic"
+},
+{
+"code": "81657",
+"kind": "geographic"
+},
+{
+"code": "81658",
+"kind": "geographic"
+},
+{
+"code": "81659",
+"kind": "geographic"
+},
+{
+"code": "81660",
+"kind": "geographic"
+},
+{
+"code": "81661",
+"kind": "geographic"
+},
+{
+"code": "81662",
+"kind": "geographic"
+},
+{
+"code": "81663",
+"kind": "geographic"
+},
+{
+"code": "81664",
+"kind": "geographic"
+},
+{
+"code": "81665",
+"kind": "geographic"
+},
+{
+"code": "81666",
+"kind": "geographic"
+},
+{
+"code": "81667",
+"kind": "geographic"
+},
+{
+"code": "81668",
+"kind": "geographic"
+},
+{
+"code": "81669",
+"kind": "geographic"
+},
+{
+"code": "81732",
+"kind": "geographic"
+},
+{
+"code": "81733",
+"kind": "geographic"
+},
+{
+"code": "81737",
+"kind": "geographic"
+},
+{
+"code": "81738",
+"kind": "geographic"
+},
+{
+"code": "81739",
+"kind": "geographic"
+},
+{
+"code": "81740",
+"kind": "geographic"
+},
+{
+"code": "81741",
+"kind": "geographic"
+},
+{
+"code": "81742",
+"kind": "geographic"
+},
+{
+"code": "81743",
+"kind": "geographic"
+},
+{
+"code": "81744",
+"kind": "geographic"
+},
+{
+"code": "81745",
+"kind": "geographic"
+},
+{
+"code": "81746",
+"kind": "geographic"
+},
+{
+"code": "81747",
+"kind": "geographic"
+},
+{
+"code": "81748",
+"kind": "geographic"
+},
+{
+"code": "81749",
+"kind": "geographic"
+},
+{
+"code": "81751",
+"kind": "geographic"
+},
+{
+"code": "81752",
+"kind": "geographic"
+},
+{
+"code": "81753",
+"kind": "geographic"
+},
+{
+"code": "81754",
+"kind": "geographic"
+},
+{
+"code": "81755",
+"kind": "geographic"
+},
+{
+"code": "81756",
+"kind": "geographic"
+},
+{
+"code": "81757",
+"kind": "geographic"
+},
+{
+"code": "81758",
+"kind": "geographic"
+},
+{
+"code": "81759",
+"kind": "geographic"
+},
+{
+"code": "81830",
+"kind": "geographic"
+},
+{
+"code": "81831",
+"kind": "geographic"
+},
+{
+"code": "81832",
+"kind": "geographic"
+},
+{
+"code": "81833",
+"kind": "geographic"
+},
+{
+"code": "81834",
+"kind": "geographic"
+},
+{
+"code": "81835",
+"kind": "geographic"
+},
+{
+"code": "81836",
+"kind": "geographic"
+},
+{
+"code": "81837",
+"kind": "geographic"
+},
+{
+"code": "81838",
+"kind": "geographic"
+},
+{
+"code": "81839",
+"kind": "geographic"
+},
+{
+"code": "81840",
+"kind": "geographic"
+},
+{
+"code": "81841",
+"kind": "geographic"
+},
+{
+"code": "81842",
+"kind": "geographic"
+},
+{
+"code": "81843",
+"kind": "geographic"
+},
+{
+"code": "81848",
+"kind": "geographic"
+},
+{
+"code": "81850",
+"kind": "geographic"
+},
+{
+"code": "81851",
+"kind": "geographic"
+},
+{
+"code": "81852",
+"kind": "geographic"
+},
+{
+"code": "81853",
+"kind": "geographic"
+},
+{
+"code": "81854",
+"kind": "geographic"
+},
+{
+"code": "81855",
+"kind": "geographic"
+},
+{
+"code": "81856",
+"kind": "geographic"
+},
+{
+"code": "81858",
+"kind": "geographic"
+},
+{
+"code": "81859",
+"kind": "geographic"
+},
+{
+"code": "82130",
+"kind": "geographic"
+},
+{
+"code": "82131",
+"kind": "geographic"
+},
+{
+"code": "82132",
+"kind": "geographic"
+},
+{
+"code": "82133",
+"kind": "geographic"
+},
+{
+"code": "82134",
+"kind": "geographic"
+},
+{
+"code": "82135",
+"kind": "geographic"
+},
+{
+"code": "82136",
+"kind": "geographic"
+},
+{
+"code": "82137",
+"kind": "geographic"
+},
+{
+"code": "82138",
+"kind": "geographic"
+},
+{
+"code": "82139",
+"kind": "geographic"
+},
+{
+"code": "82140",
+"kind": "geographic"
+},
+{
+"code": "82141",
+"kind": "geographic"
+},
+{
+"code": "82142",
+"kind": "geographic"
+},
+{
+"code": "82144",
+"kind": "geographic"
+},
+{
+"code": "82145",
+"kind": "geographic"
+},
+{
+"code": "82146",
+"kind": "geographic"
+},
+{
+"code": "82149",
+"kind": "geographic"
+},
+{
+"code": "82151",
+"kind": "geographic"
+},
+{
+"code": "83130",
+"kind": "geographic"
+},
+{
+"code": "83134",
+"kind": "geographic"
+},
+{
+"code": "83136",
+"kind": "geographic"
+},
+{
+"code": "83137",
+"kind": "geographic"
+},
+{
+"code": "83138",
+"kind": "geographic"
+},
+{
+"code": "83139",
+"kind": "geographic"
+},
+{
+"code": "83140",
+"kind": "geographic"
+},
+{
+"code": "83144",
+"kind": "geographic"
+},
+{
+"code": "83145",
+"kind": "geographic"
+},
+{
+"code": "83147",
+"kind": "geographic"
+},
+{
+"code": "83148",
+"kind": "geographic"
+},
+{
+"code": "83149",
+"kind": "geographic"
+},
+{
+"code": "83150",
+"kind": "geographic"
+},
+{
+"code": "83151",
+"kind": "geographic"
+},
+{
+"code": "83152",
+"kind": "geographic"
+},
+{
+"code": "83153",
+"kind": "geographic"
+},
+{
+"code": "83154",
+"kind": "geographic"
+},
+{
+"code": "83155",
+"kind": "geographic"
+},
+{
+"code": "83156",
+"kind": "geographic"
+},
+{
+"code": "83157",
+"kind": "geographic"
+},
+{
+"code": "83158",
+"kind": "geographic"
+},
+{
+"code": "83159",
+"kind": "geographic"
+},
+{
+"code": "83160",
+"kind": "geographic"
+},
+{
+"code": "83161",
+"kind": "geographic"
+},
+{
+"code": "83162",
+"kind": "geographic"
+},
+{
+"code": "83163",
+"kind": "geographic"
+},
+{
+"code": "83164",
+"kind": "geographic"
+},
+{
+"code": "83165",
+"kind": "geographic"
+},
+{
+"code": "83166",
+"kind": "geographic"
+},
+{
+"code": "83167",
+"kind": "geographic"
+},
+{
+"code": "83168",
+"kind": "geographic"
+},
+{
+"code": "83169",
+"kind": "geographic"
+},
+{
+"code": "83170",
+"kind": "geographic"
+},
+{
+"code": "83171",
+"kind": "geographic"
+},
+{
+"code": "83172",
+"kind": "geographic"
+},
+{
+"code": "83173",
+"kind": "geographic"
+},
+{
+"code": "83174",
+"kind": "geographic"
+},
+{
+"code": "83175",
+"kind": "geographic"
+},
+{
+"code": "83176",
+"kind": "geographic"
+},
+{
+"code": "83177",
+"kind": "geographic"
+},
+{
+"code": "83178",
+"kind": "geographic"
+},
+{
+"code": "83179",
+"kind": "geographic"
+},
+{
+"code": "83190",
+"kind": "geographic"
+},
+{
+"code": "83191",
+"kind": "geographic"
+},
+{
+"code": "83192",
+"kind": "geographic"
+},
+{
+"code": "83193",
+"kind": "geographic"
+},
+{
+"code": "83194",
+"kind": "geographic"
+},
+{
+"code": "83195",
+"kind": "geographic"
+},
+{
+"code": "83196",
+"kind": "geographic"
+},
+{
+"code": "83197",
+"kind": "geographic"
+},
+{
+"code": "83330",
+"kind": "geographic"
+},
+{
+"code": "83331",
+"kind": "geographic"
+},
+{
+"code": "83332",
+"kind": "geographic"
+},
+{
+"code": "83333",
+"kind": "geographic"
+},
+{
+"code": "83334",
+"kind": "geographic"
+},
+{
+"code": "83335",
+"kind": "geographic"
+},
+{
+"code": "83336",
+"kind": "geographic"
+},
+{
+"code": "83337",
+"kind": "geographic"
+},
+{
+"code": "83338",
+"kind": "geographic"
+},
+{
+"code": "83339",
+"kind": "geographic"
+},
+{
+"code": "83340",
+"kind": "geographic"
+},
+{
+"code": "83341",
+"kind": "geographic"
+},
+{
+"code": "83342",
+"kind": "geographic"
+},
+{
+"code": "83343",
+"kind": "geographic"
+},
+{
+"code": "83344",
+"kind": "geographic"
+},
+{
+"code": "83345",
+"kind": "geographic"
+},
+{
+"code": "83346",
+"kind": "geographic"
+},
+{
+"code": "83347",
+"kind": "geographic"
+},
+{
+"code": "83348",
+"kind": "geographic"
+},
+{
+"code": "83349",
+"kind": "geographic"
+},
+{
+"code": "83350",
+"kind": "geographic"
+},
+{
+"code": "83351",
+"kind": "geographic"
+},
+{
+"code": "83352",
+"kind": "geographic"
+},
+{
+"code": "83353",
+"kind": "geographic"
+},
+{
+"code": "83354",
+"kind": "geographic"
+},
+{
+"code": "83355",
+"kind": "geographic"
+},
+{
+"code": "83357",
+"kind": "geographic"
+},
+{
+"code": "83358",
+"kind": "geographic"
+},
+{
+"code": "83359",
+"kind": "geographic"
+},
+{
+"code": "83361",
+"kind": "geographic"
+},
+{
+"code": "83362",
+"kind": "geographic"
+},
+{
+"code": "83363",
+"kind": "geographic"
+},
+{
+"code": "83364",
+"kind": "geographic"
+},
+{
+"code": "83365",
+"kind": "geographic"
+},
+{
+"code": "83366",
+"kind": "geographic"
+},
+{
+"code": "83367",
+"kind": "geographic"
+},
+{
+"code": "83368",
+"kind": "geographic"
+},
+{
+"code": "83369",
+"kind": "geographic"
+},
+{
+"code": "83375",
+"kind": "geographic"
+},
+{
+"code": "83431",
+"kind": "geographic"
+},
+{
+"code": "83432",
+"kind": "geographic"
+},
+{
+"code": "83433",
+"kind": "geographic"
+},
+{
+"code": "83434",
+"kind": "geographic"
+},
+{
+"code": "83436",
+"kind": "geographic"
+},
+{
+"code": "83437",
+"kind": "geographic"
+},
+{
+"code": "83438",
+"kind": "geographic"
+},
+{
+"code": "83439",
+"kind": "geographic"
+},
+{
+"code": "83441",
+"kind": "geographic"
+},
+{
+"code": "83442",
+"kind": "geographic"
+},
+{
+"code": "83443",
+"kind": "geographic"
+},
+{
+"code": "83444",
+"kind": "geographic"
+},
+{
+"code": "83445",
+"kind": "geographic"
+},
+{
+"code": "83446",
+"kind": "geographic"
+},
+{
+"code": "83447",
+"kind": "geographic"
+},
+{
+"code": "83448",
+"kind": "geographic"
+},
+{
+"code": "83449",
+"kind": "geographic"
+},
+{
+"code": "83451",
+"kind": "geographic"
+},
+{
+"code": "83453",
+"kind": "geographic"
+},
+{
+"code": "83454",
+"kind": "geographic"
+},
+{
+"code": "83456",
+"kind": "geographic"
+},
+{
+"code": "83457",
+"kind": "geographic"
+},
+{
+"code": "83458",
+"kind": "geographic"
+},
+{
+"code": "83530",
+"kind": "geographic"
+},
+{
+"code": "83531",
+"kind": "geographic"
+},
+{
+"code": "83532",
+"kind": "geographic"
+},
+{
+"code": "83533",
+"kind": "geographic"
+},
+{
+"code": "83534",
+"kind": "geographic"
+},
+{
+"code": "83535",
+"kind": "geographic"
+},
+{
+"code": "83536",
+"kind": "geographic"
+},
+{
+"code": "83537",
+"kind": "geographic"
+},
+{
+"code": "83538",
+"kind": "geographic"
+},
+{
+"code": "83539",
+"kind": "geographic"
+},
+{
+"code": "83540",
+"kind": "geographic"
+},
+{
+"code": "83541",
+"kind": "geographic"
+},
+{
+"code": "83542",
+"kind": "geographic"
+},
+{
+"code": "83543",
+"kind": "geographic"
+},
+{
+"code": "83544",
+"kind": "geographic"
+},
+{
+"code": "83545",
+"kind": "geographic"
+},
+{
+"code": "83546",
+"kind": "geographic"
+},
+{
+"code": "83547",
+"kind": "geographic"
+},
+{
+"code": "83548",
+"kind": "geographic"
+},
+{
+"code": "83549",
+"kind": "geographic"
+},
+{
+"code": "83551",
+"kind": "geographic"
+},
+{
+"code": "83631",
+"kind": "geographic"
+},
+{
+"code": "83632",
+"kind": "geographic"
+},
+{
+"code": "83633",
+"kind": "geographic"
+},
+{
+"code": "83634",
+"kind": "geographic"
+},
+{
+"code": "83635",
+"kind": "geographic"
+},
+{
+"code": "83636",
+"kind": "geographic"
+},
+{
+"code": "83637",
+"kind": "geographic"
+},
+{
+"code": "83638",
+"kind": "geographic"
+},
+{
+"code": "83639",
+"kind": "geographic"
+},
+{
+"code": "83641",
+"kind": "geographic"
+},
+{
+"code": "83643",
+"kind": "geographic"
+},
+{
+"code": "83644",
+"kind": "geographic"
+},
+{
+"code": "83645",
+"kind": "geographic"
+},
+{
+"code": "84022",
+"kind": "geographic"
+},
+{
+"code": "84023",
+"kind": "geographic"
+},
+{
+"code": "84024",
+"kind": "geographic"
+},
+{
+"code": "84025",
+"kind": "geographic"
+},
+{
+"code": "84026",
+"kind": "geographic"
+},
+{
+"code": "84027",
+"kind": "geographic"
+},
+{
+"code": "84028",
+"kind": "geographic"
+},
+{
+"code": "84140",
+"kind": "geographic"
+},
+{
+"code": "84141",
+"kind": "geographic"
+},
+{
+"code": "84142",
+"kind": "geographic"
+},
+{
+"code": "84143",
+"kind": "geographic"
+},
+{
+"code": "84144",
+"kind": "geographic"
+},
+{
+"code": "84145",
+"kind": "geographic"
+},
+{
+"code": "84146",
+"kind": "geographic"
+},
+{
+"code": "84147",
+"kind": "geographic"
+},
+{
+"code": "84148",
+"kind": "geographic"
+},
+{
+"code": "84150",
+"kind": "geographic"
+},
+{
+"code": "84151",
+"kind": "geographic"
+},
+{
+"code": "84152",
+"kind": "geographic"
+},
+{
+"code": "84153",
+"kind": "geographic"
+},
+{
+"code": "84154",
+"kind": "geographic"
+},
+{
+"code": "84155",
+"kind": "geographic"
+},
+{
+"code": "84156",
+"kind": "geographic"
+},
+{
+"code": "84157",
+"kind": "geographic"
+},
+{
+"code": "84158",
+"kind": "geographic"
+},
+{
+"code": "84159",
+"kind": "geographic"
+},
+{
+"code": "84161",
+"kind": "geographic"
+},
+{
+"code": "84162",
+"kind": "geographic"
+},
+{
+"code": "84163",
+"kind": "geographic"
+},
+{
+"code": "84164",
+"kind": "geographic"
+},
+{
+"code": "84165",
+"kind": "geographic"
+},
+{
+"code": "84167",
+"kind": "geographic"
+},
+{
+"code": "84168",
+"kind": "geographic"
+},
+{
+"code": "84169",
+"kind": "geographic"
+},
+{
+"code": "84230",
+"kind": "geographic"
+},
+{
+"code": "84231",
+"kind": "geographic"
+},
+{
+"code": "84232",
+"kind": "geographic"
+},
+{
+"code": "84233",
+"kind": "geographic"
+},
+{
+"code": "84234",
+"kind": "geographic"
+},
+{
+"code": "84235",
+"kind": "geographic"
+},
+{
+"code": "84237",
+"kind": "geographic"
+},
+{
+"code": "84238",
+"kind": "geographic"
+},
+{
+"code": "84239",
+"kind": "geographic"
+},
+{
+"code": "84240",
+"kind": "geographic"
+},
+{
+"code": "84241",
+"kind": "geographic"
+},
+{
+"code": "84242",
+"kind": "geographic"
+},
+{
+"code": "84243",
+"kind": "geographic"
+},
+{
+"code": "84244",
+"kind": "geographic"
+},
+{
+"code": "84245",
+"kind": "geographic"
+},
+{
+"code": "84246",
+"kind": "geographic"
+},
+{
+"code": "84247",
+"kind": "geographic"
+},
+{
+"code": "84248",
+"kind": "geographic"
+},
+{
+"code": "84249",
+"kind": "geographic"
+},
+{
+"code": "84253",
+"kind": "geographic"
+},
+{
+"code": "84254",
+"kind": "geographic"
+},
+{
+"code": "84255",
+"kind": "geographic"
+},
+{
+"code": "84341",
+"kind": "geographic"
+},
+{
+"code": "84342",
+"kind": "geographic"
+},
+{
+"code": "84344",
+"kind": "geographic"
+},
+{
+"code": "84345",
+"kind": "geographic"
+},
+{
+"code": "84346",
+"kind": "geographic"
+},
+{
+"code": "84347",
+"kind": "geographic"
+},
+{
+"code": "84348",
+"kind": "geographic"
+},
+{
+"code": "84360",
+"kind": "geographic"
+},
+{
+"code": "84361",
+"kind": "geographic"
+},
+{
+"code": "84362",
+"kind": "geographic"
+},
+{
+"code": "84364",
+"kind": "geographic"
+},
+{
+"code": "84365",
+"kind": "geographic"
+},
+{
+"code": "84366",
+"kind": "geographic"
+},
+{
+"code": "84367",
+"kind": "geographic"
+},
+{
+"code": "84368",
+"kind": "geographic"
+},
+{
+"code": "84369",
+"kind": "geographic"
+},
+{
+"code": "84370",
+"kind": "geographic"
+},
+{
+"code": "84371",
+"kind": "geographic"
+},
+{
+"code": "84373",
+"kind": "geographic"
+},
+{
+"code": "84374",
+"kind": "geographic"
+},
+{
+"code": "84375",
+"kind": "geographic"
+},
+{
+"code": "84376",
+"kind": "geographic"
+},
+{
+"code": "84377",
+"kind": "geographic"
+},
+{
+"code": "84378",
+"kind": "geographic"
+},
+{
+"code": "84379",
+"kind": "geographic"
+},
+{
+"code": "84396",
+"kind": "geographic"
+},
+{
+"code": "84442",
+"kind": "geographic"
+},
+{
+"code": "84443",
+"kind": "geographic"
+},
+{
+"code": "84444",
+"kind": "geographic"
+},
+{
+"code": "84445",
+"kind": "geographic"
+},
+{
+"code": "84446",
+"kind": "geographic"
+},
+{
+"code": "84447",
+"kind": "geographic"
+},
+{
+"code": "84452",
+"kind": "geographic"
+},
+{
+"code": "84453",
+"kind": "geographic"
+},
+{
+"code": "84454",
+"kind": "geographic"
+},
+{
+"code": "84455",
+"kind": "geographic"
+},
+{
+"code": "84456",
+"kind": "geographic"
+},
+{
+"code": "84457",
+"kind": "geographic"
+},
+{
+"code": "84458",
+"kind": "geographic"
+},
+{
+"code": "84461",
+"kind": "geographic"
+},
+{
+"code": "84462",
+"kind": "geographic"
+},
+{
+"code": "84463",
+"kind": "geographic"
+},
+{
+"code": "84464",
+"kind": "geographic"
+},
+{
+"code": "84465",
+"kind": "geographic"
+},
+{
+"code": "84466",
+"kind": "geographic"
+},
+{
+"code": "84467",
+"kind": "geographic"
+},
+{
+"code": "84468",
+"kind": "geographic"
+},
+{
+"code": "84472",
+"kind": "geographic"
+},
+{
+"code": "84473",
+"kind": "geographic"
+},
+{
+"code": "84474",
+"kind": "geographic"
+},
+{
+"code": "84475",
+"kind": "geographic"
+},
+{
+"code": "84476",
+"kind": "geographic"
+},
+{
+"code": "84477",
+"kind": "geographic"
+},
+{
+"code": "84478",
+"kind": "geographic"
+},
+{
+"code": "84479",
+"kind": "geographic"
+},
+{
+"code": "84492",
+"kind": "geographic"
+},
+{
+"code": "84493",
+"kind": "geographic"
+},
+{
+"code": "84494",
+"kind": "geographic"
+},
+{
+"code": "84495",
+"kind": "geographic"
+},
+{
+"code": "84540",
+"kind": "geographic"
+},
+{
+"code": "84542",
+"kind": "geographic"
+},
+{
+"code": "84543",
+"kind": "geographic"
+},
+{
+"code": "84544",
+"kind": "geographic"
+},
+{
+"code": "84545",
+"kind": "geographic"
+},
+{
+"code": "84548",
+"kind": "geographic"
+},
+{
+"code": "84549",
+"kind": "geographic"
+},
+{
+"code": "84550",
+"kind": "geographic"
+},
+{
+"code": "84551",
+"kind": "geographic"
+},
+{
+"code": "84552",
+"kind": "geographic"
+},
+{
+"code": "84554",
+"kind": "geographic"
+},
+{
+"code": "84555",
+"kind": "geographic"
+},
+{
+"code": "84557",
+"kind": "geographic"
+},
+{
+"code": "84558",
+"kind": "geographic"
+},
+{
+"code": "84560",
+"kind": "geographic"
+},
+{
+"code": "84561",
+"kind": "geographic"
+},
+{
+"code": "84562",
+"kind": "geographic"
+},
+{
+"code": "84563",
+"kind": "geographic"
+},
+{
+"code": "84564",
+"kind": "geographic"
+},
+{
+"code": "84565",
+"kind": "geographic"
+},
+{
+"code": "84566",
+"kind": "geographic"
+},
+{
+"code": "84567",
+"kind": "geographic"
+},
+{
+"code": "84568",
+"kind": "geographic"
+},
+{
+"code": "84573",
+"kind": "geographic"
+},
+{
+"code": "84574",
+"kind": "geographic"
+},
+{
+"code": "84575",
+"kind": "geographic"
+},
+{
+"code": "84576",
+"kind": "geographic"
+},
+{
+"code": "84577",
+"kind": "geographic"
+},
+{
+"code": "84578",
+"kind": "geographic"
+},
+{
+"code": "84579",
+"kind": "geographic"
+},
+{
+"code": "84591",
+"kind": "geographic"
+},
+{
+"code": "84592",
+"kind": "geographic"
+},
+{
+"code": "84593",
+"kind": "geographic"
+},
+{
+"code": "84595",
+"kind": "geographic"
+},
+{
+"code": "84596",
+"kind": "geographic"
+},
+{
+"code": "84635",
+"kind": "geographic"
+},
+{
+"code": "84639",
+"kind": "geographic"
+},
+{
+"code": "84646",
+"kind": "geographic"
+},
+{
+"code": "84647",
+"kind": "geographic"
+},
+{
+"code": "84648",
+"kind": "geographic"
+},
+{
+"code": "84650",
+"kind": "geographic"
+},
+{
+"code": "84651",
+"kind": "geographic"
+},
+{
+"code": "84652",
+"kind": "geographic"
+},
+{
+"code": "84653",
+"kind": "geographic"
+},
+{
+"code": "84654",
+"kind": "geographic"
+},
+{
+"code": "84655",
+"kind": "geographic"
+},
+{
+"code": "84656",
+"kind": "geographic"
+},
+{
+"code": "84657",
+"kind": "geographic"
+},
+{
+"code": "84658",
+"kind": "geographic"
+},
+{
+"code": "84660",
+"kind": "geographic"
+},
+{
+"code": "84661",
+"kind": "geographic"
+},
+{
+"code": "84663",
+"kind": "geographic"
+},
+{
+"code": "84664",
+"kind": "geographic"
+},
+{
+"code": "84666",
+"kind": "geographic"
+},
+{
+"code": "84667",
+"kind": "geographic"
+},
+{
+"code": "84670",
+"kind": "geographic"
+},
+{
+"code": "84671",
+"kind": "geographic"
+},
+{
+"code": "84672",
+"kind": "geographic"
+},
+{
+"code": "84673",
+"kind": "geographic"
+},
+{
+"code": "84674",
+"kind": "geographic"
+},
+{
+"code": "84675",
+"kind": "geographic"
+},
+{
+"code": "84676",
+"kind": "geographic"
+},
+{
+"code": "84677",
+"kind": "geographic"
+},
+{
+"code": "84722",
+"kind": "geographic"
+},
+{
+"code": "84731",
+"kind": "geographic"
+},
+{
+"code": "84732",
+"kind": "geographic"
+},
+{
+"code": "84733",
+"kind": "geographic"
+},
+{
+"code": "84734",
+"kind": "geographic"
+},
+{
+"code": "84735",
+"kind": "geographic"
+},
+{
+"code": "84736",
+"kind": "geographic"
+},
+{
+"code": "84741",
+"kind": "geographic"
+},
+{
+"code": "84742",
+"kind": "geographic"
+},
+{
+"code": "84743",
+"kind": "geographic"
+},
+{
+"code": "84744",
+"kind": "geographic"
+},
+{
+"code": "84745",
+"kind": "geographic"
+},
+{
+"code": "84746",
+"kind": "geographic"
+},
+{
+"code": "84747",
+"kind": "geographic"
+},
+{
+"code": "84862",
+"kind": "geographic"
+},
+{
+"code": "85140",
+"kind": "geographic"
+},
+{
+"code": "85141",
+"kind": "geographic"
+},
+{
+"code": "85142",
+"kind": "geographic"
+},
+{
+"code": "85143",
+"kind": "geographic"
+},
+{
+"code": "85144",
+"kind": "geographic"
+},
+{
+"code": "85145",
+"kind": "geographic"
+},
+{
+"code": "85146",
+"kind": "geographic"
+},
+{
+"code": "85147",
+"kind": "geographic"
+},
+{
+"code": "85148",
+"kind": "geographic"
+},
+{
+"code": "85149",
+"kind": "geographic"
+},
+{
+"code": "85171",
+"kind": "geographic"
+},
+{
+"code": "85172",
+"kind": "geographic"
+},
+{
+"code": "85549",
+"kind": "geographic"
+},
+{
+"code": "85551",
+"kind": "geographic"
+},
+{
+"code": "85552",
+"kind": "geographic"
+},
+{
+"code": "85555",
+"kind": "geographic"
+},
+{
+"code": "85556",
+"kind": "geographic"
+},
+{
+"code": "85557",
+"kind": "geographic"
+},
+{
+"code": "85558",
+"kind": "geographic"
+},
+{
+"code": "85559",
+"kind": "geographic"
+},
+{
+"code": "85563",
+"kind": "geographic"
+},
+{
+"code": "85569",
+"kind": "geographic"
+},
+{
+"code": "85592",
+"kind": "geographic"
+},
+{
+"code": "85593",
+"kind": "geographic"
+},
+{
+"code": "85594",
+"kind": "geographic"
+},
+{
+"code": "85595",
+"kind": "geographic"
+},
+{
+"code": "86130",
+"kind": "geographic"
+},
+{
+"code": "86131",
+"kind": "geographic"
+},
+{
+"code": "86132",
+"kind": "geographic"
+},
+{
+"code": "86133",
+"kind": "geographic"
+},
+{
+"code": "86135",
+"kind": "geographic"
+},
+{
+"code": "86137",
+"kind": "geographic"
+},
+{
+"code": "86138",
+"kind": "geographic"
+},
+{
+"code": "86140",
+"kind": "geographic"
+},
+{
+"code": "86141",
+"kind": "geographic"
+},
+{
+"code": "86142",
+"kind": "geographic"
+},
+{
+"code": "86143",
+"kind": "geographic"
+},
+{
+"code": "86144",
+"kind": "geographic"
+},
+{
+"code": "86145",
+"kind": "geographic"
+},
+{
+"code": "86146",
+"kind": "geographic"
+},
+{
+"code": "86147",
+"kind": "geographic"
+},
+{
+"code": "86148",
+"kind": "geographic"
+},
+{
+"code": "86149",
+"kind": "geographic"
+},
+{
+"code": "86150",
+"kind": "geographic"
+},
+{
+"code": "86151",
+"kind": "geographic"
+},
+{
+"code": "86152",
+"kind": "geographic"
+},
+{
+"code": "86153",
+"kind": "geographic"
+},
+{
+"code": "86154",
+"kind": "geographic"
+},
+{
+"code": "86155",
+"kind": "geographic"
+},
+{
+"code": "86156",
+"kind": "geographic"
+},
+{
+"code": "86157",
+"kind": "geographic"
+},
+{
+"code": "86158",
+"kind": "geographic"
+},
+{
+"code": "86159",
+"kind": "geographic"
+},
+{
+"code": "86160",
+"kind": "geographic"
+},
+{
+"code": "86161",
+"kind": "geographic"
+},
+{
+"code": "86162",
+"kind": "geographic"
+},
+{
+"code": "86163",
+"kind": "geographic"
+},
+{
+"code": "86164",
+"kind": "geographic"
+},
+{
+"code": "86165",
+"kind": "geographic"
+},
+{
+"code": "86166",
+"kind": "geographic"
+},
+{
+"code": "86167",
+"kind": "geographic"
+},
+{
+"code": "86168",
+"kind": "geographic"
+},
+{
+"code": "86169",
+"kind": "geographic"
+},
+{
+"code": "86191",
+"kind": "geographic"
+},
+{
+"code": "86192",
+"kind": "geographic"
+},
+{
+"code": "86193",
+"kind": "geographic"
+},
+{
+"code": "86195",
+"kind": "geographic"
+},
+{
+"code": "86196",
+"kind": "geographic"
+},
+{
+"code": "86340",
+"kind": "geographic"
+},
+{
+"code": "86341",
+"kind": "geographic"
+},
+{
+"code": "86342",
+"kind": "geographic"
+},
+{
+"code": "86345",
+"kind": "geographic"
+},
+{
+"code": "86347",
+"kind": "geographic"
+},
+{
+"code": "86348",
+"kind": "geographic"
+},
+{
+"code": "86349",
+"kind": "geographic"
+},
+{
+"code": "86350",
+"kind": "geographic"
+},
+{
+"code": "86351",
+"kind": "geographic"
+},
+{
+"code": "86353",
+"kind": "geographic"
+},
+{
+"code": "86354",
+"kind": "geographic"
+},
+{
+"code": "86355",
+"kind": "geographic"
+},
+{
+"code": "86356",
+"kind": "geographic"
+},
+{
+"code": "86357",
+"kind": "geographic"
+},
+{
+"code": "86358",
+"kind": "geographic"
+},
+{
+"code": "86359",
+"kind": "geographic"
+},
+{
+"code": "86360",
+"kind": "geographic"
+},
+{
+"code": "86361",
+"kind": "geographic"
+},
+{
+"code": "86363",
+"kind": "geographic"
+},
+{
+"code": "86364",
+"kind": "geographic"
+},
+{
+"code": "86365",
+"kind": "geographic"
+},
+{
+"code": "86367",
+"kind": "geographic"
+},
+{
+"code": "86368",
+"kind": "geographic"
+},
+{
+"code": "86369",
+"kind": "geographic"
+},
+{
+"code": "86370",
+"kind": "geographic"
+},
+{
+"code": "86371",
+"kind": "geographic"
+},
+{
+"code": "86372",
+"kind": "geographic"
+},
+{
+"code": "86373",
+"kind": "geographic"
+},
+{
+"code": "86374",
+"kind": "geographic"
+},
+{
+"code": "86375",
+"kind": "geographic"
+},
+{
+"code": "86376",
+"kind": "geographic"
+},
+{
+"code": "86377",
+"kind": "geographic"
+},
+{
+"code": "86378",
+"kind": "geographic"
+},
+{
+"code": "86379",
+"kind": "geographic"
+},
+{
+"code": "86382",
+"kind": "geographic"
+},
+{
+"code": "86383",
+"kind": "geographic"
+},
+{
+"code": "86384",
+"kind": "geographic"
+},
+{
+"code": "86385",
+"kind": "geographic"
+},
+{
+"code": "86386",
+"kind": "geographic"
+},
+{
+"code": "86387",
+"kind": "geographic"
+},
+{
+"code": "86388",
+"kind": "geographic"
+},
+{
+"code": "86389",
+"kind": "geographic"
+},
+{
+"code": "86391",
+"kind": "geographic"
+},
+{
+"code": "86393",
+"kind": "geographic"
+},
+{
+"code": "86394",
+"kind": "geographic"
+},
+{
+"code": "86395",
+"kind": "geographic"
+},
+{
+"code": "86396",
+"kind": "geographic"
+},
+{
+"code": "86397",
+"kind": "geographic"
+},
+{
+"code": "86540",
+"kind": "geographic"
+},
+{
+"code": "86541",
+"kind": "geographic"
+},
+{
+"code": "86542",
+"kind": "geographic"
+},
+{
+"code": "86543",
+"kind": "geographic"
+},
+{
+"code": "86544",
+"kind": "geographic"
+},
+{
+"code": "86545",
+"kind": "geographic"
+},
+{
+"code": "86546",
+"kind": "geographic"
+},
+{
+"code": "86547",
+"kind": "geographic"
+},
+{
+"code": "86548",
+"kind": "geographic"
+},
+{
+"code": "86549",
+"kind": "geographic"
+},
+{
+"code": "86550",
+"kind": "geographic"
+},
+{
+"code": "86552",
+"kind": "geographic"
+},
+{
+"code": "86553",
+"kind": "geographic"
+},
+{
+"code": "86554",
+"kind": "geographic"
+},
+{
+"code": "86555",
+"kind": "geographic"
+},
+{
+"code": "86556",
+"kind": "geographic"
+},
+{
+"code": "86557",
+"kind": "geographic"
+},
+{
+"code": "86558",
+"kind": "geographic"
+},
+{
+"code": "86559",
+"kind": "geographic"
+},
+{
+"code": "86560",
+"kind": "geographic"
+},
+{
+"code": "86563",
+"kind": "geographic"
+},
+{
+"code": "86565",
+"kind": "geographic"
+},
+{
+"code": "86630",
+"kind": "geographic"
+},
+{
+"code": "86631",
+"kind": "geographic"
+},
+{
+"code": "86632",
+"kind": "geographic"
+},
+{
+"code": "86633",
+"kind": "geographic"
+},
+{
+"code": "86634",
+"kind": "geographic"
+},
+{
+"code": "86635",
+"kind": "geographic"
+},
+{
+"code": "86636",
+"kind": "geographic"
+},
+{
+"code": "86637",
+"kind": "geographic"
+},
+{
+"code": "86638",
+"kind": "geographic"
+},
+{
+"code": "86731",
+"kind": "geographic"
+},
+{
+"code": "86732",
+"kind": "geographic"
+},
+{
+"code": "86733",
+"kind": "geographic"
+},
+{
+"code": "86734",
+"kind": "geographic"
+},
+{
+"code": "86735",
+"kind": "geographic"
+},
+{
+"code": "86736",
+"kind": "geographic"
+},
+{
+"code": "86737",
+"kind": "geographic"
+},
+{
+"code": "86738",
+"kind": "geographic"
+},
+{
+"code": "86739",
+"kind": "geographic"
+},
+{
+"code": "87132",
+"kind": "geographic"
+},
+{
+"code": "87134",
+"kind": "geographic"
+},
+{
+"code": "87135",
+"kind": "geographic"
+},
+{
+"code": "87136",
+"kind": "geographic"
+},
+{
+"code": "87142",
+"kind": "geographic"
+},
+{
+"code": "87143",
+"kind": "geographic"
+},
+{
+"code": "87145",
+"kind": "geographic"
+},
+{
+"code": "87146",
+"kind": "geographic"
+},
+{
+"code": "87147",
+"kind": "geographic"
+},
+{
+"code": "87148",
+"kind": "geographic"
+},
+{
+"code": "87152",
+"kind": "geographic"
+},
+{
+"code": "87154",
+"kind": "geographic"
+},
+{
+"code": "87155",
+"kind": "geographic"
+},
+{
+"code": "87156",
+"kind": "geographic"
+},
+{
+"code": "87164",
+"kind": "geographic"
+},
+{
+"code": "87230",
+"kind": "geographic"
+},
+{
+"code": "87231",
+"kind": "geographic"
+},
+{
+"code": "87232",
+"kind": "geographic"
+},
+{
+"code": "87233",
+"kind": "geographic"
+},
+{
+"code": "87234",
+"kind": "geographic"
+},
+{
+"code": "87235",
+"kind": "geographic"
+},
+{
+"code": "87236",
+"kind": "geographic"
+},
+{
+"code": "87237",
+"kind": "geographic"
+},
+{
+"code": "87238",
+"kind": "geographic"
+},
+{
+"code": "87239",
+"kind": "geographic"
+},
+{
+"code": "87240",
+"kind": "geographic"
+},
+{
+"code": "87242",
+"kind": "geographic"
+},
+{
+"code": "87243",
+"kind": "geographic"
+},
+{
+"code": "87244",
+"kind": "geographic"
+},
+{
+"code": "87245",
+"kind": "geographic"
+},
+{
+"code": "87246",
+"kind": "geographic"
+},
+{
+"code": "87247",
+"kind": "geographic"
+},
+{
+"code": "87248",
+"kind": "geographic"
+},
+{
+"code": "87249",
+"kind": "geographic"
+},
+{
+"code": "87252",
+"kind": "geographic"
+},
+{
+"code": "87254",
+"kind": "geographic"
+},
+{
+"code": "87255",
+"kind": "geographic"
+},
+{
+"code": "87256",
+"kind": "geographic"
+},
+{
+"code": "87257",
+"kind": "geographic"
+},
+{
+"code": "87258",
+"kind": "geographic"
+},
+{
+"code": "87259",
+"kind": "geographic"
+},
+{
+"code": "87260",
+"kind": "geographic"
+},
+{
+"code": "87261",
+"kind": "geographic"
+},
+{
+"code": "87262",
+"kind": "geographic"
+},
+{
+"code": "87263",
+"kind": "geographic"
+},
+{
+"code": "87264",
+"kind": "geographic"
+},
+{
+"code": "87265",
+"kind": "geographic"
+},
+{
+"code": "87266",
+"kind": "geographic"
+},
+{
+"code": "87267",
+"kind": "geographic"
+},
+{
+"code": "87268",
+"kind": "geographic"
+},
+{
+"code": "87271",
+"kind": "geographic"
+},
+{
+"code": "87272",
+"kind": "geographic"
+},
+{
+"code": "87273",
+"kind": "geographic"
+},
+{
+"code": "87274",
+"kind": "geographic"
+},
+{
+"code": "87275",
+"kind": "geographic"
+},
+{
+"code": "87276",
+"kind": "geographic"
+},
+{
+"code": "87279",
+"kind": "geographic"
+},
+{
+"code": "87341",
+"kind": "geographic"
+},
+{
+"code": "87342",
+"kind": "geographic"
+},
+{
+"code": "87343",
+"kind": "geographic"
+},
+{
+"code": "87344",
+"kind": "geographic"
+},
+{
+"code": "87345",
+"kind": "geographic"
+},
+{
+"code": "87770",
+"kind": "geographic"
+},
+{
+"code": "87771",
+"kind": "geographic"
+},
+{
+"code": "87772",
+"kind": "geographic"
+},
+{
+"code": "87773",
+"kind": "geographic"
+},
+{
+"code": "87777",
+"kind": "geographic"
+},
+{
+"code": "87778",
+"kind": "geographic"
+},
+{
+"code": "87779",
+"kind": "geographic"
+},
+{
+"code": "87870",
+"kind": "geographic"
+},
+{
+"code": "87872",
+"kind": "geographic"
+},
+{
+"code": "87873",
+"kind": "geographic"
+},
+{
+"code": "87874",
+"kind": "geographic"
+},
+{
+"code": "87875",
+"kind": "geographic"
+},
+{
+"code": "87876",
+"kind": "geographic"
+},
+{
+"code": "87877",
+"kind": "geographic"
+},
+{
+"code": "87878",
+"kind": "geographic"
+},
+{
+"code": "87879",
+"kind": "geographic"
+},
+{
+"code": "87922",
+"kind": "geographic"
+},
+{
+"code": "87932",
+"kind": "geographic"
+},
+{
+"code": "87934",
+"kind": "geographic"
+},
+{
+"code": "87935",
+"kind": "geographic"
+},
+{
+"code": "87937",
+"kind": "geographic"
+},
+{
+"code": "87938",
+"kind": "geographic"
+},
+{
+"code": "87951",
+"kind": "geographic"
+},
+{
+"code": "87961",
+"kind": "geographic"
+},
+{
+"code": "87964",
+"kind": "geographic"
+}
+]

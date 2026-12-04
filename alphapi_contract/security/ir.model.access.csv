@@ -1,0 +1,12 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_alphapi_contract_user,alphapi.contract sale,model_alphapi_contract,sales_team.group_sale_salesman,1,1,1,0
+access_alphapi_contract_purchase,alphapi.contract purchase,model_alphapi_contract,purchase.group_purchase_user,1,1,1,0
+access_alphapi_contract_admin,alphapi.contract admin,model_alphapi_contract,base.group_system,1,1,1,1
+access_alphapi_contract_invoice,alphapi.contract invoicing,model_alphapi_contract,account.group_account_invoice,1,1,0,0
+access_alphapi_contract_type_invoice,alphapi.contract.type read invoicing,model_alphapi_contract_type,account.group_account_invoice,1,0,0,0
+access_alphapi_contract_type_user,alphapi.contract.type read sale,model_alphapi_contract_type,sales_team.group_sale_salesman,1,0,0,0
+access_alphapi_contract_type_purchase,alphapi.contract.type read purchase,model_alphapi_contract_type,purchase.group_purchase_user,1,0,0,0
+access_alphapi_contract_type_manager,alphapi.contract.type manager,model_alphapi_contract_type,sales_team.group_sale_manager,1,1,1,0
+access_alphapi_contract_type_admin,alphapi.contract.type admin,model_alphapi_contract_type,base.group_system,1,1,1,1
+access_alphapi_contract_legend_user,alphapi.contract.legend.settings manager,model_alphapi_contract_legend_settings,sales_team.group_sale_manager,1,1,1,1
+access_alphapi_contract_legend_admin,alphapi.contract.legend.settings admin,model_alphapi_contract_legend_settings,base.group_system,1,1,1,1

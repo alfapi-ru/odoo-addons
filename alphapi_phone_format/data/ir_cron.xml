@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="cron_phone_normalize" model="ir.cron">
+        <field name="name">Нормализация телефонов — фоновый прогон</field>
+        <field name="model_id" ref="model_phone_format_run"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_process()</field>
+        <field name="interval_number">10</field>
+        <field name="interval_type">minutes</field>
+        <field name="numbercall">-1</field>
+        <!-- Постоянно активен: немедленный запуск — через ir.cron.trigger
+             (_trigger_cron), холостой тик при пустой очереди — дешёвый no-op.
+             noupdate=1 → на живых базах активность правится шагом данных. -->
+        <field name="active" eval="True"/>
+    </record>
+</odoo>

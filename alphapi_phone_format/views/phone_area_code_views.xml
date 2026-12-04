@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_phone_area_code_tree" model="ir.ui.view">
+        <field name="name">phone.area.code.tree</field>
+        <field name="model">phone.area.code</field>
+        <field name="arch" type="xml">
+            <tree string="Коды городов" editable="top">
+                <field name="code"/>
+                <field name="country_id"/>
+                <field name="code_len"/>
+                <field name="kind"/>
+                <field name="region_id"/>
+                <field name="region" optional="hide"/>
+                <field name="city"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_phone_area_code_form" model="ir.ui.view">
+        <field name="name">phone.area.code.form</field>
+        <field name="model">phone.area.code</field>
+        <field name="arch" type="xml">
+            <form string="Код города">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="code"/>
+                            <field name="country_id"/>
+                            <field name="kind"/>
+                            <field name="active"/>
+                        </group>
+                        <group>
+                            <field name="region_id"/>
+                            <field name="region"/>
+                            <field name="city"/>
+                            <field name="code_len"/>
+                            <field name="subscriber_len"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_phone_area_code_search" model="ir.ui.view">
+        <field name="name">phone.area.code.search</field>
+        <field name="model">phone.area.code</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="code"/>
+                <field name="country_id"/>
+                <field name="region_id"/>
+                <field name="city"/>
+                <filter name="geo" string="Городские" domain="[('kind','=','geographic')]"/>
+                <filter name="mob" string="Мобильные" domain="[('kind','=','mobile')]"/>
+                <filter name="svc" string="Служебные" domain="[('kind','=','service')]"/>
+                <group expand="0" string="Группировать">
+                    <filter name="g_country" string="По стране" context="{'group_by':'country_id'}"/>
+                    <filter name="g_region" string="По региону" context="{'group_by':'region_id'}"/>
+                    <filter name="g_kind" string="По типу" context="{'group_by':'kind'}"/>
+                    <filter name="g_len" string="По длине кода" context="{'group_by':'code_len'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_phone_area_code" model="ir.actions.act_window">
+        <field name="name">Справочник кодов</field>
+        <field name="res_model">phone.area.code</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Справочник телефонных кодов РФ</p>
+            <p>Коды засеваются при установке; регион/город — справочно (связь с
+               нативным регионом). Пополняйте недостающие (Крым, новые мобильные).</p>
+        </field>
+    </record>
+</odoo>

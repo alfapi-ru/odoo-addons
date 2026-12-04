@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Серверное действие «Сменить место работы», доступное в меню ⚙ Действия
+         на форме и в списке res.partner. -->
+    <record id="action_partner_change_job" model="ir.actions.server">
+        <field name="name">Сменить место работы</field>
+        <field name="model_id" ref="base.model_res_partner"/>
+        <field name="binding_model_id" ref="base.model_res_partner"/>
+        <field name="binding_type">action</field>
+        <field name="state">code</field>
+        <field name="code">action = records.action_partner_change_job()</field>
+    </record>
+
+    <!-- Серверное действие «Связать карточки как карьеру»: ручное связывание
+         существующих карточек одного человека. БИНДИНГ В ⚙ СНЯТ (2026-06-24):
+         там, где модуль появился, эту функцию выполняет отдельный модуль проверки
+         дублей контактов (он зовёт тот же _career_link_existing). Сам мастер
+         оставлен рабочим на случай прямого вызова, но из выпадашки ⚙ пункт убран.
+         Вернуть пункт в ⚙ Действия списка контактов: открыть это серверное
+         действие и нажать «Create Contextual Action». При обновлении модуля
+         привязка снова снимается. -->
+    <record id="action_career_merge_existing" model="ir.actions.server">
+        <field name="name">Связать как карьеру (смена работы)…</field>
+        <field name="model_id" ref="base.model_res_partner"/>
+        <field name="binding_model_id" eval="False"/>
+        <field name="state">code</field>
+        <field name="code">action = {
+    "type": "ir.actions.act_window",
+    "name": "Связать как карьеру (смена работы)",
+    "res_model": "alphapi.career.merge.wizard",
+    "view_mode": "form",
+    "target": "new",
+    "context": {"default_partner_ids": records.ids},
+}</field>
+    </record>
+</odoo>

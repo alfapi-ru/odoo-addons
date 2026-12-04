@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_phone_normalize_wizard_form" model="ir.ui.view">
+        <field name="name">phone.normalize.wizard.form</field>
+        <field name="model">phone.normalize.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Нормализация телефонов">
+                <p class="text-muted">
+                    Приведение номеров контактов к виду <b>+7 (код) номер</b>
+                    с реальной длиной кода города. Иностранные номера, нераспознанный
+                    мусор и несколько номеров в одном поле — пропускаются.
+                    Сначала выполняется <b>проверка</b> (расчёт без изменений);
+                    что именно записать в базу — вы выберете на следующем шаге.
+                </p>
+                <group>
+                    <field name="scope"/>
+                    <field name="partner_ids" widget="many2many_tags"
+                           attrs="{'invisible': [('scope', '!=', 'selected')],
+                                   'required': [('scope', '=', 'selected')]}"
+                           options="{'no_create': True}"/>
+                    <field name="include_archived"/>
+                </group>
+                <footer>
+                    <button name="action_run" type="object" string="Проверить"
+                            class="btn-primary"/>
+                    <button string="Отмена" special="cancel" class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_phone_normalize_wizard" model="ir.actions.act_window">
+        <field name="name">Нормализация телефонов</field>
+        <field name="res_model">phone.normalize.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

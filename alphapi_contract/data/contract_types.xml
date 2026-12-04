@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Пять примеров видов договоров — отправная точка для собственных.
+         Свои виды, коды и шаблоны номера заводятся в
+         Договоры → Настройка → Виды договоров. noupdate: загружаются один раз,
+         правки пользователей обновление не затирает. -->
+    <data noupdate="1">
+        <record id="type_p" model="alphapi.contract.type">
+            <field name="name">Партнёрский</field>
+            <field name="code">П</field>
+            <field name="direction">any</field>
+            <field name="number_mask">{n}-{code}-{mm}-{yyyy}</field>
+            <field name="sequence">10</field>
+        </record>
+        <record id="type_k" model="alphapi.contract.type">
+            <field name="name">Конференция</field>
+            <field name="code">К</field>
+            <field name="direction">any</field>
+            <field name="number_mask">{n}-{code}-{mm}-{yyyy}</field>
+            <field name="sequence">20</field>
+        </record>
+        <record id="type_r" model="alphapi.contract.type">
+            <field name="name">Реклама</field>
+            <field name="code">Р</field>
+            <field name="direction">any</field>
+            <field name="number_mask">{n}-{code}-{mm}-{yyyy}</field>
+            <field name="sequence">30</field>
+        </record>
+        <record id="type_l" model="alphapi.contract.type">
+            <field name="name">Лицензионный</field>
+            <field name="code">Л</field>
+            <field name="direction">any</field>
+            <field name="number_mask">{n}-{code}-{mm}-{yyyy}</field>
+            <field name="sequence">40</field>
+        </record>
+        <record id="type_a" model="alphapi.contract.type">
+            <field name="name">Агентский</field>
+            <field name="code">А</field>
+            <field name="direction">any</field>
+            <field name="number_mask">{n}-{code}-{mm}-{yyyy}</field>
+            <field name="sequence">50</field>
+        </record>
+    </data>
+</odoo>

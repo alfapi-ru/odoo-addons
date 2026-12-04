@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_sale_order_form_contract" model="ir.ui.view">
+        <field name="name">sale.order.form.contract</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='payment_term_id']" position="after">
+                <!-- groups обязателен: с 16.0.2.6.0 договоры закрыты от тех, у кого нет
+                     продаж или закупок, а поле без groups упало бы у них по правам. -->
+                <field name="contract_id" groups="sales_team.group_sale_salesman"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_purchase_order_form_contract" model="ir.ui.view">
+        <field name="name">purchase.order.form.contract</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='partner_ref']" position="after">
+                <field name="contract_id" groups="purchase.group_purchase_user"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_account_move_form_contract" model="ir.ui.view">
+        <field name="name">account.move.form.contract</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='invoice_payment_term_id']" position="after">
+                <!-- клиентские документы — к исходящим договорам, закупочные — к входящим -->
+                <field name="contract_id"
+                       groups="sales_team.group_sale_salesman,purchase.group_purchase_user"
+                       domain="[('direction', '=', 'out' if move_type in ('out_invoice', 'out_refund') else 'in')]"
+                       attrs="{'invisible': [('move_type', 'not in', ('out_invoice', 'out_refund', 'in_invoice', 'in_refund'))]}"/>
+                <!-- строка 8 счёта-фактуры и УПД: из договора с признаком «Госконтракт»;
+                     только чтение, правится в карточке договора -->
+                <field name="gov_contract_ident"
+                       groups="sales_team.group_sale_salesman,purchase.group_purchase_user"
+                       attrs="{'invisible': ['|', ('gov_contract_ident', '=', False), ('gov_contract_ident', '=', '')]}"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_account_payment_form_contract" model="ir.ui.view">
+        <field name="name">account.payment.form.contract</field>
+        <field name="model">account.payment</field>
+        <field name="inherit_id" ref="account.view_account_payment_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='ref']" position="after">
+                <!-- входящие платежи — к исходящим договорам, исходящие — к входящим -->
+                <field name="contract_id"
+                       groups="sales_team.group_sale_salesman,purchase.group_purchase_user"
+                       domain="[('direction', '=', 'out' if payment_type == 'inbound' else 'in')]"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_event_form_contract" model="ir.ui.view">
+        <field name="name">event.event.form.contract</field>
+        <field name="model">event.event</field>
+        <field name="inherit_id" ref="event.view_event_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='organizer_id']" position="after">
+                <!-- событиями занимаются и те, у кого нет ни продаж, ни закупок -->
+                <field name="contract_id"
+                       groups="sales_team.group_sale_salesman,purchase.group_purchase_user"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Ссылка в «Финансы/Взаиморасчеты» (account.menu_finance) убрана в 16.0.1.0.1:
+         в сторонней теме это меню без прямых детей, наш пункт становился единственным
+         ребёнком и перехватывал клик по самому приложению. -->
+    <menuitem id="menu_contract_from_sale" name="Договоры (исходящие)"
+              parent="sale.sale_menu_root" action="action_contract_out" sequence="35"
+              groups="sales_team.group_sale_salesman"/>
+    <menuitem id="menu_contract_from_purchase" name="Договоры (входящие)"
+              parent="purchase.menu_purchase_root" action="action_contract_in" sequence="30"
+              groups="purchase.group_purchase_user"/>
+    <!-- Бухгалтерии: исходящие договоры рядом с реализациями и авансами
+         (Финансы → Покупатели). Строка ACL для account.group_account_invoice —
+         в security/ir.model.access.csv (чтение и правка, без создания и
+         удаления: договор заводят продажи, бухгалтерия отмечает оригинал). -->
+    <menuitem id="menu_contract_from_finance" name="Договоры"
+              parent="account.menu_finance_receivables" action="action_contract_out" sequence="14"
+              groups="account.group_account_invoice"/>
+
+</odoo>

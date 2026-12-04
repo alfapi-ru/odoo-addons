@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_phone_format_run_tree" model="ir.ui.view">
+        <field name="name">phone.format.run.tree</field>
+        <field name="model">phone.format.run</field>
+        <field name="arch" type="xml">
+            <tree string="Журнал нормализации">
+                <field name="name"/>
+                <field name="scope"/>
+                <field name="state"/>
+                <field name="n_processed"/>
+                <field name="total_changed"/>
+                <field name="total_applied"/>
+                <field name="date_start"/>
+                <field name="date_applied"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_phone_format_run_form" model="ir.ui.view">
+        <field name="name">phone.format.run.form</field>
+        <field name="model">phone.format.run</field>
+        <field name="arch" type="xml">
+            <form string="Нормализация телефонов">
+                <header>
+                    <button name="action_apply_selected" type="object"
+                            string="Применить отмеченные" class="btn-primary"
+                            confirm="Записать отмеченные изменения в карточки контактов?"
+                            attrs="{'invisible': [('state', 'not in', ('previewed', 'applying', 'applied'))]}"/>
+                    <button name="action_rollback" type="object"
+                            string="Отменить (вернуть как было)" class="btn-warning"
+                            confirm="Вернуть прежние значения телефонов по применённым строкам?"
+                            attrs="{'invisible': [('state', '!=', 'applied')]}"/>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="computing,previewed,applying,applied"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group string="Параметры">
+                            <field name="name"/>
+                            <field name="scope"/>
+                            <field name="include_archived"/>
+                            <field name="date_start"/>
+                            <field name="date_done"/>
+                            <field name="date_applied"/>
+                        </group>
+                        <group string="Итоги">
+                            <field name="n_processed"/>
+                            <field name="total_changed"/>
+                            <field name="line_apply_count"/>
+                            <field name="total_applied"/>
+                            <field name="n_ok_same"/>
+                        </group>
+                    </group>
+                    <group string="Пропущено (не подлежит нормализации)" col="5">
+                        <field name="n_unknown"/>
+                        <field name="n_foreign"/>
+                        <field name="n_invalid"/>
+                        <field name="n_multi"/>
+                        <field name="n_letters"/>
+                        <field name="n_error"/>
+                        <field name="total_skipped"/>
+                    </group>
+                    <field name="note" readonly="1"
+                           attrs="{'invisible': [('note', '=', False)]}"/>
+                    <separator string="Предлагаемые изменения"/>
+                    <div class="oe_button_box" attrs="{'invisible': [('state', 'not in', ('previewed', 'applying', 'applied'))]}">
+                        <button name="action_apply_selected" type="object"
+                                string="Применить отмеченные" class="btn-primary"
+                                confirm="Записать отмеченные изменения в карточки контактов?"/>
+                        <span class="text-muted ml8">
+                            Снимите галочку «Применить» в строках, которые записывать не нужно.
+                        </span>
+                    </div>
+                    <field name="line_ids">
+                        <tree editable="bottom" create="false" delete="false">
+                            <field name="to_apply" widget="boolean_toggle"/>
+                            <field name="applied" readonly="1"/>
+                            <field name="partner_id" readonly="1"/>
+                            <field name="field" readonly="1"/>
+                            <field name="old_value" readonly="1"/>
+                            <field name="new_value" readonly="1"/>
+                            <field name="rule" readonly="1"/>
+                        </tree>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_phone_format_run" model="ir.actions.act_window">
+        <field name="name">Журнал нормализации</field>
+        <field name="res_model">phone.format.run</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+</odoo>

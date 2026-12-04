@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_career_merge_wizard_form" model="ir.ui.view">
+        <field name="name">alphapi.career.merge.wizard.form</field>
+        <field name="model">alphapi.career.merge.wizard</field>
+        <field name="arch" type="xml">
+            <form>
+                <div class="alert alert-info" role="alert">
+                    Это один человек, сменивший место работы. Отметь все его карточки
+                    (можно и архивные), укажи актуальную — остальные заархивируются
+                    с тегом «Уволен», но останутся связаны в карьерную цепочку.
+                    <br/>Если это один человек на ОДНОМ месте работы (настоящий дубль) —
+                    это не сюда, а в слияние дублей контактов.
+                </div>
+                <group>
+                    <field name="partner_ids" widget="many2many_tags"
+                           options="{'no_create': True}"
+                           context="{'active_test': False}"/>
+                    <field name="current_partner_id"
+                           domain="[('id', 'in', partner_ids)]"
+                           options="{'no_create': True}"
+                           context="{'active_test': False}"/>
+                    <field name="transition_date"/>
+                </group>
+                <footer>
+                    <button name="action_confirm" type="object"
+                            string="Связать как карьеру" class="btn-primary"/>
+                    <button string="Отмена" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Группа меню под Контакты → Конфигурация -->
+    <menuitem id="menu_phone_root" name="Нормализация телефонов"
+              parent="contacts.res_partner_menu_config" sequence="90"
+              groups="base.group_partner_manager"/>
+
+    <!-- Справочник кодов — правит группа Contact Creation (group_partner_manager) -->
+    <menuitem id="menu_phone_area_code" name="Справочник кодов"
+              parent="menu_phone_root" action="action_phone_area_code"
+              sequence="10" groups="base.group_partner_manager"/>
+
+    <!-- Запуск и журнал — только админ -->
+    <menuitem id="menu_phone_normalize" name="Запустить нормализацию"
+              parent="menu_phone_root" action="action_phone_normalize_wizard"
+              sequence="20" groups="base.group_system"/>
+    <menuitem id="menu_phone_runs" name="Журнал нормализации"
+              parent="menu_phone_root" action="action_phone_format_run"
+              sequence="30" groups="base.group_system"/>
+</odoo>
