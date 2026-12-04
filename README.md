@@ -19,6 +19,7 @@ branches hold different modules. This is the `16.0` branch.
 | [`alphapi_mail_delivery`](alphapi_mail_delivery/) | Mail Delivery Retry | Retries an email after a temporary SMTP refusal, limits the batch per mail queue run, runs the mail queue every minute |
 | [`alphapi_purchase_account`](alphapi_purchase_account/) | Expense Account on Purchase Order Lines | Shows the expense account on the purchase order line, lets the buyer change it and carries it over to the vendor bill |
 | [`alphapi_purchase_bill_link`](alphapi_purchase_bill_link/) | Link Vendor Bills to Purchase Orders | Wizard on a draft vendor bill that picks the purchase order and matches the lines, so that purchase_line_id is set |
+| [`alphapi_sale_order_date`](alphapi_sale_order_date/) | Sale Order Date: Kept on Re-confirmation | The order date survives a repeated confirmation and can be edited on a confirmed sales order |
 
 ## License and support
 
